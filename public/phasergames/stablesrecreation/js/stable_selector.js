@@ -111,6 +111,7 @@ const horses = [
     'potpourri2',
     'prisma',
     'rimfaxe',
+    'ronnie',
     'rose',
     'royce',
     'sabelle',
