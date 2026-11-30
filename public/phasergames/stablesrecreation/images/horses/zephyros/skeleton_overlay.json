@@ -1,5 +1,5 @@
 {
-"skeleton": { "hash": "JRXok7zgh+E", "spine": "4.3.26", "x": -417.9107, "y": -222.3178, "width": 888.0002, "height": 888.0002 },
+"skeleton": { "hash": "vA7smTBXoP0", "spine": "4.3.26", "x": -417.9107, "y": -222.3178, "width": 888.0002, "height": 888.0002 },
 "bones": [
 	{ "name": "root", "length": 40, "rotation": -90, "x": 68.70452, "y": 65.06722 },
 	{ "name": "Body", "parent": "root", "length": 160, "rotation": -83.91147, "x": 25.409115, "y": -6.026264 },
@@ -26,11 +26,11 @@
 			"Eye": {
 				"Eye1": {
 					"path": "Eye",
-					"x": 7.233558,
-					"y": -5.47644,
+					"x": -210.50844,
+					"y": 72.78438,
 					"rotation": 135.67957,
-					"width": 12,
-					"height": 8,
+					"width": 888,
+					"height": 888,
 					"sequence": { "count": 5 }
 				}
 			},
