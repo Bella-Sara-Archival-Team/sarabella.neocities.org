@@ -220,11 +220,34 @@ class LandStable extends Phaser.Scene
                 }
             });
 
+
+        // Awards
+        if (game.isWinterStable) {
+            game.book = game.add.sprite(193, 160, 'book', 'idle').setInteractive({ pixelPerfect: true }).setDepth(1);
+            const bookText = game.add.text(225, 165, 'Twas the Night Before Christmas\nA Bella Sara Holiday Poem', game.stablesManager.hoverTextSettingsMain).setAlpha(0).setOrigin(0.5).setDepth(1);
+            game.book.on('pointerover', function (pointer) {
+                game.book.setFrame('hover');
+                game.hover1.play();
+                bookText.setAlpha(1)
+            })
+            game.book.on('pointerout', function (pointer) {
+                game.book.setFrame('idle');
+                bookText.setAlpha(0)
+            })
+            game.book.on('pointerdown', function (pointer) { window.location.href = '/phasergames/book/index.html' })
+        } else {
+            game.awards = game.add.sprite(93, 165, 'awards', 'idle').setInteractive({ pixelPerfect: true }).setDepth(1);
+            // TODO: Enable this once the awards page has been added
+            // game.awards.on('pointerover', function (pointer){ game.stablesManager.pointerover(game.awards, game.hover1) } )
+            // game.awards.on('pointerout', function (pointer){ game.stablesManager.pointerout(game.awards) } )
+            // game.awards.on('pointerdown', function (pointer){ window.location.href = game.awardsLink } )
+        }
+
         // Food Trough
         if (horseData.height === 'short') {
-            game.foodTrough = game.add.sprite(142, 258, 'food_trough_small', 0).setInteractive({ pixelPerfect: true });
+            game.foodTrough = game.add.sprite(142, 258, 'food_trough_small', 0).setInteractive({ pixelPerfect: true }).setDepth(1);
         } else {
-            game.foodTrough = game.add.sprite(104, 303, 'food_trough', 0).setInteractive({ pixelPerfect: true });
+            game.foodTrough = game.add.sprite(104, 303, 'food_trough', 0).setInteractive({ pixelPerfect: true }).setDepth(1);
         }
         
             game.stablesManager.addSpriteAnims(game.foodTrough, 'fill', [
@@ -286,29 +309,6 @@ class LandStable extends Phaser.Scene
             game.stablesManager.createHorse(398, 330, 90, .75)
         } else {
             game.stablesManager.createHorse(418, 295, 90)
-        }
-
-
-        // Awards
-        if (game.isWinterStable) {
-            game.book = game.add.sprite(193, 160, 'book', 'idle').setInteractive({ pixelPerfect: true }).setDepth(1);
-            const bookText = game.add.text(225, 165, 'Twas the Night Before Christmas\nA Bella Sara Holiday Poem', game.stablesManager.hoverTextSettingsMain).setAlpha(0).setOrigin(0.5).setDepth(1);
-            game.book.on('pointerover', function (pointer) {
-                game.book.setFrame('hover');
-                game.hover1.play();
-                bookText.setAlpha(1)
-            })
-            game.book.on('pointerout', function (pointer) {
-                game.book.setFrame('idle');
-                bookText.setAlpha(0)
-            })
-            game.book.on('pointerdown', function (pointer) { window.location.href = '/phasergames/book/index.html' })
-        } else {
-            game.awards = game.add.sprite(93, 165, 'awards', 'idle').setInteractive({ pixelPerfect: true });
-            // TODO: Enable this once the awards page has been added
-            // game.awards.on('pointerover', function (pointer){ game.stablesManager.pointerover(game.awards, game.hover1) } )
-            // game.awards.on('pointerout', function (pointer){ game.stablesManager.pointerout(game.awards) } )
-            // game.awards.on('pointerdown', function (pointer){ window.location.href = game.awardsLink } )
         }
 
 
