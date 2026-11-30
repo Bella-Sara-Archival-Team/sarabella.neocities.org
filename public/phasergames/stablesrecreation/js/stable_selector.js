@@ -55,6 +55,7 @@ const horses = [
     'faxon',
     'filippa',
     'fiona',
+    // 'firefly', // Need foal stables to be able to load for foals without family data
     'firewalker',
     'flora',
     'freja',
