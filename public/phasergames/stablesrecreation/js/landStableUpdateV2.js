@@ -226,12 +226,12 @@ class LandStable extends Phaser.Scene
             game.book = game.add.sprite(193, 160, 'book', 'idle').setInteractive({ pixelPerfect: true }).setDepth(1);
             const bookText = game.add.text(225, 165, 'Twas the Night Before Christmas\nA Bella Sara Holiday Poem', game.stablesManager.hoverTextSettingsMain).setAlpha(0).setOrigin(0.5).setDepth(1);
             game.book.on('pointerover', function (pointer) {
-                game.book.setFrame('hover');
+                game.book.setFrame('hover').setDepth(2);
                 game.hover1.play();
-                bookText.setAlpha(1)
+                bookText.setAlpha(1).setDepth(2)
             })
             game.book.on('pointerout', function (pointer) {
-                game.book.setFrame('idle');
+                game.book.setFrame('idle').setDepth(.9);
                 bookText.setAlpha(0)
             })
             game.book.on('pointerdown', function (pointer) { window.location.href = '/phasergames/book/index.html' })
