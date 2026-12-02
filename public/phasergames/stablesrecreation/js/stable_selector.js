@@ -6,6 +6,7 @@ const horses = [
     'peter',
     'abenaki',
     'achilles',
+    'addis',
     'akama',
     'amor',
     'andromeda',
