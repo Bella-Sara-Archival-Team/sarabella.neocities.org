@@ -104,6 +104,7 @@ const horses = [
     'obrylin',
     'parlez',
     'pauma',
+    'pedro',
     'pegasus',
     'peregrine',
     'persephone',
