@@ -24,8 +24,8 @@ class LevelHelper {
         }
   
     score = 0
-    canterSpeed = 350
-    gallopSpeed = 500
+    canterSpeed = 260 //350
+    gallopSpeed = 420 //500
     skidSpeed = 300
     runHeight = 290
     skidLoop = 0
@@ -124,7 +124,7 @@ class LevelHelper {
         }
 
         createHorse(){
-            this.phaserScene.horse = this.phaserScene.physics.add.sprite(-100, this.runHeight, `horse${this.levelNumber}`, 'canter0000')
+            /* this.phaserScene.horse = this.phaserScene.physics.add.sprite(-100, this.runHeight, `horse${this.levelNumber}`, 'canter0000')
             if (!this.phaserScene.anims.exists(`canter${this.levelNumber}`)) {
                 this.phaserScene.anims.create({
                     key: `canter${this.levelNumber}`,
@@ -133,23 +133,48 @@ class LevelHelper {
                     ] }),
                     frameRate: 20,
                     repeat: -1
-                });
+                }); */
+                this.phaserScene.horse = this.phaserScene.physics.add.sprite(-100, this.runHeight, `horse${this.levelNumber}`, 'canter0000')
+            if (!this.phaserScene.anims.exists(`canter${this.levelNumber}`)) {
                 this.phaserScene.anims.create({
+                    key: `canter${this.levelNumber}`,
+                    frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
+                        'canter0000', 'canter0001', 'canter0002', 'canter0003', 'canter0004', 'canter0005', 'canter0006', 'canter0007', 'canter0008', 'canter0009', 'canter0010', 'canter0011', 'canter0012', 'canter0013', 'canter0014', 'canter0015'
+                    ] }),
+                    frameRate: 20,
+                    repeat: -1
+                });
+                /* this.phaserScene.anims.create({
                     key: `gallop${this.levelNumber}`,
                     frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
                         'gallop0000', 'gallop0001', 'gallop0002', 'gallop0003', 'gallop0004', 'gallop0005', 'gallop0006'
                     ] }),
                     frameRate: 20,
                     repeat: -1
-                });
+                }); */
                 this.phaserScene.anims.create({
+                    key: `gallop${this.levelNumber}`,
+                    frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
+                        'run0000', 'run0001', 'run0002', 'run0003', 'run0004', 'run0005', 'run0006', 'run0007'
+                    ] }),
+                    frameRate: 20,
+                    repeat: -1
+                });
+                /* this.phaserScene.anims.create({
                     key: `jump${this.levelNumber}`,
                     frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
                         'jump0000', 'jump0001', 'jump0002', 'jump0003', 'jump0004', 'jump0005', 'jump0006', 'jump0007', 'jump0008', 'jump0009', 'jump0010', 'land0000'
                     ] }),
                     frameRate: 16
-                });
+                }); */
                 this.phaserScene.anims.create({
+                    key: `jump${this.levelNumber}`,
+                    frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
+                        'jump0000', 'jump0001', 'jump0002', 'jump0003', 'jump0004', 'jump0005', 'jump0006', 'jump0007', 'jump0008', 'jump0009', 'jump0010', 'jump0011', 'jump0012', 'jump0013', 'jump0014', 'jump0015', 'jump0016', 'jump0017', 'jump0018'
+                    ] }),
+                    frameRate: 16
+                });
+                /* this.phaserScene.anims.create({
                     key: `slideStart${this.levelNumber}`,
                     frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
                         'slide0000', 'slide0001'
@@ -168,6 +193,28 @@ class LevelHelper {
                     key: `slideEnd${this.levelNumber}`,
                     frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
                         'slide0007', 'slide0008', 'slide0009'
+                    ] }),
+                    frameRate: 20
+                }); */
+                this.phaserScene.anims.create({
+                    key: `slideStart${this.levelNumber}`,
+                    frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
+                        'buttslide0000', 'buttslide0001', 'buttslide0002', 'buttslide0003'
+                    ] }),
+                    frameRate: 20
+                });
+                this.phaserScene.anims.create({
+                    key: `slide${this.levelNumber}`,
+                    frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
+                        'buttslide0004', 'buttslide0005', 'buttslide0006', 'buttslide0007', 'buttslide0008'
+                    ] }),
+                    frameRate: 20,
+                    repeat: -1
+                });
+                this.phaserScene.anims.create({
+                    key: `slideEnd${this.levelNumber}`,
+                    frames: this.phaserScene.anims.generateFrameNumbers(`horse${this.levelNumber}`, { frames: [
+                        'stand0000', 'stand0001', 'stand0002', 'stand0003' //Temp removed slide009 for testing with Bella, who's missing a buttslide frame
                     ] }),
                     frameRate: 20
                 });
@@ -234,8 +281,8 @@ class LevelHelper {
                         y = 35
                         break;
                     case 'log':
-                        x = 10
-                        y = 20
+                        x = 40 //10
+                        y = 30 //20
                         break;
                     case 'stump':
                         x = 30
@@ -394,25 +441,25 @@ class LevelHelper {
                 this.phaserScene.data.runningSound.stop()
                 this.phaserScene.data.canterSound.stop()
                 // Start slide animation
-                if (!this.phaserScene.horse.frame.name.includes('slide')) {
+                if (!this.phaserScene.horse.frame.name.includes('slide') && !this.phaserScene.horse.frame.name.includes('stand')) {
                     this.phaserScene.horse.play(`slideStart${this.levelNumber}`)
                     this.phaserScene.data.buttslideSound.play()
                     this.skidLoop = 0
                     this.phaserScene.horse.setVelocityX(this.skidSpeed);
                     this.phaserScene.horse.body.setSize(150, 105, false).setOffset(70, 95);
                 }
-                // Loop sliding animation
-                else if ((this.phaserScene.horse.frame.name === 'slide0001' || this.phaserScene.horse.frame.name === 'slide0006') && this.skidLoop < 3) {
+                // Loop sliding animation - frame names should match last frame of slideStart and slide animations
+                else if ((this.phaserScene.horse.frame.name === 'buttslide0003' || this.phaserScene.horse.frame.name === 'buttslide0008') && this.skidLoop < 3) {
                     // console.log('Frame: ' + this.phaserScene.horse.frame.name + ' Loop: ' + this.skidLoop)
                     this.phaserScene.horse.play(`slide${this.levelNumber}`)
                     this.skidLoop += 1
                 }
-                // End slide animation
-                else if (this.phaserScene.horse.frame.name === 'slide0006' && this.skidLoop >= 3) {
+                // End slide animation - frame name should match last frame of slide animations
+                else if (this.phaserScene.horse.frame.name === 'buttslide0008' && this.skidLoop >= 3) {
                     this.phaserScene.horse.play(`slideEnd${this.levelNumber}`)
                 }
                 // Return to running after done sliding
-                else if (this.phaserScene.horse.frame.name === 'slide0009') {
+                else if (this.phaserScene.horse.frame.name === 'stand0003') {
                     this.phaserScene.horseMovement = this.horseMovements.cantering
                 }
             }
@@ -421,49 +468,70 @@ class LevelHelper {
                 this.phaserScene.data.canterSound.stop()
                 this.phaserScene.data.buttslideSound.stop()
                 // Play jump animation
-                if (!this.phaserScene.horse.frame.name.includes('jump')) {
+                if (this.phaserScene.horse.frame.name.includes('jump0018') || this.phaserScene.horse.frame.name.includes('canter') || this.phaserScene.horse.frame.name.includes('run')) {
                     this.phaserScene.horse.play(`jump${this.levelNumber}`)
                 }
                 // Adjust horse hitbox position whilst jumping
                 switch (this.phaserScene.horse.frame.name) {
+                    // TODO: These cases need to be adjusted for the updated sprites
                     case 'jump0001':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(90, 70);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(50, 50); //90, 70
                         break;
                     case 'jump0002':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 35);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 5); //110, 35
                         break;
                     case 'jump0003':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 25);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 0); //110, 25
                         break;
                     case 'jump0004':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 20);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 0); //110, 20
                         break;
                     case 'jump0005':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 20);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 0);
                         break;
                     case 'jump0006':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 20);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 0);
                         break;
                     case 'jump0007':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 20);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 0);
                         break;
                     case 'jump0008':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(115, 25);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(65, 5); //115, 25
                         break;
                     case 'jump0009':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 35);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 5);
                         break;
                     case 'jump0010':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(110, 55);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 5);
                         break;
-                        
-                    case 'land0000':
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(90, 85);
+                    case 'jump0011':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 15);
+                        break;
+                    case 'jump0012':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(75, 15);
+                        break;
+                    case 'jump0013':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(75, 25);
+                        break;
+                    case 'jump0014':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 45);
+                        break;
+                    case 'jump0015':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 55);
+                        break;
+                    case 'jump0016':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 55);
+                        break;
+                    case 'jump0017':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(60, 65);
+                        break;
+                    case 'jump0018':
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(50, 85);
                         this.phaserScene.horseMovement = this.horseMovements.cantering
                         break;
                 
                     default:
-                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(70, 95);
+                        this.phaserScene.horse.body.setSize(150, 105, false).setOffset(30, 75);
                         this.phaserScene.horseMovement = this.horseMovements.cantering
                         break;
                 }
@@ -482,21 +550,21 @@ class LevelHelper {
                 }
             }
             else if (this.phaserScene.horseMovement === this.horseMovements.galloping) {
-                if (!this.phaserScene.horse.frame.name.includes('gallop')) {
+                if (!this.phaserScene.horse.frame.name.includes('run')) {
                     this.phaserScene.data.canterSound.stop()
                     this.phaserScene.data.buttslideSound.stop()
                     this.phaserScene.horse.setVelocityX(this.gallopSpeed);
-                    this.phaserScene.horse.body.setSize(150, 105, false).setOffset(70, 95);
+                    this.phaserScene.horse.body.setSize(150, 105, false).setOffset(30, 75); //70, 95
                     this.phaserScene.horse.play(`gallop${this.levelNumber}`)
                     this.phaserScene.data.runningSound.play()
                 }
             }
             else if (this.phaserScene.horseMovement === this.horseMovements.backwards) {
-                if (!this.phaserScene.horse.frame.name.includes('gallop')) {
+                if (!this.phaserScene.horse.frame.name.includes('run')) {
                     this.phaserScene.data.canterSound.stop()
                     this.phaserScene.data.buttslideSound.stop()
                     this.phaserScene.horse.setVelocityX(-this.gallopSpeed);
-                    this.phaserScene.horse.body.setSize(150, 105, false).setOffset(70, 95);
+                    this.phaserScene.horse.body.setSize(150, 105, false).setOffset(30, 75);
                     this.phaserScene.horse.play(`gallop${this.levelNumber}`)
                     this.phaserScene.data.runningSound.play()
                 }
@@ -506,7 +574,7 @@ class LevelHelper {
                 this.phaserScene.data.buttslideSound.stop()
                 if (!this.phaserScene.horse.frame.name.includes('canter')) {
                     this.phaserScene.horse.setVelocityX(this.canterSpeed);
-                    this.phaserScene.horse.body.setSize(150, 105, false).setOffset(70, 95);
+                    this.phaserScene.horse.body.setSize(150, 105, false).setOffset(30, 75);
                     this.phaserScene.horse.play(`canter${this.levelNumber}`)
                     this.phaserScene.data.canterSound.play()
                 }

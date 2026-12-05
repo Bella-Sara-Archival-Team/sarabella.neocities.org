@@ -2,9 +2,9 @@ class LevelThree extends Phaser.Scene
 {
     debugStartX = 200
     levelEnd = 37440
-    levelTime = 67
-    canUnlockNext = false
-    addLevelRef = true
+    levelTime = 110
+    canUnlockNext = true
+    addLevelRef = false
 
     constructor ()
     {
@@ -13,7 +13,8 @@ class LevelThree extends Phaser.Scene
 
     preload ()
     {
-        this.load.atlas('horse3', './images/horseJewel.png', './images/horse.json');
+        //this.load.atlas('horse3', './images/horseJewel.png', './images/horse.json');
+        this.load.atlas('horse3', './newsprites/Jewel/spritesJewel.png', './newsprites/Jewel/spritesJewel.json');
         this.levelHelper = new LevelHelper(this, 3, this.addLevelRef)
     }
 
@@ -196,6 +197,7 @@ class LevelThree extends Phaser.Scene
             this.physics.add.sprite(25612, 328, 'gems', 'gemBlue5'),
             this.physics.add.sprite(25703, 328, 'gems', 'gemBlue5'),
             this.physics.add.sprite(25781, 212, 'gems', 'gemPink55'),
+            this.physics.add.sprite(25781, 342, 'gems', 'gemYellow75'),
             this.physics.add.sprite(25856, 328, 'gems', 'gemBlue5'),
             this.physics.add.sprite(25946, 328, 'gems', 'gemBlue5'),
             this.physics.add.sprite(26354, 232, 'gems', 'gemPink10'),
@@ -255,6 +257,27 @@ class LevelThree extends Phaser.Scene
 
         // Jumps
         this.jumpsArray = [
+            this.physics.add.sprite(1570, 355, 'jumps', 'wall'),
+            this.physics.add.sprite(3760, 370, 'jumps', 'stump'),
+            this.physics.add.sprite(4610, 360, 'jumps', 'stump'),
+            this.physics.add.sprite(6158, 360, 'jumps', 'hedge'),
+            this.physics.add.sprite(7889, 350, 'jumps', 'woodenFence'),
+            this.physics.add.sprite(10180, 365, 'jumps', 'waterTrough'),
+            this.physics.add.sprite(12338, 357, 'jumps', 'log'),
+            this.physics.add.sprite(13940, 355, 'jumps', 'stump'),
+            this.physics.add.sprite(15865, 360, 'jumps', 'hayBale'),
+            this.physics.add.sprite(17760, 352, 'jumps', 'wall'),
+            this.physics.add.sprite(20160, 350, 'jumps', 'woodenFence'),
+            this.physics.add.sprite(22288, 355, 'jumps', 'hedgeSmall'),
+            this.physics.add.sprite(23691, 347, 'jumps', 'woodenFence'),
+            this.physics.add.sprite(26077, 363, 'jumps', 'hedge'),
+            this.physics.add.sprite(26442, 348, 'jumps', 'log'),
+            this.physics.add.sprite(27650, 355, 'jumps', 'hedgeSmall'),
+            this.physics.add.sprite(30630, 365, 'jumps', 'stump'),
+            this.physics.add.sprite(34638, 343, 'jumps', 'woodenFence'),
+            this.physics.add.sprite(36291, 350, 'jumps', 'waterTrough')
+
+
             
         ]
         

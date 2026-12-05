@@ -263,7 +263,11 @@ class WaterStable extends Phaser.Scene
 
 
         // Horse Interactive
-        game.stablesManager.createHorseHitbox(230, 110, 376, 345, polish, 15, -30)   
+        if (horseData.height === 'short') {
+            game.stablesManager.createHorseHitbox(285, 190, 300, 270, polish, 0, -30)  
+        } else {
+            game.stablesManager.createHorseHitbox(230, 110, 376, 345, polish, 15, -30)  
+        }
 
             
         // Food Dispenser
@@ -321,7 +325,12 @@ class WaterStable extends Phaser.Scene
 
 
         // Horse
-        game.stablesManager.createHorse(440, 335, 90)
+
+        if (horseData.height === 'short') {
+            game.stablesManager.createHorse(440, 362, 90, 0.75)
+        } else {
+            game.stablesManager.createHorse(440, 335, 90)
+        }
             /**
              * Updates the polisher count, plays the polisher use animation
              * and updates the horse stat bars.
@@ -376,9 +385,9 @@ class WaterStable extends Phaser.Scene
                         temperatureButtons.setVisible(false)
                         temperatureBar.setFrame('perfect')
                         game.tempPerfect.play()
+                        game.stablesManager.updateBar(game.happinessBar, 0.2)
                         game.stablesManager.addToQueue(game.statBoxQueue, localeData.txtTemperature)
                     }
-                    game.stablesManager.updateBar(game.happinessBar, 0.2)
                     game.tempChange.play()
                     temperatureBG.play(`BG_${temp}`)
                 }

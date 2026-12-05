@@ -1,9 +1,9 @@
 class LevelTwo extends Phaser.Scene 
 {
-    debugStartX = 30000
+    debugStartX = 200
     levelEnd = 31628
-    levelTime = 67
-    canUnlockNext = false
+    levelTime = 90
+    canUnlockNext = true
     addLevelRef = false
 
     constructor ()
@@ -13,7 +13,8 @@ class LevelTwo extends Phaser.Scene
 
     preload ()
     {
-        this.load.atlas('horse2', './images/horseFiona.png', './images/horse.json');
+        //this.load.atlas('horse2', './images/horseFiona.png', './images/horse.json');
+        this.load.atlas('horse2', './newsprites/Fiona/spritesFiona.png', './newsprites/Fiona/spritesFiona.json');
         this.levelHelper = new LevelHelper(this, 2, this.addLevelRef)
     }
 
