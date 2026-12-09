@@ -71,7 +71,7 @@ function initializeSerieData()
         serieHeaderLink.innerHTML = out[0].series_name;
 
         let serieReleaseDate = document.getElementById("serie-release-date");
-        if (out[0].release_date == "")
+        if (out[0].release_date == null)
             serieReleaseDate.parentElement.style.display = 'none';
         else
             serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
@@ -92,7 +92,7 @@ function initializeSerieData()
         nextBtn.onclick = (e) => 
             { 
                 let nextSerie = serieIndex + 1;
-                if (serieIndex >= series.length)
+                if (nextSerie >= series.length)
                     nextSerie = 0;
                 window.location.href = window.location.href.replace(series[serieIndex].toLowerCase(), series[nextSerie].toLowerCase());
             }
@@ -100,7 +100,7 @@ function initializeSerieData()
         prevBtn.onclick = (e) => 
             { 
                 let prevSerie = serieIndex - 1;
-                if (serieIndex < 0)
+                if (prevSerie < 0)
                     prevSerie = series.length - 1;
                 window.location.href = window.location.href.replace(series[serieIndex].toLowerCase(), series[prevSerie].toLowerCase());
             }
