@@ -166,7 +166,11 @@
         </div>
 
         <script>
-            let id = "Sil"; // TODO: don't hardcode the serie id
+            const searchQueryString = window.location.search;
+            const urlParameters = new URLSearchParams(searchQueryString);
+            let id = urlParameters.get('series')
+
+
             let url = `http://78.154.103.53:12306/series/${id}`;
 
             fetch(url)
