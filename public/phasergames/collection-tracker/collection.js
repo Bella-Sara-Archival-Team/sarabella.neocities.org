@@ -38,6 +38,13 @@ const series = [
 const searchQueryString = window.location.search;
 const urlParameters = new URLSearchParams(searchQueryString);
 const serieID = urlParameters.get('series')
+
+// Default to first serie if no param is found
+if (serieID ===  null)
+{
+    window.location.href = `${window.location.href}?series=${series[0].toLowerCase()}`;
+}
+
 let serieIndex = 0;
 for(let i = 0; i < series.length; i++)
 {
