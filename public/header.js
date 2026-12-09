@@ -24,6 +24,10 @@ document.write('<div class="header-container">\
 <a class="navMainIcon" href="https://bellasara.com/"><img src="/images/nav/Icons/besa_icon.png" title="Bella Sara Official Site!" class="navMainIcon"><br></a>\
 <a class="navIconText" href="https://bellasara.com/" data-il8n="header_besaofficial_btn">BeSa Official</a>\
 </div>\
+<div class="navIcon">\
+<a class="navMainIcon" href="/phasergames/collection-tracker/index.html"><img src="/images/nav/Icons/castle_logo.png" title="Collection Tracker" class="navMainIcon"><br></a>\
+<a class="navIconText" href="/phasergames/collection-tracker/index.html" data-il8n="header_collectiontracker_btn">Collection Tracker</a>\
+</div>\
 </div>\
 </div>\
 \
