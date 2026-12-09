@@ -38,21 +38,28 @@ const series = [
 const searchQueryString = window.location.search;
 const urlParameters = new URLSearchParams(searchQueryString);
 const serieID = urlParameters.get('series')
-
-// Default to first serie if no param is found
-if (serieID ===  null)
-{
-    window.location.href = `${window.location.href}?series=${series[0]}`;
-}
-
 let serieIndex = 0;
-for(let i = 0; i < series.length; i++)
+
+function initializePage()
 {
-    if (series[i] === serieID)
+    // Default to first serie if no param is found
+    if (serieID ===  null)
     {
-        serieIndex = i;
-        break;
+        window.location.href = `${window.location.href}?series=${series[0]}`;
+        return;
     }
+
+    for(let i = 0; i < series.length; i++)
+    {
+        if (series[i] === serieID)
+        {
+            serieIndex = i;
+            break;
+        }
+    }
+
+    initializeSerieData();
+    // initializeCardsData(); // TODO : Uncomment once the endpoint is enabled
 }
 
 // Query Serie
@@ -172,3 +179,5 @@ function initializeCardsData()
     })
     .catch(err => console.log(err));
 }
+
+initializePage();
