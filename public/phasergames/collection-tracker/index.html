@@ -26,7 +26,7 @@
     </head>
 
     <script src="/save.js"></script>
-<script src="/language.js"></script>
+    <script src="/language.js"></script>
 
     <body style="text-align: center;"  onload="loadLanguagePref(); setupUserDropdown()"></body>
         <script src="/header.js"></script>
@@ -180,10 +180,16 @@
                 serieHeaderLink.innerHTML = out[0].series_name;
 
                 let serieReleaseDate = document.getElementById("serie-release-date");
-                serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
+                if (out[0].release_date == "")
+                    serieReleaseDate.parentElement.style.display = 'none';
+                else
+                    serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
 
                 let serieReleaseCountries = document.getElementById("serie-release-countries");
-                serieReleaseCountries.innerHTML = out[0].release_countries;
+                if (out[0].release_countries == "")
+                    serieReleaseCountries.parentElement.style.display = 'none';
+                else
+                    serieReleaseCountries.innerHTML = out[0].release_countries;
 
                 let serieDescription = document.getElementById("serie-description");
                 serieDescription.innerHTML = out[0].desc_text;
