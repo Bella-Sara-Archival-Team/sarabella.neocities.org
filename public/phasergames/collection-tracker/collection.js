@@ -1,0 +1,167 @@
+const series = [
+    "Sil",
+    "Gol",
+    "Cop",
+    "WiW",
+    "1st",
+    "2nd",
+    "NoL",
+    "AnL",
+    "Myth",
+    "NaL",
+    "MaF",
+    "BaB",
+    "Tre",
+    "Roy",
+    "BeB",
+    "Sun",
+    "MnF",
+    "Stl",
+    "Spr",
+    "Sum",
+    "Win",
+    "BBS",
+    "Chibi",
+    "HNN",
+    "Foals",
+    "PlP",
+    "PuP",
+    "ToP",
+    "HMP",
+    "FlP",
+    "BaBC",
+    "DrC",
+    "Hal",
+    "Pro"
+]
+
+const searchQueryString = window.location.search;
+const urlParameters = new URLSearchParams(searchQueryString);
+const serieID = urlParameters.get('series')
+let serieIndex = 0;
+for(let i = 0; i < series.length; i++)
+{
+    if (series[i].toLowerCase() === serieID.toLowerCase())
+    {
+        serieIndex = i;
+        break;
+    }
+}
+
+// Query Serie
+function initializeSerieData()
+{
+    let url = `http://78.154.103.53:12306/series/${serieID}`;
+
+    fetch(url)
+    .then(res => res.json())
+    .then(out => {
+        console.log(out[0])
+
+        // Setup the Serie UI based on db data
+        let serieHeaderLink = document.getElementById("serie-wiki-link");
+        serieHeaderLink.href = `https://bellasara.wiki.gg/wiki/${out[0].wiki_link}`;
+        serieHeaderLink.innerHTML = out[0].series_name;
+
+        let serieReleaseDate = document.getElementById("serie-release-date");
+        if (out[0].release_date == "")
+            serieReleaseDate.parentElement.style.display = 'none';
+        else
+            serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
+
+        let serieReleaseCountries = document.getElementById("serie-release-countries");
+        if (out[0].release_countries == "")
+            serieReleaseCountries.parentElement.style.display = 'none';
+        else
+            serieReleaseCountries.innerHTML = out[0].release_countries;
+
+        let serieDescription = document.getElementById("serie-description");
+        serieDescription.innerHTML = out[0].desc_text;
+
+        let serieLogo = document.getElementById("serie-logo");
+        serieLogo.src = `./images/series/${serieID}.png`;
+
+        let nextBtn = document.getElementById("next-serie-btn");
+        nextBtn.onclick = (e) => 
+            { 
+                let nextSerie = serieIndex + 1;
+                if (serieIndex >= series.length)
+                    nextSerie = 0;
+                window.location.href = window.location.href.replace(series[serieIndex].toLowerCase(), series[nextSerie].toLowerCase());
+            }
+        let prevBtn = document.getElementById("prev-serie-btn");
+        prevBtn.onclick = (e) => 
+            { 
+                let prevSerie = serieIndex - 1;
+                if (serieIndex < 0)
+                    prevSerie = series.length - 1;
+                window.location.href = window.location.href.replace(series[serieIndex].toLowerCase(), series[prevSerie].toLowerCase());
+            }
+    })
+    .catch(err => console.log(err));
+
+    function formatReleaseDate(inputDate, knowsMonth)
+    {
+        let date = "";
+        let splitInputDate = inputDate.split("-");
+        let year = splitInputDate[0];
+
+        if (!knowsMonth){
+            date = year;
+        }
+        else{
+            date = `${getMonthFromNumber(splitInputDate[1])} ${year}`;
+        }
+        
+        return date;
+    }
+
+    function getMonthFromNumber(inputMonth)
+    {
+        switch (inputMonth)
+        {
+            case "01": return "January";
+            case "02": return "February";
+            case "03": return "March";
+            case "04": return "April";
+            case "05": return "May";
+            case "06": return "June";
+            case "07": return "July";
+            case "08": return "August";
+            case "09": return "September";
+            case "10": return "October";
+            case "11": return "November";
+            case "12": return "December";
+        }
+    }
+}
+
+// Query Cards
+function initializeCardsData()
+{
+    let url = `http://78.154.103.53:12306/cards/${serieID}`;
+
+    fetch(url)
+    .then(res => res.json())
+    .then(out => {
+        console.log(out[0])
+
+        // Setup the cards from the serie
+        let container = document.getElementById('collection');
+        for (let i = 0; i < out[0].total_number; i++)
+        {
+            let cardDiv = document.createElement('div');
+            container.appendChild(cardDiv);
+            let cardImg = document.createElement('img');
+            cardDiv.appendChild(cardImg);
+
+            cardImg.src = `https://bellasara.wiki.gg/images/${out[0].image}`
+            cardDiv.innerHTML = `<br> ☑ Have  ☆ ISO` // TODO : Set as tickboxes + save data
+            // ☐, class="have"
+        }
+
+        let fullSetAmount = document.getElementById('serie-fullset-amount');
+        fullSetAmount.innerHTML = out[0].total_number;
+    })
+    .catch(err => console.log(err));
+}

@@ -27,6 +27,7 @@
 
     <script src="/save.js"></script>
     <script src="/language.js"></script>
+    <script src="./collection.js"></script>
 
     <body style="text-align: center;"  onload="loadLanguagePref(); setupUserDropdown()"></body>
         <script src="/header.js"></script>
@@ -80,7 +81,7 @@
             <hr>
 
             <div style="width: 100%; display:flex; flex-flow:row wrap;">
-                <p style="float: left; text-align: left; width: calc(50% - 210px); padding-left: 10px ;">Next</p>
+                <p style="float: left; text-align: left; width: calc(50% - 210px); padding-left: 10px ;" id="next-serie-btn">Next</p>
                 <div style="width: 400px; padding: 20px 0;">
                     <button>Have/ISO</button>
                     <button>Language</button>
@@ -88,7 +89,7 @@
                     <button>Artist</button>
                     <button>Herd</button>
                 </div>
-                <p style="float: right; text-align: right; width: calc(50% - 210px); padding-right: 10px">Previous</p>
+                <p style="float: right; text-align: right; width: calc(50% - 210px); padding-right: 10px" id="prev-serie-btn">Previous</p>
             </div> 
 
             <div id="collection" style="max-width: 100%; display: flex; flex-wrap: wrap; justify-content: center; font-size: medium;">
@@ -96,111 +97,7 @@
         </div>
 
         <script>
-            const searchQueryString = window.location.search;
-            const urlParameters = new URLSearchParams(searchQueryString);
-            const id = urlParameters.get('series')
-
-            // Query Serie
-            function initializeSerieData()
-            {
-                let url = `http://78.154.103.53:12306/series/${id}`;
-
-                fetch(url)
-                .then(res => res.json())
-                .then(out => {
-                    console.log(out[0])
-
-                    // Setup the Serie UI based on db data
-                    let serieHeaderLink = document.getElementById("serie-wiki-link");
-                    serieHeaderLink.href = `https://bellasara.wiki.gg/wiki/${out[0].wiki_link}`;
-                    serieHeaderLink.innerHTML = out[0].series_name;
-
-                    let serieReleaseDate = document.getElementById("serie-release-date");
-                    if (out[0].release_date == "")
-                        serieReleaseDate.parentElement.style.display = 'none';
-                    else
-                        serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
-
-                    let serieReleaseCountries = document.getElementById("serie-release-countries");
-                    if (out[0].release_countries == "")
-                        serieReleaseCountries.parentElement.style.display = 'none';
-                    else
-                        serieReleaseCountries.innerHTML = out[0].release_countries;
-
-                    let serieDescription = document.getElementById("serie-description");
-                    serieDescription.innerHTML = out[0].desc_text;
-
-                    let serieLogo = document.getElementById("serie-logo");
-                    serieLogo.src = `./images/series/${id}.png`;
-                })
-                .catch(err => console.log(err));
-
-                function formatReleaseDate(inputDate, knowsMonth)
-                {
-                    let date = "";
-                    let splitInputDate = inputDate.split("-");
-                    let year = splitInputDate[0];
-
-                    if (!knowsMonth){
-                        date = year;
-                    }
-                    else{
-                        date = `${getMonthFromNumber(splitInputDate[1])} ${year}`;
-                    }
-                    
-                    return date;
-                }
-
-                function getMonthFromNumber(inputMonth)
-                {
-                    switch (inputMonth)
-                    {
-                        case "01": return "January";
-                        case "02": return "February";
-                        case "03": return "March";
-                        case "04": return "April";
-                        case "05": return "May";
-                        case "06": return "June";
-                        case "07": return "July";
-                        case "08": return "August";
-                        case "09": return "September";
-                        case "10": return "October";
-                        case "11": return "November";
-                        case "12": return "December";
-                    }
-                }
-            }
             initializeSerieData();
-
-            // Query Cards
-            function initializeCardsData()
-            {
-                let url = `http://78.154.103.53:12306/cards/${id}`;
-
-                fetch(url)
-                .then(res => res.json())
-                .then(out => {
-                    console.log(out[0])
-
-                    // Setup the cards from the serie
-                    let container = document.getElementById('collection');
-                    for (let i = 0; i < out[0].total_number; i++)
-                    {
-                        let cardDiv = document.createElement('div');
-                        container.appendChild(cardDiv);
-                        let cardImg = document.createElement('img');
-                        cardDiv.appendChild(cardImg);
-
-                        cardImg.src = `https://bellasara.wiki.gg/images/${out[0].image}`
-                        cardDiv.innerHTML = `<br> ☑ Have  ☆ ISO` // TODO : Set as tickboxes + save data
-                        // ☐, class="have"
-                    }
-
-                    let fullSetAmount = document.getElementById('serie-fullset-amount');
-                    fullSetAmount.innerHTML = out[0].total_number;
-                })
-                .catch(err => console.log(err));
-            }
             // initializeCardsData(); // TODO : Uncomment once the endpoint is enabled
         </script>
         
