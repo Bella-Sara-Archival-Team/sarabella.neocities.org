@@ -1,38 +1,38 @@
 const series = [
-    "Sil",
-    "Gol",
-    "Cop",
-    "WiW",
+    "sil",
+    "gol",
+    "cop",
+    "wiw",
     "1st",
     "2nd",
-    "NoL",
-    "AnL",
-    "Myth",
-    "NaL",
-    "MaF",
-    "BaB",
-    "Tre",
-    "Roy",
-    "BeB",
-    "Sun",
-    "MnF",
-    "Stl",
-    "Spr",
-    "Sum",
-    "Win",
-    "BBS",
-    "Chibi",
-    "HNN",
-    "Foals",
-    "PlP",
-    "PuP",
-    "ToP",
-    "HMP",
-    "FlP",
-    "BaBC",
-    "DrC",
-    "Hal",
-    "Pro"
+    "nol",
+    "anl",
+    "myth",
+    "nal",
+    "maf",
+    "bab",
+    "tre",
+    "roy",
+    "beb",
+    "sun",
+    "mnf",
+    "stl",
+    "spr",
+    "sum",
+    "win",
+    "bbs",
+    "chibi",
+    "hnn",
+    "foals",
+    "plp",
+    "pup",
+    "top",
+    "hmp",
+    "flp",
+    "babc",
+    "drc",
+    "hal",
+    "pro"
 ]
 
 const searchQueryString = window.location.search;
@@ -42,13 +42,13 @@ const serieID = urlParameters.get('series')
 // Default to first serie if no param is found
 if (serieID ===  null)
 {
-    window.location.href = `${window.location.href}?series=${series[0].toLowerCase()}`;
+    window.location.href = `${window.location.href}?series=${series[0]}`;
 }
 
 let serieIndex = 0;
 for(let i = 0; i < series.length; i++)
 {
-    if (series[i].toLowerCase() === serieID.toLowerCase())
+    if (series[i] === serieID)
     {
         serieIndex = i;
         break;
@@ -94,7 +94,7 @@ function initializeSerieData()
                 let nextSerie = serieIndex + 1;
                 if (nextSerie >= series.length)
                     nextSerie = 0;
-                window.location.href = window.location.href.replace(series[serieIndex].toLowerCase(), series[nextSerie].toLowerCase());
+                window.location.href = window.location.href.replace(series[serieIndex], series[nextSerie]);
             }
         let prevBtn = document.getElementById("prev-serie-btn");
         prevBtn.onclick = (e) => 
@@ -102,7 +102,7 @@ function initializeSerieData()
                 let prevSerie = serieIndex - 1;
                 if (prevSerie < 0)
                     prevSerie = series.length - 1;
-                window.location.href = window.location.href.replace(series[serieIndex].toLowerCase(), series[prevSerie].toLowerCase());
+                window.location.href = window.location.href.replace(series[serieIndex], series[prevSerie]);
             }
     })
     .catch(err => console.log(err));
