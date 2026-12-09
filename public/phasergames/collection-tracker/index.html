@@ -36,11 +36,11 @@
         <div id="mainDiv" class="content textbox-parent" style="padding-top: 10px; padding-bottom: 10px; justify-content: center; display: block;">
 
             <div id="series-info" style="display:flex; flex-flow:row wrap;">
-                <img class="series-logo" src="./images/series/Sil.png">
+                <img class="series-logo" id="serie-logo">
                 <div id="series-info-text" >
-                    <h2><a href="https://bellasara.wiki.gg/wiki/%22Bella_Silver%22">Bella Silver</a></h2>
-                    <p>Release Date: September 2005</p>
-                    <p>Release Countries: Denmark, Sweden, Norway</p>
+                    <h2><a href="https://bellasara.wiki.gg" id="serie-wiki-link"></a></h2>
+                    <p>Release Date: <span id="serie-release-date"></span></p>
+                    <p>Release Countries: <span id="serie-release-countries"></span></p>
                 </div>
                 <div id="series-stats">
                     <div style="width: 100%; display:flex; flex-flow:row wrap;">
@@ -75,7 +75,7 @@
 
             </div>
 
-            <p style="text-align: left;">Bella Slver was the first Bella series to ever be released. The cards have a silver border with white stars and have a "P" in the upper right hand corner.</p>
+            <p style="text-align: left;" id="serie-description"></p>
 
             <hr>
 
@@ -166,17 +166,67 @@
         </div>
 
         <script>
-            console.log("HI!")
-            
-            let url = 'http://78.154.103.53:12306/testdata';
+            let id = "Sil"; // TODO: don't hardcode the serie id
+            let url = `http://78.154.103.53:12306/series/${id}`;
 
             fetch(url)
             .then(res => res.json())
-            .then(out =>
-            console.log('Checkout this JSON! ', out[0]))
+            .then(out => {
+                console.log(out[0])
+
+                // Setup the Serie UI based on db data
+                let serieHeaderLink = document.getElementById("serie-wiki-link");
+                serieHeaderLink.href = `https://bellasara.wiki.gg/wiki/${out[0].wiki_link}`;
+                serieHeaderLink.innerHTML = out[0].series_name;
+
+                let serieReleaseDate = document.getElementById("serie-release-date");
+                serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
+
+                let serieReleaseCountries = document.getElementById("serie-release-countries");
+                serieReleaseCountries.innerHTML = out[0].release_countries;
+
+                let serieDescription = document.getElementById("serie-description");
+                serieDescription.innerHTML = out[0].desc_text;
+
+                let serieLogo = document.getElementById("serie-logo");
+                serieLogo.src = `./images/series/${id}.png`;
+            })
             .catch(err => console.log(err));
 
-            
+            function formatReleaseDate(inputDate, knowsMonth)
+            {
+                let date = "";
+                let splitInputDate = inputDate.split("-");
+                let year = splitInputDate[0];
+
+                if (!knowsMonth){
+                    date = year;
+                }
+                else{
+                    date = `${getMonthFromNumber(splitInputDate[1])} ${year}`;
+                }
+                
+                return date;
+            }
+
+            function getMonthFromNumber(inputMonth)
+            {
+                switch (inputMonth)
+                {
+                    case "01": return "January";
+                    case "02": return "February";
+                    case "03": return "March";
+                    case "04": return "April";
+                    case "05": return "May";
+                    case "06": return "June";
+                    case "07": return "July";
+                    case "08": return "August";
+                    case "09": return "September";
+                    case "10": return "October";
+                    case "11": return "November";
+                    case "12": return "December";
+                }
+            }
         </script>
         
         <div id="footer" class="footer">
