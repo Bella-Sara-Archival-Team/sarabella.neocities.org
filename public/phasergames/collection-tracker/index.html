@@ -48,28 +48,28 @@
                         <div class="meter">
                             <span style="width: 50%"></span>
                         </div>
-                        <span class="meter-label">222/222</span>
+                        <span class="meter-label">222/<span id="serie-fullset-amount">222</span></span>
                     </div>
                     <div style="width: 100%; display:flex; flex-flow:row wrap;">
                         <span class="meter-label" style="width: 75px;">Base Set</span>
                         <div class="meter">
                             <span style="width: 50%"></span>
                         </div>
-                        <span class="meter-label">0/0</span>
+                        <span class="meter-label">0/<span id="serie-baseset-amount">0</span></span>
                     </div>
                     <div style="width: 100%; display:flex; flex-flow:row wrap;">
                         <span class="meter-label" style="width: 75px;">Foils</span>
                         <div class="meter">
                             <span style="width: 50%"></span>
                         </div>
-                        <span class="meter-label">0/0</span>
+                        <span class="meter-label">0/<span id="serie-foils-amount">0</span></span>
                     </div>
                     <div style="width: 100%; display:flex; flex-flow:row wrap;">
                         <span class="meter-label" style="width: 75px;">Promos</span>
                         <div class="meter nostripes">
                             <span style="width: 100%"></span>
                         </div>
-                        <span class="meter-label">0/0</span>
+                        <span class="meter-label">0/<span id="serie-promos-amount">0</span></span>
                     </div>
                 </div>
 
@@ -195,6 +195,9 @@
                         cardDiv.innerHTML = `<br> ☑ Have  ☆ ISO` // TODO : Set as tickboxes + save data
                         // ☐, class="have"
                     }
+
+                    let fullSetAmount = document.getElementById('serie-fullset-amount');
+                    fullSetAmount.innerHTML = out[0].total_number;
                 })
                 .catch(err => console.log(err));
             }
