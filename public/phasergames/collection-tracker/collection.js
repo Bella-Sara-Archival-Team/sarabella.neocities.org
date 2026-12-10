@@ -178,11 +178,11 @@ function initializeCardsData()
                     base++;
                     break;
                 case 4:
-                case 6:
                     foil++;
                     isFoil = true;
                     break;
                 case 5:
+                case 6:
                 case 7:
                 case 8:
                     promo++;
@@ -236,15 +236,10 @@ function initializeCardsData()
                     }
                 }
 
-                let fullSetMeter = document.getElementById('serie-fullset-amount-owned-meter');
-                let baseSetMeter = document.getElementById('serie-baseset-amount-owned-meter');
-                let foilSetMeter = document.getElementById('serie-foils-amount-owned-meter');
-                let promoSetMeter = document.getElementById('serie-promos-amount-owned-meter');
-
-                fullSetMeter.style.width = ((parseInt(fullSetAmountOwned.innerHTML) * 100) / out.length) + "%";
-                baseSetMeter.style.width = ((parseInt(baseSetAmountOwned.innerHTML) * 100) / out.length) + "%";
-                foilSetMeter.style.width = ((parseInt(foilSetAmountOwned.innerHTML) * 100) / out.length) + "%";
-                promoSetMeter.style.width = ((parseInt(promoSetAmountOwned.innerHTML) * 100) / out.length) + "%";
+                setMeterSize('serie-fullset-amount-owned-meter', fullSetAmountOwned, out.length);
+                setMeterSize('serie-baseset-amount-owned-meter', baseSetAmountOwned, out.length);
+                setMeterSize('serie-foils-amount-owned-meter', foilSetAmountOwned, out.length);
+                setMeterSize('serie-promos-amount-owned-meter', promoSetAmountOwned, out.length);
             }
 
             let haveTickBoxLabel = document.createElement('label');
@@ -260,31 +255,32 @@ function initializeCardsData()
         let fullSetAmount = document.getElementById('serie-fullset-amount');
         fullSetAmount.innerHTML = out.length;
 
-        let baseSetAmount = document.getElementById('serie-baseset-amount');
-        if (out.length == base || base == 0){
-            // There's only base cards OR no base cards at all (eg: promos)
-            baseSetAmount.parentElement.parentElement.style.display = 'none';
-        }
-        else{
-            baseSetAmount.innerHTML = base;
+        setOwnedAmount('serie-baseset-amount', out.length, base);
+        setOwnedAmount('serie-foils-amount', out.length, foil);
+        setOwnedAmount('serie-promos-amount', out.length, promo);
+
+        function setOwnedAmount(id, totalAmount, ownedAmount)
+        {
+            let setAmount = document.getElementById(id);
+            if (totalAmount == ownedAmount || ownedAmount == 0) {
+                // There's only this type of cards OR none of this type of cards
+                setAmount.parentElement.parentElement.style.display = 'none';
+            }
+            else{
+                setAmount.innerHTML = promo;
+            }
         }
 
-        let foilSetAmount = document.getElementById('serie-foils-amount');
-        if (foil == 0) {
-            // There's no foil cards, no need to show the stat bar for them
-            foilSetAmount.parentElement.parentElement.style.display = 'none';
-        }
-        else{
-            foilSetAmount.innerHTML = foil;
-        }
-
-        let promoSetAmount = document.getElementById('serie-promos-amount');
-        if (out.length == promo || promo == 0) {
-            // There's only promo cards OR no promo cards
-            promoSetAmount.parentElement.parentElement.style.display = 'none';
-        }
-        else{
-            promoSetAmount.innerHTML = promo;
+        function setMeterSize(idMeter, ownedAmount, totalAmount) {
+            let meter = document.getElementById(idMeter);
+            let amount = ((parseInt(ownedAmount.innerHTML) * 100) / totalAmount)
+            if (amount == 100) {
+                meter.parentElement.className = "meter nostripes";
+            }
+            else{
+                meter.parentElement.className = "meter";
+            }
+            meter.style.width = amount + "%";
         }
     })
     .catch(err => console.log(err));
