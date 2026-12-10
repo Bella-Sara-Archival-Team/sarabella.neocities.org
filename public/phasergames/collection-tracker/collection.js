@@ -37,7 +37,11 @@ const series = [
 
 const searchQueryString = window.location.search;
 const urlParameters = new URLSearchParams(searchQueryString);
-const serieID = urlParameters.get('series')
+const serieID = urlParameters.get('series');
+const language = urlParameters.get('language');
+const rarity = urlParameters.get('rarity');
+const artist = urlParameters.get('artist');
+const herd = urlParameters.get('herd');
 let serieIndex = 0;
 
 function initializePage()
@@ -58,8 +62,16 @@ function initializePage()
         }
     }
 
+    let url = `http://78.154.103.53:12306/cards/${serieID}`;
+    if (rarity !== null) {
+        url += `/${rarity}`;
+    }
+    else if (artist !== null) {
+        url += `/${artist}`;
+    }
+
     initializeSerieData();
-    initializeCardsData(); 
+    initializeCardsData(url); 
 }
 
 // Query Serie
@@ -154,10 +166,8 @@ function initializeSerieData()
 }
 
 // Query Cards
-function initializeCardsData()
+function initializeCardsData(url)
 {
-    let url = `http://78.154.103.53:12306/cards/${serieID}`;
-
     fetch(url)
     .then(res => res.json())
     .then(out => {
