@@ -37,16 +37,18 @@ const series = [
 
 const searchQueryString = window.location.search;
 const urlParameters = new URLSearchParams(searchQueryString);
-const serieID = urlParameters.get('series');
 const language = urlParameters.get('language');
 const rarity = urlParameters.get('rarity');
 const artist = urlParameters.get('artist');
 const herd = urlParameters.get('herd');
 const reversedOrdering = urlParameters.get('reversed');
 const orderingType = urlParameters.get('ordering');
+let serieID = urlParameters.get('series');
 let serieIndex = 0;
 
-let serieJSON;
+let cards = [];
+
+let serieJSON; // TODO: get the /series json and then filter from there the current serie data
 let cardsJSON;
 let artJSON;
 let artistsJSON;
@@ -54,10 +56,8 @@ let artistsJSON;
 function initializePage()
 {
     // Default to first serie if no param is found
-    if (serieID ===  null)
-    {
-        window.location.href = `${window.location.href}?series=${series[0]}`;
-        return;
+    if (serieID ===  null) {
+        serieID = series[0];
     }
 
     for(let i = 0; i < series.length; i++)
@@ -87,17 +87,22 @@ function initializePage()
                 console.log(out)
                 artJSON = out;
                 
-                let cards = filterData(serieID, rarity, artist, language, herd)
-                cards = orderData(orderingType, reversedOrdering, cards);
-
-                initializeSerieData();
-                initializeCardsData(cards); 
+                updatePage();
             })
             .catch(err => console.log(err));
         })
         .catch(err => console.log(err));
     })
     .catch(err => console.log(err));
+}
+
+function updatePage()
+{
+    let cards = filterData(serieID, rarity, artist, language, herd)
+    cards = orderData(orderingType, reversedOrdering, cards);
+
+    initializeSerieData();
+    initializeCardsData(cards); 
 }
 
 // Query Serie
@@ -141,7 +146,9 @@ function initializeSerieData()
         nextBtn.innerHTML = `Next (${series[nextSerie].toUpperCase()})`;
         nextBtn.onclick = (e) => 
             { 
-                window.location.href = window.location.href.replace(series[serieIndex], series[nextSerie]);
+                serieIndex = nextSerie;
+                serieID = series[nextSerie];
+                updatePage();
             }
 
         let prevBtn = document.getElementById("prev-serie-btn");
@@ -151,7 +158,9 @@ function initializeSerieData()
         prevBtn.innerHTML = `Previous (${series[prevSerie].toUpperCase()})`;
         prevBtn.onclick = (e) => 
             { 
-                window.location.href = window.location.href.replace(series[serieIndex], series[prevSerie]);
+                serieIndex = prevSerie;
+                serieID = series[prevSerie];
+                updatePage();
             }
     })
     .catch(err => console.log(err));
@@ -195,6 +204,10 @@ function initializeSerieData()
 // Query Cards
 function initializeCardsData(out)
 {
+    for (let i = cards.length - 1; i >= 0; i--) {
+        cards[i].remove();
+    }
+
     let foil = 0;
     let promo = 0;
     let base = 0;
@@ -248,6 +261,7 @@ function initializeCardsData(out)
         cardDiv.appendChild(haveTickBoxLabel);
 
         cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
+        cards.push(cardDiv);
     }
 
     let fullSetAmount = document.getElementById('serie-fullset-amount');
