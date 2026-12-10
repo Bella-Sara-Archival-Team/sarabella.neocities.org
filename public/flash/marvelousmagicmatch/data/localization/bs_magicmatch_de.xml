@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<root>
+		<unicode>true</unicode>
+	
+		<titleTxt><FONT SIZE="20">Geheimnisvolle Zauberpäckchen</FONT></titleTxt>
+		<txtMarvelousTitle><FONT SIZE="50"><B>Geheimnisvolle</B></FONT></txtMarvelousTitle>
+		<txtMagicTitle><FONT SIZE="50"><B>Zauberpäckchen</B></FONT></txtMagicTitle>
+		<txtMatchTitle><FONT SIZE="60"><B> </B></FONT></txtMatchTitle>
+		
+		<playBtnTxt><FONT SIZE="20"><B>Spielen</B></FONT></playBtnTxt>
+		<helpBtnTxt><FONT SIZE="20"><B>Hilfe</B></FONT></helpBtnTxt>
+		
+		<howPlayTxt><FONT SIZE="60"><P>So geht's:</P></FONT></howPlayTxt>
+		<howPlaySubTxtA>
+			<FONT SIZE="30"><B>Benutze Deinen Zauberstab und klick auf fünf der neun Päckchen.</B></FONT>
+		</howPlaySubTxtA>
+		<howPlaySubTxtB>
+			<FONT SIZE="30"><B>Benutze Deinen Zauberstab und klick auf fünf der neun Päckchen. &#13; Finde dreimal den gleichen Preis, dann darfst du ihn behalten.</B></FONT>
+		</howPlaySubTxtB>
+		<howPlaySubTxtC>
+			<FONT SIZE="30"><B>Benutze Deinen Zauberstab und klick auf fünf der neun Päckchen. &#13; Finde dreimal den gleichen Preis, dann darfst du ihn behalten. &#13; Denk daran, dass du jeden Tag nur einmal spielen darfst!</B></FONT>
+		</howPlaySubTxtC>
+		
+		<instructionsTxt>
+			<FONT SIZE="13"><P>Klick mit deinem Zauberstab auf die Päckchen, dann siehst du, was drin ist. &#13; Wenn du dreimal das gleiche findest, darfst du es behalten!</P></FONT>
+		</instructionsTxt>
+		
+		<boxesRemainTxt>
+			<FONT SIZE="18"><B>So viele Päckchen kannst du noch öffnen:</B></FONT>
+		</boxesRemainTxt>
+		
+		<resultLossTxt>
+			<FONT SIZE="16"><P>Wie schade! &#13; Komm doch morgen noch mal zurück und versuch es noch mal!</P></FONT>
+		</resultLossTxt>
+		<resultCommonTxt>
+			<FONT SIZE="16"><P>Du hast ein 0 gewonnen. &#13; Super! &#13; Morgen kannst du es noch mal versuchen!</P></FONT>
+		</resultCommonTxt>
+		<resultUncommonTxt>
+			<FONT SIZE="16"><P>Du hast ein 0 gewonnen. &#13; So einen sieht man nicht jeden Tag! &#13; Morgen kannst du es noch mal versuchen!</P></FONT>
+		</resultUncommonTxt>
+		<resultRareTxt>
+			<FONT SIZE="16"><P>Du hast ein 0 gewonnen. &#13; Das ist ein seltener und ganz besonderer Preis! &#13; Morgen kannst du es noch mal versuchen!</P></FONT>
+		</resultRareTxt>
+		
+		<cottageBtnTxt><FONT SIZE="20"><B>Landhaus</B></FONT></cottageBtnTxt>
+		
+		<playedTodayTxt>
+			<FONT SIZE="16"><P>Es tut uns leid, aber du hast heute schon mal gespielt. &#13; Komm morgen noch mal zurück und versuch es noch mal!</P></FONT>
+		</playedTodayTxt>
+		
+		
+</root>

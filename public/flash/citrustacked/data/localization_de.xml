@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<root>
+	<gameTitle>Citrustacked</gameTitle>
+	<story_mode_btn>Geschichte!</story_mode_btn>
+	<practice_mode_btn>Übung</practice_mode_btn>
+	<howtoplay_btn>Spielregeln</howtoplay_btn>
+	<help_btn>Hilfe</help_btn>
+	<quit_btn>Aufhören</quit_btn>
+	<back_btn>Zurück</back_btn>
+	<play_again_btn>Nochmal spielen</play_again_btn>
+	<continue_btn>Weiter</continue_btn>
+	<try_again_btn>Neuer Versuch</try_again_btn>
+	<return_btn>Bella Sara Weltkarte</return_btn>
+	<score_label>Punktzahl</score_label>
+	<level_label>Stufe</level_label>
+	
+	<how_to_play_start>Hilf den Schlecksies, Trablingen zu durchqueren und zum großen Fest zu kommen!</how_to_play_start>
+	
+	<board_cleared_title>Stufe geschafft</board_cleared_title>
+	<board_cleared_message>Super! Weiter so!</board_cleared_message>
+	
+	<lose_title>Oops!</lose_title>
+	<lose>Nochmal spielen</lose>
+	
+	<how_to_play>Sammle mehrere Schlecksies der gleichen Farbe und schick sie auf die Reise! Je mehr du auf einmal einsammelst, desto mehr Punkte bekommst du.</how_to_play>
+	<how_to_play2>Zieh den Mauszeiger über die Schlecksies um sie einzufangen, dann klick und schick sie los. Spiel die Geschichte und gewinne Preise! Hilf den Schlecksies auf ihrer Reise durch Trablingen auf dem Weg zum großen Fest! Viel Glück!</how_to_play2>
+	
+	<checkpoint1>Du machst das toll! Komm jetzt mit zu Mütterchen Trosts Haus und mach dich von dort auf den Weg zum Fest von Trablingen.</checkpoint1>
+	<checkpoint2>Mach weiter so! Siehst du die hübschen Zelte und Fahnen? Das heißt, dass es nicht mehr weit zum Basar ist.</checkpoint2>
+	<checkpoint3>Wunderbar! Du hast den Basar hinter dich gebracht und nicht alle deine Hufeisen ausgegeben!</checkpoint3>
+	<checkpoint4>Du hast die Hälfte des Weges geschafft! Gut gemacht!</checkpoint4>
+	<checkpoint5>Du bist super! Kannst du die Musik schon hören und das leckere Essen riechen? Du hast das Fest so gut wie erreicht!</checkpoint5>
+	<checkpoint6>Du bist fast da! Das Fest ist nicht mehr weit! Schau, die lustigen Karussells und die niedlichen Ponys!</checkpoint6>
+	<checkpoint7>Jetzt hast du es so gut wie geschafft. Hörst du schon die lustige Melodie der Dampforgel? Schau, da ist ein Platz auf dem Karussell für dich! Du schaffst das!</checkpoint7>
+	<checkpoint8>Du hast es geschafft! Hol dir ein Pflaumbeereis und eine Wolkenzuckerwatte. Das hast du dir verdient!</checkpoint8>
+	
+	<win_title>Herzlichen Glückwunsch!</win_title>
+	<win>Du hast deine Reise geschafft und das Fest erreicht!</win>
+	<final_score_label>Punktzahl:</final_score_label>
+</root>

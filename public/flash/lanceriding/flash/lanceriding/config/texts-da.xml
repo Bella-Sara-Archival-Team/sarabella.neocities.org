@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xml version="1.0" encoding="utf-8"><ingame><loader><text name="LoaderHeadline" type="text">Loading</text></loader>
+<mainpanel>
+<text name="txt_mainName">&lt;font size="60"&gt;#Lanzenreiten&lt;/font&gt;</text>
+<text name="txt_mainHelp">Hilfe</text><text name="txt_mainBegin">Spielen</text>
+<text name="txt_mainContinue">Weiter</text>
+<text name="txt_mainNewgame">Neues Spiel</text>
+<text name="txt_mainEasy">Leicht</text>
+<text name="txt_mainHard">Schwer</text></mainpanel><evalpanel><text name="txt_evalGo">Los!</text>
+<text name="txt_evalQuit">Menü</text>
+<text name="txt_evalPractice">Training</text>
+<text name="txt_evalBonus">Bonus</text>
+<text name="txt_evalCompetition">Wettkampf</text>
+<text name="txt_evalRetry">Neuer Versuch</text>
+<text name="txt_evalRestart">Neu starten</text>
+<text name="txt_evalPracticeIntro">&lt;font size="17"&gt;&lt;b&gt;Willkommen beim Training!#Um am Wettkampf teilzunehmen, musst du#den Ring mit deiner Lanze aufspießen.#Du kannst es so oft versuchen#wie du möchtest.&lt;/b&gt;&lt;/font&gt;</text>
+<text name="txt_evalPracticeScoreRun">&lt;font size="20"&gt;&lt;font size="22"&gt;Volltreffer!#Wenn du findest, dass du genug#geübt hast, kannst du jetzt mit#dem Wettkampf weitermachen.&lt;/font&gt;&lt;/font&gt;</text>
+<text name="txt_evalPracticeScoreRunUnLock">&lt;font size="20"&gt;Du hast den Ring#getroffen! Du bist bereit#für den Wettkampf!&lt;/font&gt;</text>
+<text name="txt_evalPracticeNoScoreRun">&lt;font size="20"&gt;Daneben!#Versuch's noch mal.&lt;/font&gt;</text>
+<text name="txt_evalPracticeNoScoreRunUnLock">&lt;font size="20"&gt;Daneben! Du kannst#aber trotzdem beim#Wettkampf mitmachen.&lt;/font&gt;</text>
+<text name="txt_evalPracticeNoScore">&lt;font size="20"&gt;Oh, voll daneben!#Weiterüben!&lt;/font&gt;</text>
+<text name="txt_evalCompIntro">&lt;font size="20"&gt;Willkommen im Wettkampf!#Hier kannst du schwierigere#Ringe sammeln - und mehr Punkte#bekommen! Du hast [maxRuns] Versuche.&lt;/font&gt;</text>
+<text name="txt_evalCompScoreRun">&lt;font size="20"&gt;Super! Du hast [runScore] Punkte gemacht und damit insgesamt [cumulScore] Punkte.#[remainRuns] Versuche übrig.&lt;/font&gt;</text>
+<text name="txt_evalCompScoreRunUnLock">&lt;font size="20"&gt;Spitze! Du hast [runScore] Punkte gemacht,#deine Gesamtpunktzahl ist [cumulScore].#Du kannst jetzt auf die Bonusbahn!#[remainRuns] Versuche hast du noch!&lt;/font&gt;</text>
+<text name="txt_evalCompScoreTotal">&lt;font size="20"&gt;Herzlichen Glückwunsch!#Du hast [runScore] Punkte gemacht und damit insgesamt [cumulScore] Punkte.#&lt;/font&gt;</text>
+<text name="txt_evalCompScoreTotalUnlock">&lt;font size="20"&gt;Herzlichen Glückwunsch! Du hast [runScore] Punkte#gemacht und damit insgesamt [cumulScore] Punkte.#Sammle Extrapunkte auf der Bonusbahn!&lt;/font&gt;</text>
+<text name="txt_evalCompNoScoreRun">&lt;font size="20"&gt;Leider daneben - aber du hast trotzdem insgesamt [cumulScore] Punkte!#Versuch's noch mal, du hast noch [remainRuns] Versuche!&lt;/font&gt;</text>
+<text name="txt_evalCompNoScoreRunUnLock">&lt;font size="20"&gt;Leider daneben - aber du hast trotzdem insgesamt [cumulScore] Punkte!#Sammle Extrapunkte auf der Bonusbahn!#[remainRuns] Versuche hast du noch!&lt;/font&gt;</text>
+<text name="txt_evalCompNoScore">&lt;font size="20"&gt;Du hast leider noch keine Punkte - aber noch [remainRuns] Versuche!#Probier's noch mal!&lt;/font&gt;</text>
+<text name="txt_evalCompNoScoreTotal">&lt;font size="20"&gt;Daneben!#Du hast keine Ringe gesammelt.Vielleicht solltest du noch ein bisschen trainieren?&lt;/font&gt;</text>
+<text name="txt_evalCompScoreRunTotal">&lt;font size="20"&gt;Herzlichen Glückwunsch!#Du hast [runScore] Punkte gemacht#und damit insgesamt [cumulScore] Punkte.&lt;/font&gt;</text>
+<text name="txt_evalCompScoreRunTotalUnLock">&lt;font size="16"&gt;&lt;b&gt;Herzlichen Glückwunsch!#Du hast [runScore] Punkte gemacht#und damit insgesamt [cumulScore] Punkte.#Auf der Bonusbahn kannst du Extrapunkte sammeln!&lt;/b&gt;&lt;/font&gt;</text>
+<text name="txt_evalCompNoScoreRunTotalUnLock">&lt;font size="20"&gt;Good!#Your total score is [cumulScore] points#Auf der Bonusbahn kannst du Extrapunkte sammeln!&lt;/font&gt;</text>
+<text name="txt_evalCompNoScoreRunTotal">&lt;font size="20"&gt;Herzlichen Glückwunsch!#Du hast [runScore] Punkte gemacht#und damit insgesamt [cumulScore] Punkte.&lt;/font&gt;</text>
+<text name="txt_evalCompNoScoreTotal">&lt;font size="20"&gt;Daneben!#Du hast keine Ringe gesammelt.#Vielleicht solltest du noch ein bisschen trainieren?&lt;/font&gt;</text>
+<text name="txt_evalBonusIntro">&lt;font size="20"&gt;Willkommen auf der Bonusbahn!#Triff die Ballons und sammle Extrapunkte!&lt;/font&gt;</text>
+<text name="txt_evalBonusScoreRunTotal">&lt;font size="20"&gt;Super!# Du hast [runScore] Punkte gemacht#und hast insgesamt [totalScore] Punkte.&lt;/font&gt;</text>
+<text name="txt_evalBonusScoreRunTotalUnLock">&lt;font size="20"&gt;Spitze!# Du hast [runScore] Punkte gemacht#und hast insgesamt [totalScore] Punkte.&lt;/font&gt;</text>
+<text name="txt_evalBonusNoScoreRunTotalUnLock">&lt;font size="20"&gt;Klasse!# Du hast [runScore] Punkte gemacht#und hast insgesamt [totalScore] Punkte.&lt;/font&gt;</text>
+<text name="txt_evalBonusNoScoreTotal">&lt;font size="20"&gt;Schade, du hast alle Ballons verfehlt.#Du hast insgesamt [totalScore] Punkte.&lt;/font&gt;</text></evalpanel><help><text name="txtHelp_Headline">Wie spielt man das?</text>
+<text name="txtHelp_Intro">Bist du bereit? Reite dein Pferd und sammle dabei Ringe mit deiner Lanze. Um die Lanze zu kontrollieren, klick sie an und zieh sie mit deinem Mauszeiger. Übung macht den Meister! Die Lanze ist so schwer, dass du sie manchmal loslassen und wieder anklicken musst, damit sie an der richtigen Stelle bleibt. Wenn du dich für die schwierigere Stufe entscheidest, sind die Ringe kleiner und schwerer zu sammeln.</text></help></ingame></xml>

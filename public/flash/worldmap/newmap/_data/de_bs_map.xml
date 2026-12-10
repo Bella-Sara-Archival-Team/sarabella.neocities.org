@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<bs_map>
+	<!-- ======================================================================================================================================================= -->
+	<bg_music src="../audio/map.mp3" />
+	<!-- ======================================================================================================================================================= -->
+	<help>
+		<balloon _x="520" _y="90">
+			<arrow _x="160" _y="40" _width="20" _height="100" _rotation="110" />
+			<arrow _x="6" _y="60" _width="10" _height="40" _rotation="200" />
+			<label _x="0" _y="0" _width="150" selectable="0"><![CDATA[<p class="help_balloon">Klick hier um die Orte in der WELT VON BELLA SARA zu besuchen.</p>]]></label>			
+		</balloon>
+		<balloon _x="680" _y="370">
+			<arrow _x="150" _y="25" _width="20" _height="60" _rotation="140" />
+			<label _x="0" _y="0" _width="150" selectable="0"><![CDATA[<p class="help_balloon">Musik AN oder AUS.</p>]]></label>			
+		</balloon>		
+	</help>	
+	<!-- ======================================================================================================================================================= -->
+	<locations>
+		<!-- ---------------------------------------------------------------------------------------------- -->
+		<location _x="0" _y="0">
+			<scroll floatUp="0">
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="location_label">Weltenbaum</p>]]></label>	
+			</scroll>
+      <menu itemSpacing="0" _x="75" _y="-120" floatDown="-10">
+        <item link="/artstudio.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Künstlerwerkstatt</p>]]></label>
+       </item>
+       <item link="/beautybox_load.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Bellas Schönheitspflege</p>]]></label>
+       </item>
+       <item link="/Bellapedia.aspx?ref=worldnav&lcid=de">
+         <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Bellapedia</p>]]></label>
+       </item>
+       <item link="/flashloader.aspx?flash=quizgame&ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Bellos Freundequiz</p>]]></label>
+       </item>
+       <item link="/flashloader.aspx?flash=anatomygame&ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Santos' Wissensquiz</p>]]></label>
+       </item>
+       <item link="/flashloader.aspx?flash=memorygame&ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Yin & Yangs Spiel</p>]]></label>
+       </item>
+      </menu>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->
+		<location _x="0" _y="0">
+			<scroll floatUp="0">
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="location_label">Die Arena</p>]]></label>	
+			</scroll>
+      <menu itemSpacing="0" _x="35" _y="-80" floatRight="10">
+        <item link="/citrustacked.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Schlecksies-Spiel</p>]]></label>
+        </item>
+        <item link="/lanceriding.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Lanzenreiten</p>]]></label>
+        </item>
+        <item link="/jumpinggame.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Großartiges Springreitspiel</p>]]></label>
+        </item>
+        <item link="/trailblazer.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Wegbereiter</p>]]></label>
+        </item>
+   		</menu>
+		</location>		
+		<!-- ---------------------------------------------------------------------------------------------- -->
+		<location _x="0" _y="0">
+			<scroll floatUp="0">
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="location_label">Das Schloss</p>]]></label>	
+			</scroll>
+      <menu itemSpacing="0" _x="-230" _y="-60" floatRight="-10">
+        <item link="/bubblewand.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Zauberhaftes Seifenblasenspiel</p>]]></label>
+        </item>
+        <item link="/cloudjumper.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Wolken-Springreiten</p>]]></label>
+        </item>
+        <item link="/fireworks.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Fest der Feuerwerke</p>]]></label>
+        </item>
+        <item link="/dreamrider.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Traumreiter</p>]]></label>
+        </item>
+			</menu>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->
+		<location _x="0" _y="0">
+			<scroll floatUp="0">
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="location_label">Städtchen</p>]]></label>	
+			</scroll>
+      <menu itemSpacing="0" _x="40" _y="-30" floatRight="10">
+        <item link="/magicmatch.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Geheimnisvolle Zauberpäckchen</p>]]></label>
+        </item>
+        <item link="/treasureshunt.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Schatzsuche mit Treasure</p>]]></label>
+        </item>
+        <item link="/wheelofwonder.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Wunderrad</p>]]></label>
+        </item>
+			</menu>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->		
+		<location _x="0" _y="0">
+			<scroll floatUp="0">
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="location_label">Reiterhof</p>]]></label>	
+			</scroll>
+      <menu itemSpacing="0" _x="50" _y="-40" floatDown="10">
+        <item link="/cottageentry.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Mein Landhaus</p>]]></label>	
+				</item>
+				<item link="/myhorsestall.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Mein Stall</p>]]></label>	
+				</item>
+				<item link="/AwardsAlbum.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Trophäenraum</p>]]></label>	
+				</item>
+				<item link="/flashloader_stablechooser.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Meine Pferde</p>]]></label>	
+				</item>		
+			</menu>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->	
+		<location _x="0" _y="0">
+			<scroll floatUp="0">
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="location_label">Basar</p>]]></label>	
+			</scroll>
+      <menu itemSpacing="0" _x="40" _y="-35" floatRight="10">
+        <item link="/bazaar.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Eingang</p>]]></label>
+				</item>
+			</menu>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->		
+	</locations>
+ <!-- ======================================================================================================================================================= -->
+ 	<nav itemSpacing="2">
+		<!-- ---------------------------------------------------------------------------------------------- -->
+		<location>
+			<nav_btn>
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_label">Reiterhof</p>]]></label>	
+			</nav_btn>
+			<nav_sub itemSpacing="0">
+							<item link="/cottageentry.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Mein Landhaus</p>]]></label>	
+				</item>
+				<item link="/myhorsestall.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Mein Stall</p>]]></label>	
+				</item>
+				<item link="/AwardsAlbum.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Trophäenraum</p>]]></label>	
+				</item>
+				<item link="/flashloader_stablechooser.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Meine Pferde</p>]]></label>	
+				</item>		
+			</nav_sub>
+		</location>		
+		<!-- ---------------------------------------------------------------------------------------------- -->		
+		<location>
+			<nav_btn>
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_label">Die Arena</p>]]></label>	
+			</nav_btn>
+			<nav_sub itemSpacing="0">
+        <item link="/citrustacked.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Schlecksies-Spiel</p>]]></label>
+        </item>
+        <item link="/trailblazer.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Wegbereiter</p>]]></label>
+        </item>
+        <item link="/wheelofwonder.aspx?ref=worldnav&lcid=de">
+          <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Wunderrad</p>]]></label>
+        </item>
+
+				<item link="/jumpinggame.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Großartiges Springreitspiel</p>]]></label>	
+				</item>
+				<item link="/fireworks.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Fest der Feuerwerke</p>]]></label>	
+				</item>
+				<item link="/bubblewand.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Zauberhaftes Seifenblasenspiel</p>]]></label>	
+				</item>
+				<item link="/treasureshunt.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Schatzsuche mit Treasure</p>]]></label>
+				</item>          
+        <item link="/magicmatch.aspx?ref=worldnav&lcid=de">
+            <label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Geheimnisvolle Zauberpäckchen</p>]]></label>
+          </item>
+				<item link="/cloudjumper.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Wolken-Springreiten</p>]]></label>	
+				</item>
+
+				<item link="/flashloader.aspx?flash=main">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Bellissimos Springreitturnier</p>]]></label>	
+				</item>
+				<item link="/beautybox_load.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Bellas Schönheitspflege</p>]]></label>	
+				</item>
+				<item link="/flashloader.aspx?flash=quizgame&ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Bellos Freundequiz</p>]]></label>	
+				</item>
+				<item link="/flashloader.aspx?flash=anatomygame&ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Santos' Wissensquiz</p>]]></label>	
+				</item>
+				<item link="/flashloader.aspx?flash=memorygame&ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Yin & Yangs Spiel</p>]]></label>	
+				</item>					
+			</nav_sub>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->		
+		<location>
+			<nav_btn>
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_label">Städtchen</p>]]></label>	
+			</nav_btn>
+			<nav_sub itemSpacing="0">
+				<item link="/Bellapedia.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="location_item_label">Bellapedia</p>]]></label>	
+				</item>
+				<item link="/de/flash/storybook/storybook.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Bella Sara Geschichtenbuch</p>]]></label>
+				</item>		
+			</nav_sub>
+		</location>			
+		<!-- ---------------------------------------------------------------------------------------------- -->		
+		<location>
+			<nav_btn>
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_label">Das Schloss</p>]]></label>	
+			</nav_btn>
+			<nav_sub itemSpacing="0">
+				<item link="/asksara.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Frag Sara</p>]]></label>	
+				</item>
+			</nav_sub>
+		</location>		
+		<!-- ---------------------------------------------------------------------------------------------- -->		
+		<location>
+			<nav_btn>
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_label">Weltenbaum</p>]]></label>	
+			</nav_btn>
+			<nav_sub itemSpacing="0">
+				<item link="/bazaar.aspx?category=1&ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Traumfänger-Geschichten</p>]]></label>	
+				</item>
+			</nav_sub>
+		</location>
+		<!-- ---------------------------------------------------------------------------------------------- -->
+		<location>
+			<nav_btn>
+				<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_label">Basar</p>]]></label>	
+			</nav_btn>
+			<nav_sub itemSpacing="0">
+				<item link="/bazaar.aspx?ref=worldnav&lcid=de">
+					<label selectable='0' wordWrap="false"><![CDATA[<p class="nav_item_label">Eingang</p>]]></label>	
+				</item>
+			</nav_sub>
+		</location>		
+		<!-- ---------------------------------------------------------------------------------------------- -->
+	</nav>
+ <!-- ======================================================================================================================================================= -->
+</bs_map>
+

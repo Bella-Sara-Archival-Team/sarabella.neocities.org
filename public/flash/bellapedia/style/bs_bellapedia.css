@@ -1,0 +1,96 @@
+.app_title{
+	font-family:Arial Unicode MS;
+	font-size:32pt;
+	color:#FFFFCC;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:center;
+}
+.intro_text_1{
+	font-family:Arial Unicode MS;
+	font-size:26pt;
+	color:#000000;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:left;
+}
+.intro_text_2{
+	font-family:Arial Unicode MS;
+	font-size:18pt;
+	color:#000000;	
+	leading:0pt;
+	letter-spacing:0pt;
+	text-align:left;
+}
+.shelf_book_title{
+	font-family:Arial Unicode MS;
+	font-size:14pt;
+	color:#FFFFCC;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:center;
+}
+.shelf_book_label{
+	font-family:Arial Unicode MS;
+	font-size:32pt;
+	color:#FFFFCC;	
+	leading:0pt;
+	letter-spacing:0pt;
+	text-align:center;
+}
+.index_title{
+	font-family:Arial Unicode MS;
+	font-size:18pt;
+	color:#975300;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:center;
+}
+.index_section_menu_label{
+	font-family:Arial Unicode MS;
+	font-size:18pt;
+	color:#975300;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:center;
+}
+.index_section_entry_label{
+	font-family:Arial Unicode MS;
+	font-size:14pt;
+	color:#975300;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:left;
+}
+.entry_content_label{
+	font-family:Arial Unicode MS;
+	font-size:24pt;
+	color:#993300;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:left;
+}
+.entry_content_text_1{
+	font-family:Arial Unicode MS;
+	font-size:14pt;
+	color:#975300;	
+	leading:0pt;
+	font-weight:bold;
+	letter-spacing:0pt;
+	text-align:left;
+}
+.entry_content_text_2{
+	font-family:Arial Unicode MS;
+	font-size:12pt;
+	color:#975300;	
+	leading:0pt;
+	letter-spacing:0pt;
+	text-align:left;
+}

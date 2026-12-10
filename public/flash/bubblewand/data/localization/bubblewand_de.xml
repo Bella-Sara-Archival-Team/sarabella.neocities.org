@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<root>
+  <!-- title -->
+	
+	<magic>Zauberhaftes</magic>
+	<bubble>Seifenblasen-</bubble>
+	<wand>spiel</wand>
+	
+	<!-- buttons -->
+	
+	<begin>Los geht's!</begin>
+	<play_again>Spiel nochmal!</play_again>
+	<continue_button>Weiter</continue_button>
+	
+	<!-- score window -->
+	
+	<bugs_collected>Gesammelte Käfer</bugs_collected>
+	<score>Punkte</score>
+	
+	<!-- end game / play again scroll -->
+	
+	<out_of_solution>Deine magische Seifenlauge ist leer!</out_of_solution>
+	<congratulations>Herzlichen Glückwunsch!</congratulations>
+	
+	<!-- the # of bugs and horseshoes gets inserted among these three fragments: -->
+	<you_collected>Du hast</you_collected>
+	<bugs>Käfer und</bugs>
+	<horse_shoes>Hufeisen gesammelt.</horse_shoes>
+	
+	<your_score>Deine Punktzahl:</your_score>
+	
+	<!-- help -->
+	
+	<wand_help>Beweg die Maus um den Zauberstab zu bewegen. Beweg ihn über die Käfer und klick, um sie mit den Seifenblasen einzufangen.</wand_help>
+
+	<bug_help>Käfer geben Punkte.</bug_help>
+	
+	<special_help>Magische Wesen und Regentropfen füllen deine Seifenlauge wieder auf. Magische Wesen machen deinen Zauberstab größer.</special_help>
+
+	<solution_help>Das Spiel ist aus, wenn deine Seifenlauge leer ist.</solution_help>
+	
+</root>

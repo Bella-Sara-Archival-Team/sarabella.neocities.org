@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bs_bellapedia>
+	
+	<!-- ================================================================================================================================================================== -->
+	<ui>
+		<shelf_title _x="340" _y="25" wordWrap="false" selectable="0"><![CDATA[<p class="app_title">BELLAPEDIA</p>]]></shelf_title>
+		<index_title _x="88" _y="7" wordWrap="false" selectable="0"><![CDATA[<p class="index_title">BELLAPEDIA</p>]]></index_title>
+	</ui>
+	<!-- ================================================================================================================================================================== -->
+	<shelf>
+		<books>
+			<book>
+				<title _x="58" _y="230" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="65" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">A-D</p>]]></label>
+			</book>
+			<book>
+				<title _x="171" _y="231" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="178" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">E-G</p>]]></label>
+			</book>
+			<book>
+				<title _x="284" _y="232" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="291" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">H-K</p>]]></label>
+			</book>
+			<book>
+				<title _x="395" _y="233" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="402" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">L-O</p>]]></label>
+			</book>
+			<book>
+				<title _x="505" _y="232" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="512" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">P-S</p>]]></label>
+			</book>
+			<book>
+				<title _x="622" _y="234" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="629" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">T-W</p>]]></label>
+			</book>
+			<book>
+				<title _x="738" _y="232" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_title"><i>Bellapedia</i></p>]]></title>
+				<label _x="745" _y="265" wordWrap="false" selectable="0"><![CDATA[<p class="shelf_book_label">XYZ</p>]]></label>
+			</book>			
+		</books>
+	</shelf>
+	<!-- ================================================================================================================================================================== -->
+	<intro>	
+		<text _x="150" _y="60" _width="550" selectable="0"><![CDATA[<p class="intro_text_1">Willkommen in der BELLAPEDIA!</p>]]></text>		
+		<text _x="150" _y="120" _width="550" selectable="0"><![CDATA[<p class="intro_text_2">Dies ist für alle, die Pferde lieben!&#13;&#13;Such dir ein Buch aus, finde ein Pferd und stell ihm alle deine Pferdefragen. Das ist ein guter Anfang, von hier aus kannst du die wunderschöne Welt der Pferde nach und nach entdecken.&#13;&#13;Viel Spaß!&#13;&#13;Herzlichen Dank an die Universität von Oklahoma, die uns mit den Details der Pferdebiographien geholfen hat!</p>]]></text>		
+	</intro>
+	<!-- ================================================================================================================================================================== -->
+	<index>
+		<!-- ********************************************************************************************** -->
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">A-D</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Abenaki-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Abenaki</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Abenaki-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Abenaki</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Nordosten der USA, in der Gegend des heutigen Bundesstaates Maine</li>&#13;<li>Der Name bedeutet "Volk der Morgendämmerung".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Abenaki lebten in Wigwams, also Zelten, die schnell wieder abgebrochen werden konnten, wenn sie herumzogen, bauten aber auch feste Häuser und Dörfer. Im Frühling brachen sie auf, um bessere Stellen zum Jagen, Fischen und für den Ackerbau zu suchen, im Winter kamen sie wieder in ihre Häuser zurück. Die Abenaki bauten Kanus aus Birkenrinde, um sich auf dem Wasser fortzubewegen.&#13;&#13;Zum Volk der Abenaki gehören die Stämme der Penobscot und der Androscoggin. Im siebenjährigen Krieg (1756-1763) kämpften die Abenaki an der Seite der Franzosen gegen die Engländer. Nach ihrer Niederlage gingen viele von ihnen nach Norden, wo sie von den Franzosen mit Land beschenkt wurden. Es gibt heute noch ein Reservat in Saint Francis, Quebec in Kanada.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Absaroke-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Absaroke</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Absaroke-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Absaroke</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Westen der USA, in den Ausläufern der Rocky Mountains im heutigen Montana</li>&#13;<li>Der Name kommt aus der Sprache des befreundeten Volkes der Hidatsa und bedeutet "Volk des Vogels mit dem großen Schnabel".</li>&#13;<li>Die Absarokes werden auch Crow Nation ("Krähenvolk") genannt.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Im 19. Jahrhundert verbündeten sich die Crow mit den USA und kämpften an ihrer Seite gegen die Cheyenne, Araphos und Sioux. Das heutige Reservat der Crow ist das größte im Bundesstaat Montana. Es ist ca. 600.000 Hektar groß.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Akama-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Akama</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Akama-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Akama</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Acoma Pueblo, New Mexico, USA</li>&#13;<li>Der Name bedeutet "Volk vom weißen Felsen"</li>&#13;<li>Acoma Pueblo ist der am längsten bewohnte Ort der USA.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Wie alle Pueblo-Stämme bauten auch die Acoma feste Häuser aus Lehmziegeln. Sie trieben regen Handel mit den Pueblo-Stämmen aus dem Osten und Westen, und mit den Azteken und Maya aus dem Süden.&#13;&#13;Acoma Pueblo wird auch "Sky City" (die Himmelsstadt) genannt, weil es sich auf einem ca. 110 m hohen Tafelberg befindet. Ein Tafelberg ist eine Hochebene, die rundherum in steilen Klippen abfällt. Man nennt Tafelberge auch "Mesa", nach dem spanischen Wort für "Tisch".&#13;&#13;Die Acoma sind schon seit alter Zeit mit dem Laguna-Stamm befreundet. Diese Freundschaft hat sich bis heute erhalten. Ihre Reservate grenzen aneinander, und sie teilen viele Einrichtungen, zum Beispiel Schulen. Die Acoma sind seit 2000 Jahren als meisterhafte Töpfer bekannt.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Aleut-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Aleut</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Aleut-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Aleut</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Auf den 70 Inseln der Inselgruppe Aleuten, ca. 1600 km südwestlich von Alaska</li>&#13;<li>Ihren Namen bekamen die Aleuten von den Russen. Sie selbst nannten sich Unangan, was in ihrer Sprache so viel bedeutet wie "Die Menschen".</li>&#13;<li>Im zweiten Weltkrieg wurden einige Aleuten von den Japanern als Kriegsgefangene genommen.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Früher waren die Aleuten außergewöhnlich gute Jäger auf dem Wasser. Sie benutzten Harpunen, um Wale, Otter, Seelöwen und Seehunde zu fangen. Ihre leichten Boote nannte man Kajaks. Die Aleuten bauten ihre Häuser, die Barabaras hießen, unter der Erde. Die Barabaras waren gut getarnt, so dass man sie kaum vom Boden unterscheiden konnte.&#13;&#13;Die Aleuten machten Schmuck aus Elfenbein, Knochen und Federn. Sie lernten, wie man am besten im arktischen Winter überleben konnte. Im Sommer zogen die Aleuten tiefer in das Land hinein, fingen Lachse und lebten in provisorischen Häusern.&#13;&#13;In Alaska leben heute noch Aleuten. Dort wurden ca. 17 Millionen Hektar Land von der Regierung für die Inuit und Aleuten Alaskas bereitgestellt.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/american_quarter_horse-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">American Quarter Horse</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/american_quarter_horse-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">American Quarter Horse</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 142–160 cm</li>&#13;<li>Einfarbig, meistens kastanienfarben*</li>&#13;<li>Sehr stark und anpassungsfähig</li>&#13;<li>fügsam und klug, ausgeprägter Sinn für Humor</li>&#13;<li>Ideal für viele verschiedene Dinge, darunter Wettbewerbe, Ausdauer, Springen, Rennreiten und Arbeiten.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Es gibt drei verschiedene Typen von Quarter Horses: Renn-Quarter, Show- oder Halter-Quarter und Stock-Quarter Horses.</li>&#13;<li>Einige Historiker glauben, dass das Quarter Horse die älteste Pferderasse in Amerika ist.</li>&#13;<li>Der Name des Pferdes kommt daher, dass es sehr schnell** eine Viertelmeile (englisch: quarter mile) laufen kann.</li>&#13;<li>Das Zuchtverzeichnis der Quarter Horses ist das umfangreichste der Welt: 3,2 Millionen Pferde sind in ihm registriert.</li>&#13;<li>Das Quarter Horse ist eine der schnellsten Pferderassen der Welt.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Im 18. Jahrhundert in Virginia aus einheimischen Ponies und den Rennpferden der englischen Siedler gezüchtet.</p>&#13;&#13;<p class="entry_content_text_2">&#13;*Kastanie: Eine rotbraune Fellfarbe bei Pferden, die auch "Sorrel" genannt wird. Bei Pferden können "Kastanien" aber auch verkrustete Schwielen an der Innenseite des Beins über dem Knie oder dem Sprunggelenk sein.&#13;** Fast 90 km/h!</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->			
+			<entry>
+				<image src="images/Bellapedia/Standardbred-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Amerikanischer Traber</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Standardbred-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Amerikanischer Traber</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Diese Pferde gelten als die schnellsten Traber der Welt.</li>&#13;<li>Es gibt zwei verschiedene Züchtungen: Trotter und Pacer.</li>&#13;<li>Der englische Name "Standardbred" kommt von einem Renn"standard" von 1879, nachdem ein Trotter eine Meile in 2 Minuten und 30 Sekunden und ein Pacer in 2 Minuten und 25 Sekunden laufen können musste.</li>&#13;<li>Ihre Durchschnittsgeschwindigkeit bei diesen Rennen ist fast 50 km/h.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 150-165 cm</li>&#13;<li>dunkle Farben wie braun, schwarz und kastanie</li>&#13;<li>Mutig und folgsam, freundliches Temperament</li>&#13;<li>Muskulös, starke Beine und Schultern</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Wird seit Mitte des 19. Jahrhunderts in Nordamerika gezüchtet.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Anisinabe-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Anisinabe</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Anisinabe-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Anisinabe</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Vor allem in der Gegend der Großen Seen in Nordamerika, aber auch sonst in weiten Teilen der USA und Kanadas</li>&#13;<li>Die Stämme der Ojibwa, Potawatomi und Chippewa gehören zum Volk der Anisinabe, dessen Name "Die ersten Menschen" bedeutet.</li>&#13;<li>Eine der größten Stammesgruppen in Nordamerika, die drittgrößte nach den Cherokee und den Navajo</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Anisinabe jagten, fischten und stellten Fallen. Sie sammelten wilden Reis und stellten Zucker aus Ahornsirup her. Sie bauten Mais und Kürbis an. Die Anisinabe hatten heilige Schriftrollen aus Birkenrinde, auf denen sie ihre Stammesgeschichte festhielten. Manche Leute glauben, dass der Name "Ojibwa" von dem Wort 'o-jib-i-weg' kommt, was soviel heißt wie "Die, die Bildzeichen machen". Die Anisinabe tanzten den Sonnentanz.&#13;&#13;Die Anisinabe zogen nicht so viel herum wie die anderen Stämme. Sie bauten Wigwams und Kanus aus Birkenrinde. Ihre Gesellschaft war aus Stämmen aufgebaut, die nach ihren Totemtieren benannt waren. Das Wort der Anisinabe dafür ist 'dodem'.&#13;&#13;Heute gibt es in den US-Bundesstaaten Michigan, Minnesota, Wisconsin, North Dakota, Montana und in den kanadischen Provinzen Ontario, Manitoba und Saskatchewan Anisinabe-Reservate.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Apache-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Apache</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Apache-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Apache</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Ein großes Gebiet, das sich im Westen bis nach Arizona, im Osten nach Texas und nach Colorado im Norden erstreckt</li>&#13;<li>Die Sprache und Kultur der Apachen ist verwandt mit der der Navajos.</li>&#13;<li>Der bekannteste historische Apache ist Geronimo. Auch Winnetou ist ein Häuptling der Appachen.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Kultur der Apachen baute auf einzelnen Familien auf. Großfamilien waren oft nur lose mit anderen Familien befreundet, und eine vereinte Regierung gab es nicht. Vererbung folgte in Apachen-Familien der mütterlichen Linie. Nach der Hochzeit lebte der Ehemann bei der Familie seiner Frau. Großmütter waren sehr mächtig, und es gab einen Brauch, der es den Müttern von Frauen verbot, mit den Männern ihrer Töchter zu sprechen.&#13;&#13;Die Apachen entwickelten freundliche Handelsbeziehungen mit den Pueblos, kämpften aber gegen die Comanche, als diese versuchten, in ihr Land einzudringen. Sie führten auch Kriege mit den USA.&#13;&#13;Die Apachen bauten so genannte Wickiups, die aus Rahmen bestanden, die mit Rinde oder Reisig bedeckt wurden. Wickiups waren so ähnlich wie Wigwams.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Appaloosa-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Appaloosa</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Appaloosa-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Appaloosa</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Appaloosas kann man schon in den uralten Höhlenmalereien in Frankreich sehen, die 20.000 Jahre alt sind. Sie sind auch in der Kunst des alten Persiens, Griechenlands und der Tang Dynastie in China zu finden. Der Indianerstamm der Nez Percé, der die Züchtung entwickelte, benannte sie nach dem Fluss, an dem er wohnte: Palouse-Pferde. Möglicherweise waren die Pferde von den Spaniern mit nach Nordamerika gebracht worden, vielleicht waren sie aber auch erst später mit den russischen Pelzhändlern gekommen. Appaloosas sieht man oft in Westernfilmen, wo sie sowohl von Cowboys als auch von Indianern geritten werden.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Man kann sie leicht an ihrem gefleckten Fell und den Sprenkeln* um die Augen erkennen.</li>&#13;<li>Appaloosas können verschiedene Augenfarben haben: dunkelbraun, blau** oder hellbraun.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Es gibt Hinweise, dass sie bereits vor 20.000 Jahren in Frankreich gelebt haben.</p>&#13;&#13;<p class="entry_content_text_2">&#13;* Leopard: Das gesprenkelte Fell der Appaloosas wird auch "Leopard" genannt, weil es der Raubkatze ähnlich sieht.&#13;** Blaue Augen: Werden auch als "Glasaugen", "Mondaugen" oder "Nachtaugen" bezeichnet.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Arabian-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Araber</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Arabian-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Araber</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Es gibt eine Geschichte bei den Beduinen*, dass Allah das Araberpferd aus den vier Winden geschaffen hat: es hat das Temperament des Nordwinds, die Kraft des Südwinds, die Geschwindigkeit des Westwinds und die Intelligenz des Westwinds.</li>&#13;<li>Araber sind bekannt für ihre Intelligenz, ihre Ausdauer und ihr ungezügeltes Temperament.</li>&#13;<li>Sie gelten als eine der bekanntesten Pferderassen der Welt und sind leicht zu erkennen.</li>&#13;<li>Araber unterscheiden sich anatomisch von anderen Pferden: sie haben einen Wirbel** und einen Schwanzknochen weniger.</li>&#13;<li>So gut wie alle modernen Reitpferde haben etwas von den Arabern in sich.</li>&#13;<li>Araber wurden von den Beduinen so sehr geschätzt, dass sie oft zum Schutz mit in das Familienzelt kommen durften.</li>&#13;<li>Alle "weißen" Araberpferde sind in Wirklichkeit grau. Es gibt keine genetisch "weißen" Pferde.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 140-156 cm</li>&#13;<li>Meistens kastanienfarben, grau oder schwarz mit verschiedenen kontrastierenden Zeichnungen</li>&#13;<li>Fell, Mähne und Schweif sind fein und seidig</li>&#13;<li>Schwarze Haut zum Schutz vor der Wüstenhitze</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Auf der Arabischen Halbinsel gibt es sie seit 4500 Jahren.</p>&#13;&#13;<p class="entry_content_text_2">&#13;* Beduinen: Ein arabisches Volk von Wüstennomaden. Nomaden sind Menschen, die herumziehen und kein festes Zuhause haben. Sie verbringen einige Zeit an einem Ort, packen dann alles zusammen und wandern weiter, den Tieren nach oder um woanders zu überwintern.&#13;** Wirbel: Einer der Knochen, die zusammen die Wirbelsäule ergeben ( bei Menschen und bei Pferden).</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Arapaho-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Arapaho</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Arapaho-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Arapaho</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Ursprünglich nannten sie sich "Das Volk vom Bisonpfad", da sie den Wanderungen der Büffel über die Ebenen von Nordamerika folgten.</li>&#13;<li>Der Name "Arapaho" kommt von einem Wort der Pawnee und bedeutet 'Händler', weil die Arapaho bekannte Pelz- und Fellhändler waren.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Arapaho lebten in kegelförmigen, mit Häuten abgedeckten Zelten, den so genannten Tipis, die sich schnell auf- und abbauen ließen. Ab dem späten 18. Jahrhundert benutzten sie Pferde. Die Beziehungen der Arapaho zu anderen Völkern auf den Ebenen waren sehr kompliziert. Sie waren mit den Cheyenne befreundet, aber die Feinde der Crow. Den Pawnees, Comanches und Kiowa im Osten und den Ute und Shoshonen im Westen waren sie feindlich gesonnen.&#13;&#13;Ein sehr wichtiges Element der Arapaho-Kultur war der Sonnentanz, eine Zeremonie, die tagelang dauerte und Rituale, Fasten und Schlafentzug umfasste. Heute haben die Arapaho das siebtgrößte Reservat der USA: das Wind River Reservat in Wyoming, das eine Fläche von fast 10.000 Quadratkilometern hat.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Bifrost-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Bifrost</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Bifrost-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Bifrost</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Wo es Liebe gibt, geschehen Wunder."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Bifrost eine Regenbogenbrücke, die die Welt der Menschen mit der Welt der Götter verband. Ein Gott namens Heimdall bewachte diese Brücke, so dass nur Götter sie überqueren konnten.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Blackfeet-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Blackfeet</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Blackfeet-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Blackfeet</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Rocky Mountains im Nordwesten von Montana, Alberta, Saskatchewan</li>&#13;<li>Das Volk der Blackfeet besteht aus drei befreundeten Stämmen: den Piegan, den Blood und den Siksika.</li>&#13;<li>Die Blackfeet galten bei den Europäern und ihren Nachbarstämmen als der mächtigste Stamm im Nordwesten.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Blackfeet lebten ursprünglich in der Gegend der Großen Seen und jagten Bisons, deren Fleisch sie aßen und deren Haut sie für Kleidung und ihre Hütten verwendeten. Sie lebten in Tipis. Ihre Feinde waren die Assiniboine, die Cree und die Crow. Der Sonnentanz war ein wichtiger Teil ihrer Religion.&#13;&#13;Heute leben die Blackfeet vor allem in Browning, Montana, wo ihnen ca. 6000 Quadratkilometer Land östlich des Glacier National Parks gehören. Die Blackfeet sind die Gastgeber beim jährlichen Treffen der Indianer Nordamerikas, das jeden Juli in Browning stattfindet. Es gibt auch Reservate der Piegan in Alberta in Kanada.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Brisi-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Brisi</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Brisi-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Brisi</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Lass' uns feiern - Komm' tanz mit mir!"</p>&#13;&#13;<p class="entry_content_text_2">&#13;Brisi ist die Abkürzung von Brisingamen, dem Namen der berühmten Halskette der Göttin Froya. Die Runen auf dem Stein hinter Brisi bedeuten "Lass dich von der Liebe leiten". </p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Cheyenne-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Cheyenne</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Cheyenne-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Cheyenne</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Minnesota, North und South Dakota, Colorado</li>&#13;<li>Der Name "Cheyenne" kommt von einem Wort aus der Sioux-Sprache. Es bedeutet: "Menschen, die eine komische Sprache sprechen".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Cheyenne waren ursprünglich Bauern und Töpfer, die in den Wäldern von Minnesota feste Dörfer bauten. Anfang des 19. Jahrhunderts zogen sie nach Westen und wurden Bisonjäger. Innerhalb weniger Jahrzehnte entwickelten sie sich zu einem der größten Stämme der Ebenen. Sie teilten sich in zwei Gruppen, die nördlichen und die südlichen Cheyenne. In der zweiten Hälfte des 19. Jahrhunderts waren die Cheyenne Opfer vieler grausamer Übergriffe der US-Armee.&#13;&#13;Heute haben die nördlichen Cheyenne ihr Hauptquartier in Lame Deer in Montana. Die südlichen Cheyenne haben ein Büro in Concho in Oklahoma.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Chiricahua-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Chiricahua</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Chiricahua-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Chiricahua</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: New Mexico/Arizona in den USA, Sonora/Chihuahua in Mexiko</li>&#13;<li>Der Stamm gehörte zum Volk der Apachen.</li>&#13;<li>Der berühmteste Chihuahua hieß Cochise.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Sprache der Chihuahua unterschied sich deutlich von der aller anderer Apachen-Stämme.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Chitimacha-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Chitimacha</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Chitimacha-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Chitimacha</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Südküste von Louisiana</li>&#13;<li>Die Franzosen nahmen sie im 18. Jahrhundert als Sklaven.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Vor dem Krieg gegen die Franzosen im frühen 18. Jahrhundert lebten die Chitimacha in den Sümpfen des heutigen Louisiana. Es gibt sie auch heute noch: das winzige Reservat der Chitimacha befindet sich in der Nähe von Clarendon, St. Mary' Parish, Louisiana</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Chumash-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Chumash</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Chumash-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Chumash</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Kalifornische Südküste</li>&#13;<li>Berühmt für ihre Korbflechtereien.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Chumash befuhren das Meer in Booten, die Tomols genannt wurden. Sie fingen Fische und Wale. Die Tomols wurden aus Redwood-Bäumen gemacht, die vom Meer angeschwemmt wurden. Die Chumash teilten sie in Planken und versiegelten die Zwischenräume mit Pech.&#13;&#13;Heute leben die Chumash in einem Reservat in Santa Ynez in Kalifornien.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Clydesdale-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Clydesdale</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Clydesdale-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Clydesdale</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Diese Rasse kann auf zwei Stammväter zurückgeführt werden: Lord Darney und Prince of Wales.</li>&#13;<li>Auch wenn sie in der Landwirtschaft längst von Maschinen verdrängt worden sind kann man Clydesdales immer noch in Landwirtschaftsaustellungen und -Wettbewerben sehen.</li>&#13;<li>Clydesdales nehmen auch oft an Zugpferdwettbewerben teil, wo sie nach Leistung und "Halter"** beurteilt werden.</li>&#13;<li>Clydesdales werden oft in der Werbung eingesetzt, zum Beispiel von den Firmen Anheuser-Busch, Wilson Packaging und Hawthorn Melody Dairy.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß um 170 cm oder höher</li>&#13;<li>Kann über eine Tonne wiegen</li>&#13;<li>Farben vorwiegend braun, stichelhaarig oder schwarz</li>&#13;<li>Die meisten Clydesdales haben weiße Beine und weiße Flecken am Bauch.</li>&#13;<li>Intelligent und gutmütig</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Mitte des 19. Jahrhunderts aus traditionellen flämischen* Hengsten und schottischen Zugpferden gezüchtet.</p>&#13;&#13;<p class="entry_content_text_2">&#13; * Flandern: Eine Region, die heute die nördliche Hälfte von Belgien ausmacht.&#13;** "Halter": Eine Art von Ausstellung, bei der auf die Eignung für die Zucht, die Gepflegtheit und andere Standards geachtet wird, die das Ideal eines Pferds dieser Rasse ausmachen, und nicht auf Reiten, Rennreiten oder Springen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Cochiti-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Cochiti</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Cochiti-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Cochiti</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Rund um den Cochiti-See in New Mexico</li>&#13;<li>Ein Stamm aus dem Volk der Pueblo.</li>&#13;<li>Lehnten sich 1680 gegen die Besetzung der Spanier auf.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">"Pueblo" ist ein spanisches Wort und bedeutet "Dorf". Pueblo-Gebäude bestehen aus Lehmziegeln, die aus Lehm oder Ton und Stroh bestehen und in der Sonne getrocknet wurden. Diese Gebäude waren sehr dauerhaft. Die Pueblos machten Stoffe und Töpferwaren. In ihrer Religion spielten Gebetsstöcke aus bunten Perlen, Federn und Fellen eine große Rolle. Das Volk der Pueblo ist bekannt für seine vielen Märchen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Comanche-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Comanche</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Comanche-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Comanche</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: In den Ebenen im amerikanischen Südwesten</li>&#13;<li>Die besten Reiter unter allen Indianerstämmen.</li>&#13;<li>Kultur und Sprache verbindet sie mit den Shoshonen.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Comanche waren ein Nomadenstamm, der über eine Fläche von über 1500 Kilometern zog, um Bisons zu jagen. Heute sind die Comanche vor allem für ihre Tänze und Gesänge berühmt, die sie bei Powwows in ganz Nordamerika aufführen. Ihr Hauptquartier haben sie in Lawton in Oklahoma.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Conall-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Conall</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Conall-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Conall</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Entdecke deinen Mut!"</p>&#13;&#13;<p class="entry_content_text_2">&#13;Conall ist der Held vieler irischer Sagen. Man nannte ihn "Conall den Siegreichen". Der Name "Conall" bedeutet im altirischen Gälisch so viel wie "Wolf" oder "Jagdhund".</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Danu-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Danu</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Danu-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Danu</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Das Leben ist voller Überraschungen. Genieße es!"</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den keltischen Sagen war Danu eine große Göttin und die Mutter der irischen Götter. Diese Götter nannten sich “Tuatha dé Danann”, was so viel heißt wie "das Volk von Danu".</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->			
+		</section>
+		<!-- ********************************************************************************************** -->
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">E-G</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+      <entry>
+				<image src="images/Bellapedia/Embarr-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Embarr</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Embarr-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Embarr</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Hör' auf die Musik meines Herzens."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den irischen Sagen war Embarr ein Zauberpferd, das über Wasser galoppieren konnte, als sei es festes Land. Es gehörte Niamh mit dem goldenen Haar, der Prinzessin eines Feenreiches namens Tír na nÓg. Auf deutsch heißt das "Land der Jugend".</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Finnhorse-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Finnisches Zugpferd</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Finnhorse-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Finnisches Zugpferd</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Das finnische Zugpferd ist seit 1907 reinrassig**.</li>&#13;<li>Es ist die einzige Pferderasse, die ursprünglich aus Finnland stammt.</li>&#13;<li>Man sagt, dass es alles kann, was man von einem Pferd erwartet, vom Rennen über die Landwirtschaft bis zum normalen Reiten. Deshalb wird es auch "Finnisch Universal" genannt.</li>&#13;<li>Finnische Zugpferde werden oft im Trabrennsport eingesetzt+.</li>&#13;<li>Außerhalb von Finnland sieht man sie nur selten.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 155-160 cm</li>&#13;<li>Meistens kanstanienfarben mit Zeichnungen im Gesicht und an den Beinen</li>&#13;<li>Andere Farben: bay* oder grau</li>&#13;<li>Freundlich und sanftmütig</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Die bekannte Geschichte des finnischen Zugpferdes geht 1.000 Jahre zurück, es wird aber erzählt, die Rasse gebe es schon seit der Bronzezeit - also seit 4.000 Jahren!</p>&#13;&#13;<p class="entry_content_text_2">&#13;* Bay: Eine Unterart von brauner Färbung: Rotbraun mit schwarzer Mähne, schwarzem Schweif und schwarzen Vorderbeinen.&#13;** Reinrassig: Pferde der gleichen Rasse werden miteinander gepaart und die Paarung wird in einem Register festgehalten. Die Aufzeichnungen über das Finnische Zugpferd werden von Suoemn Hippos geführt, der Finnischen Gesellschaft für Trabsport und Pferdezucht.&#13;+ Trabrennsport: Eine Art von Pferderennen, die eine bestimmte Gangart, Trot oder Pace, voraussetzt, und bei der die Pferde einen Wagen mit zwei Rädern, den so genannten "Sulky" ziehen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Firewalker-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Firewalker</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Firewalker-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Firewalker</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Glaube verleiht dir den Mut, voranzukommen und Chancen zu nutzen."</p>&#13;&#13;<p class="entry_content_text_2">&#13;Firewalker ist der englische Name eines nordischen Sagenpferds, das auf Feuer und Luft laufen konnte. Es gehörte Frey, dem Gott von Frieden und Fülle und Bruder von Froya.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Friesian-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Friese</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Friesian-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Friese</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[ <p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Friesen wurden im Mittelalter als Kriegspferde benutzt, weil sie einen Ritter in voller Rüstung tragen konnten.</li>&#13;<li>Vor dem ersten Weltkrieg gab es nur noch drei Friesen auf der ganzen Welt. Züchter aus Friesland bewahrten sie vor dem Aussterben.</li>&#13;<li>Ihr Temperament und ihre Schönheit machen sie heute ideal für die Dressur*.</li>&#13;<li>Friesen werden oft in Filmen verwendet, sie spielen zum Bespiel in <i>Der Tag des Falken</i>, <i>Die Maske des Zorro</i>, <i>Eragon</i>, <i>Alexander</i> und <i>300</i> mit.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Das Fell ist immer schwarz.</li>&#13;<li>Lange, dicke Mähne</li>&#13;<li>Lange seidige Haare an den Beinen, sogennanter Kötenbehang</li>&#13;<li>Stockmaß 155-175 cm</li>&#13;<li>Anmutig und beweglich</li>&#13;<li>Sanftes Temperament</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Vor über 2000 Jahren in Friesland, einer Provinz der Niederlande, gezüchtet.</p>&#13;&#13;<p class="entry_content_text_2">&#13;* Dressur: Die Kunst, ein Pferd mit leichten Hand- und Beinbewegungen durch eine Reihe schwieriger Manöver zu führen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Froya-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Froya</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Froya-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Froya</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Das Leben ist Magie. Mach’ sie dir zu Nutzen"</p>&#13;&#13;<p class="entry_content_text_2">&#13;Froya, die auch Freya genannt wird, war die nordische Göttin der Liebe und Schönheit. Ihr gehörte die magische Halskette Brisingamen. Unser Freitag ist wahrscheinlich nach ihr benannt.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Fylgie-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Fylgie</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Fylgie-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Fylgie</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Öffne deine Arme für das Gute."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen waren Fylgies Tiergeister, die über die Menschen wachten, so ähnlich wie ein Schutzengel. Manchmal erschienen die Fylgies ihren Menschen im Traum.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+		</section>
+		<!-- ********************************************************************************************** -->
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">H-K</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+      <entry>
+				<image src="images/Bellapedia/hackney_horse-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Hackney</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/hackney_horse-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Hackney</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Ursprünglich als Zugpferde gezüchtet</li>&#13;<li>Heute häufig für Wettbewerbe eingesetzt, unter anderem für English Pleasure, Dressur und Orientierungsreiten/-fahren.</li>&#13;<li>Diese Rasse ist eine der wenigen, die es in zwei verschiedenen Größen gibt: als Pferd und als Pony.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 143-154 cm</li>&#13;<li>Farben: braun, schwarz und kastanie</li>&#13;<li>Starker Körperbau</li>&#13;<li>Arbeitswillig, folgsam, aber auch empfindlich</li>&#13;<li>Schneller hoher Trab</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Der moderne Typ entstand Mitte des 19. Jahrhunderts in England, kann aber bis ins Mittelalter zurückverfolgt werden. Es gibt auch ein Hackney Pony, das aber kein Stockmaß über 140 cm haben darf.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Halflinger-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Halflinger</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Halflinger-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Halflinger</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Der Name kommt von dem ehemals österreichischen Dorf Hafling, das heute in Italien liegt.</li>&#13;<li>Alle modernen Haflinger müssen ihre Abstammung auf "249 Folie", der 1874 geboren wurde, zurückführen können.</li>&#13;<li>Im ersten und zweiten Weltkrieg wurden Haflinger mit Kaltblutpferden gekreuzt, damit sie besser für den Einsatz in der Armee geeignet waren. (Heute versucht man das wieder rückgängig zu machen.)</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß unter 150 cm</li>&#13;<li>Füchse mit weißer/blonder Mähne und Schweif</li>&#13;<li>Robuster Körperbau mit kurzen Beinen</li>&#13;<li>Gutmütig und folgsam</li>&#13;<li>Besonders gut geeignet für Dressur, Ausdauer, Reiten, Springreiten und Arbeit</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Die Tiroler Alpen auf der Grenze zwischen Österreich und Italien.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Hidatsa-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Hidatsa</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Hidatsa-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Hidatsa</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: North Dakota, im Quellgebiet des Missouri</li>&#13;<li>Gehörten früher zum Volk der Crow (Absaroke)</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Hidatsa waren ein Stamm der Ebenen, der dauerhafte Holzhütten baute und Ackerbau betrieb. Sie bauten vor allem Mais an. Im Winter lebten die Hidatsa in Tipis und jagten Bisons. Die Gesellschaft der Hidatsa war in mehrere Gruppen unterteilt, zum Beispiel die Knotiges-Holz-Gruppe, die Steinhammer-Gruppe, die Gekerbter-Stock-Gruppe und die Hund-Gruppe. Die Hund-Gruppe machte alles rückwärts und tat immer das Gegenteil von dem, was gesagt wurde. Um sie dazu zu bringen, mutig in die Schlacht zu reiten, musste man ihnen sagen, sie sollten weglaufen! Diese Verhaltensweise kann man in dem Film "Little Big Man" sehen.&#13;&#13;Heute lebt der Stamm im Fort Berthold Indianerreservat in North Dakota.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/highland_pony-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Highland Pony</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/highland_pony-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Highland Pony</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Das Highland Pony ist eine von zwei Pferderassen, die aus den schottischen Highlands stammen. Kannst du den Namen der anderen Rasse erraten?+</li>&#13;<li>Seit der Zeit von Königin Victoria± wird das Highland Pony mit der britischen Königsfamilie in Verbindung gebracht.</li>&#13;<li>Heute gibt es ungefähr 5.500 Highland Ponies auf der Welt, die meisten davon in Europa.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 132-148 cm</li>&#13;<li>Intelligent und freundlich</li>&#13;<li>Im Frühling verlieren Highland Ponies ihr Winterfell und das glatte Sommerfell kommt zum Vorschein. Das Winterfell hat eine starke äußere Schicht und eine weiche untere Schicht, so dass das Pony bei jedem Wetter gut geschützt ist.</li>&#13;<li>Vor allem Falbfarben, vor allem Maus, gelb, grau und Creme.</li>&#13;<li>Viele Ponies haben einen Aalstrich und Zebrastreifen** an den Beinen.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Die Highland Ponies, die überall auf den britischen Inseln zuhause sind, kamen vor der Eiszeit* aus den schottischen Highlands.</p>&#13;&#13;<p class="entry_content_text_2">&#13;*Eiszeit: Die letzte katastrophale Abkühlung der Erde vor zwischen 2 Millionen und 10.000 Jahren, die durch häufige Gletscherbildung geprägt war. Auch bekannt als Pleistozän.&#13;** Zebrastreifen: Besondere Zeichnung am Bein von Pferden. Zebras sind keine Pferde, sondern bilden, wie auch Esel, eine eigene Spezies.&#13;+ Shetland Pony: Shetland und Highland sind die einzigen Pferderassen, die aus Schottland stammen.&#13;± Königin Victoria: Königin von England von 1837 bis 1901. Ihre Nachfahrin, die heutige Königin Elizabeth II. ist ebenfalls eine begeisterte Pferdezüchterin.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Huron-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Huron</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Huron-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Huron</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: In der Gegend des Lake Simcoe in Ontario, Kanada</li>&#13;<li>Auch "Wyandot" genannt, das bedeutet "Inselvolk". Das Wort "Huron" kommt vermutlich vom französischen "hure", "Wildschweinkopf".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Ihre Kultur war verwandt mit der der Irokesen. Sie bauten so genannte Langhäuser, große Gemeinschaftshütten. Sie jagten Bieber und handelten mit den Franzosen, als der Pelzhandel in Nordamerika immer wichtiger wurde. Konflikte mit den Irokesen brachten sie dazu, ihre Heimat zu verlassen. Ein Teil des Stammes wanderte nach Nordwesten und ließ sich in Quebec nieder, wo sie heute noch leben. Ein anderer Teil wanderte nach Westen und ließ sich zunächst in Ohio, später in Wisconsin und schließlich in Kansas nieder. Sie wurden aus Kansas vertrieben und besiedelten Oklahoma. Heute haben sie ihr Hauptquartier in Wyandotte in Oklahoma.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Iduna-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Iduna</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Iduna-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Iduna</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Erkenne deine schönen Seiten und entfalte sie."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Iduna die Göttin des Frühlings. Sie gab den nordischen Göttern jeden Tag einen ihrer Zauberäpfel, die ewige Jugend verliehen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Inuit-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Inuit</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Inuit-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Inuit</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: In den arktischen Regionen von Nordamerika, Russland und Grönland</li>&#13;<li>"Inuit" bedeutet "Menschen". Die anderen Ureinwohner nannten sie "Eskimos", das heißt "Leute, die rohes Fleisch essen".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Inuit haben sich außergewöhnlich gut an das Leben in einem sehr schwierigen Klima angepasst. Ihre Kultur gründet auf der Jagd. Es wird von Männern erwartet, dass sie heiraten, sobald sie jagen können. Ihre Beute sind Wale, Seehunde, Walrösser, Fische, Karibus, Eisbären und Seevögel. Jeder Teil eines Tieres wird entweder gegessen oder weiterverarbeitet, zu Kleidung oder Werkzeug. Inuit jagen entweder an Land oder in kleinen leichten Booten, die man Kajak nennt. Sie reisen oft in Hundeschlitten, und Hunde sind besonders wichtig für das tägliche Leben der Inuit. Einige der schönsten und belastbarsten Hunderassen der Welt wurden ursprünglich von den Inuit gezüchtet, darunter der sibirische Husky und der Alaskan Malamute.&#13;&#13;In den letzten hundert Jahren wurde das traditionelle Leben der Inuit immer schwieriger. Durch die Ausbeutung von natürlichen Ressourcen kamen sie immer mehr in Kontakt mit der restlichen Welt. Viele haben sich angepasst und die Bräuche und Technologie der westlichen Welt angenommen. Es gibt jedoch nach wie vor traditionelle Inuit-Familien, die leben und arbeiten wie ihre Vorfahren.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Inupiat-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Inupiat</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Inupiat-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Inupiat</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im Nordwesten von Alaska und in der Beringstraße</li>&#13;<li>Ihre Kultur ist verwandt mit der der Inuit.</li>&#13;<li>Der Name bedeutet "Echte Menschen".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Wie die Inuit waren auch die Inupiat Walfänger, Jäger und Fischer.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Isleta-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Isleta</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Isleta-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Isleta</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Isleta Pueblo, New Mexico, USA</li>&#13;<li>Ein Stamm aus dem Volk der Pueblo</li>&#13;<li>Der Name kommt vom spanischen Wort für "Kleine Insel".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Nach dem Pueblo-Aufstand von 1680 flohen die Isleta Pueblos nach Westen und wurden in Arizona von den Hopi empfangen. Nachdem die Revolte niedergeschlagen wurde, kehrten sie zurück, viele von ihnen mit den Hopi, mit denen sie verheiratet waren. Im 19. Jahrhundert schlossen sich ihnen die Laguna und die Acoma Pueblo an. Heute verdienen sie ihr Geld durch Ackerbau, die Verpachtung von Land, Töpferei und Schmuckherstellung. Außerdem besitzen sie eine Kasino- und Hotelanlage.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Jicarilla-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Jicarilla</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Jicarilla-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Jicarilla</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im nördlichen New Mexico</li>&#13;<li>Der Stamm gehörte zum Volk der Apachen.</li>&#13;<li>Der Name kommt aus dem mexikanischen Spanisch und bedeutet "Kleiner Korb".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Das Volk der Jicarilla bestand aus zwei Stämmen: den Llaneros, oder Ebenen-Menschen und den Olleros, oder Gebirgstal-Menschen. Die Jicarilla waren Jäger und Sammler und zogen den Jahreszeiten folgend herum. Sie waren bekannt für ihre Korbflechterei und wurden für die Schönheit und Kunstfertigkeit ihrer Arbeit mit Perlen und Ton gepriesen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/caspian_horse-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Kaspisches Kleinpferd</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/caspian_horse-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Kaspisches Kleinpferd</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Kaspische Pferde sind sehr selten.</li>&#13;<li>Man hielt sie für seit 1.000 Jahren ausgestorben, bevor im Jahre 1965 ein Exemplar wiederentdeckt wurde.</li>&#13;<li>Es wird angenommen, dass sie die direktesten Vorfahren aller leichten Pferderassen sind, die es noch gibt.</li>&#13;<li>Trotz der geringen Größe spricht man nicht von einem Pony, sondern von einem Kleinpferd.</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 102-123 cm</li>&#13;<li>Farben: Braun, grau und kastanie, gelegentlich schwarz</li>&#13;<li>sehr klein, aber gut proportioniert</li>&#13;<li>Starke ovale Hufe, die mehr an einen Esel als ein Pferd erinnern</li>&#13;</ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Nordiran, in der Nähe des kaspischen Meers - möglicherweise verwandt mit den ausgestorbenen mesopotamischen Kleinpferden.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Keetoowah-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Keetoowah</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Keetoowah-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Keetoowah</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: North Carolina, Tennessee, Ozarks</li>&#13;<li>Ein Stamm aus dem Volk der Cherokee</li>&#13;<li>Die ursprüngliche Stadt der Cherokee, "Mutter Stadt" liegt am Tuckasegee River in North Carolina.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Das Volk der Cherokee ist eines der größten Indianervölker in Nordamerika. Die Cherokee entwickelten sich aus einer Moundbuilder-Kultur. Das war ein prähistorisches Volk, das Erdhügel baute und vor mehr als 3000 Jahren im Mississippi-Tal lebte. In ihrer Zeremonie des Grünen Korns verehren die Cherokee Selu, die Korn-Mutter. In dieser Zeremonie vereinen sich Tanz und Ritual. Nach der Ankunft von europäischen Siedlern entwickelte ein Cherokee namens Sequoyah eine Schrift. Er brauchte dafür 12 Jahre. Es ist sehr selten, dass eine Schrift ganz allein von einem einzelnen Menschen entworfen wird. 1828 kam die erste Zeitung für Indianer, der Cherokee Phoenix, heraus, der zum Teil in dieser Schrift geschrieben war. Durch die Schrift war es möglich, die Cherokee-Sprache bis heute als lebendige Sprache zu erhalten.&#13;&#13;Nach Sequoyah wurde ein riesengroßer Baum benannt, der in Kalifornien entdeckt wurde.&#13;&#13;Die Cherokee wurden im Jahre 1838 aus dem Südwesten der USA vertrieben und mussten nach Oklahoma auswandern. Dieses Ereignis nennt man "Pfad der Tränen". Ein Viertel aller Cherokee kam auf dem Weg ums Leben.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/kelpie_pooka-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Kelpie-Pooka</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/kelpie_pooka-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Kelpie-Pooka</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Glaube an das Gute im Leben."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den keltischen Sagen waren Kelpies Pferde, die in schottischen Flüssen lebten. Pookas waren irische Feen, die manchmal die Form von Pferden annahmen. Kelpies und Pookas liebten es, den Menschen Streiche zu spielen und rannten mit jedem davon, der versuchte sie zu reiten.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Kiowa-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Kiowa</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Kiowa-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Kiowa</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Die Großen Ebenen im Norden der USA</li>&#13;<li>Die Sprache ist "isoliert", das heißt, keine andere Sprache der Welt hat die gleichen Wurzeln.</li>&#13;<li>Tanzten den Sonnentanz.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Kiowa waren die Feinde der Cheyenne und die Freunde der Apachen und Comanche. Als die Bisons immer seltener wurden, mussten die Kiowa ihren traditionellen Lebensstil aufgeben. Heute leben sie im Südwesten von Oklahoma.&#13;&#13;Die Kiowa sind heute auch sehr bekannt für ihre Kunst und Literatur. Der Autor N. Scott Momaday gewann 1969 den Pulitzer-Preis für seinen Roman "Haus aus Morgendämmerung".&#13;&#13;Die Kiowa entwickelten eine Schrift, so dass ihre Sprache bis heute überlebte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+		</section>
+		<!-- ********************************************************************************************** -->
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">L-O</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Laguna-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Laguna</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Laguna-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Laguna</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Laguna Pueblo im Westen von New Mexico, USA</li>&#13;<li>"Laguna" ist das spanische Wort für "Lagune" und bezieht sich auf den See in der Nähe des Reservats.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Laguna Pueblo haben eine Kultur, die der der anderen Pueblo-Stämme sehr ähnlich ist. Auch sie bauten Häuser aus Lehmziegeln. Die Laguna Pueblo und die Acoma Pueblo sind sehr eng verbunden. Die Pueblo-Dörfer gehören zu den ältesten durchgängig bewohnten Siedlungen in den USA. 1699 wurde eine Missionskirche fertig gestellt, die die Spanier in dem Reservat errichtet hatten.&#13;&#13;Das Volk der Laguna Pueblo umfasst heute ungefähr 4000 Personen. Auf ihrem Land wurde Uran entdeckt und abgebaut, so dass sie relativ wohlhabend sind und gute Ausbildungsmöglichkeiten haben.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Lakehorse-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Lakehorse</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Lakehorse-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Lakehorse</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Teile dein Wissen mit anderen, das macht dich stärker."</p>&#13;&#13;<p class="entry_content_text_2">&#13;"Lakehorse" heißt auf deutsch "Seepferd". Sowohl in den nordischen als auch in den keltischen Sagen gibt es Geschichten über Seepferde. In manchen von ihnen gelang es Menschen, die Seepferde dazu zu bringen, an Land zu kommen und für sie zu arbeiten. Wenn die Seepferde aber Wasser sahen, und sei es nur eine kleine Pfütze, rannten sie davon und verschwanden wieder in ihren Seen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Lakota-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Lakota</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Lakota-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Lakota</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Hochebenen von Nebraska und South Dakota</li>&#13;<li>Der westlichste Stamm des großen Sioux-Volkes.</li>&#13;<li>Das Lakota-Wort für Pferd ist šųká-wakhą́, was soviel heißt wie "Kraft/Geheimnis/Wunder-Hund"</li>&#13;<li>Ein wichtiger Häuptling der Lakota war Sitting Bull, der eine wichtige Rolle bei der Schlacht am Little Bighorn spielte und in der Wild-West-Show von Buffalo Bill auftrat.</li>&#13;<li>Ein anderer wichtiger Lakota-Häuptling war Crazy Horse, der im Sioux-Krieg gegen die Vereinigten Staaten 1876-77 eine wichtige Rolle spielte.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Lakota Sioux (die auch "Tetons" genannt werden) waren Teil einer Kultur, die um den Bison kreiste. Sie lebten in vorläufigen Lagern und folgten den Büffeln, die ihnen als Nahrung und Material für Kleidung und Werkzeug dienten. Die Lakota kämpften gegen das Vordringen weißer Siedler in ihr Land. Diese Kämpfe wurden besonders erbittert, nachdem auf ihrem heiligsten Land, den Black Hills in South Dakota, Gold gefunden wurde. Der Sonnentanz war Teil der Lakota-Religion.&#13;&#13;Heute gehört den Lakota das Pine Ridge-Reservat in South Dakota, das achtgrößte Reservat der USA. Dort fanden in den 1970ern mehrere gewalttätige Proteste statt.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Lenape-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Lenape</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Lenape-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Lenape</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im heutigen New Jersey, entlang dem Delaware River in Pennsylvania und im unteren Hudson-Tal im Staat New York</li>&#13;<li>Sie wurden von den europäischen Siedlern "Delaware-Indianer" genannt.</li>&#13;<li>Der Name bedeutet "Normale Menschen".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Lenape zogen durch ihr Land und jagten kleine Tiere. Ihre Kultur ist ähnlich wie die der Huron, der Irokesen und anderer Jäger und Sammler-Völker im Nordosten. Sie pflanzten Mais und Bohnen im großen Stil an. Als die europäischen Siedler auf dem nordamerikanischen Kontinent ankamen, trieben sie Handel mit ihnen. Die Lenape tanzten Tanz des Grünen Korns. Die Teilung in Stämme war sehr wichtig für die Lenape, und Männer mussten sich ihre Frauen außerhalb des Stammes suchen. Die Lenape werden heute nicht von der Regierung anerkannt, haben aber Organisationen in Colorado, Delaware, Kansas, New Jersey, Ohio, Oklahoma, Ontario (Kanada), Pennsylvania und Wisconsin.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Lumbee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Lumbee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Lumbee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Lumbee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Robeson County, North Carolina</li>&#13;<li>Auch bekannt als Croatan-Indianer. Es wird spekuliert, dass die Siedler der Roanoke-Kolonie, die spurlos verschwanden, sich ihnen angeschlossen haben könnten.</li>&#13;<li>Eines der größten Indianervölker in den USA</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Kultur der Lumbee ähnelt der der Cherokee. Da die Europäer das Land, auf dem sie lebten, nicht haben wollten, wurden sie bis in die 1830er nicht vertrieben.&#13;&#13;Heute leben die Lumbee in einer lebendigen, aktiven und eng verflochtenen Gemeinschaft, deren Hauptquartier in Robeson County in North Carolina ist. Außerdem leben in fünf weiteren Bundesstaaten Ansammlungen von Stammesmitgliedern.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Melusine-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Melusine</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Melusine-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Melusine</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Sei so, wie andere dich sehen sollen."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den keltischen Sagen aus der Bretagne waren Melusinen Wasserfeen, die in Quellen und Flüssen lebten. An Land hatten sie Beine, aber wenn sie ins Wasser gingen - und sei es nur, um zu baden - verwandelten sich ihre Beine in Fischschwänze.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Menominee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Menominee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Menominee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Menominee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im heutigen Green Bay in Wisconsin</li>&#13;<li>Ein wichtiges Mitglied dieses Volkes war Häuptling Oshkosh, nach dem eine Stadt in Wisconsin benannt ist.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Menominee waren traditionell ein sehr offener Stamm, der zunächst freundliche Beziehungen zu den Franzosen unterhielt, für die sie Fallen stellten und mit denen sie Pelze handelten. Später waren sie Freunde der Briten. Die ersten europäisch-amerikanischen Siedler kamen im frühen 19. Jahrhundert in ihr Land. Das späte 19. und frühe 20. Jahrhundert waren schlechte Jahre für die Menominee, in denen sie mit ansehen mussten, wie sich der Staat Wisconsin ihr Land einverleibte.&#13;&#13;In den letzten Jahren kamen die Menominee jedoch wieder auf die Beine, als ihnen zunächst ihr Reservat zurückgegeben wurde und sie dann ein Einkommen durch Spielcasinos fanden, wodurch die Krankenversorgung und Ausbildung erheblich verbessert werden konnte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Miccosukee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Miccosukee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Miccosukee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Miccosukee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Everglades in Florida</li>&#13;<li>Teilten sich in den 1950ern von den Seminoles ab und bildeten ihren eigenen Stamm.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Miccosukee leben im Süden von Florida mitten in dem riesigen Sumpfgebiet der Everglades. Ihnen gehört das Miccosukee-Reservat, und sie betreiben eine erfolgreiche Hotel- und Casinoanlage. Traditionell lebten die Miccosukee in festen Hütten, die sie auf trockenen Erhebungen mitten im Sumpf bauten. Sie jagten und fischten die zahlreichen Tiere, die in den Everglades leben.&#13;&#13;Im Reservat der Miccosukee findet jährlich ein Powwow statt, das indianische Tänzer aus den USA, Kanada und Mexiko anlockt. Eine der Hauptattraktionen des Miccosukee-Reservats ist das Alligatoren-Ringen. Das ist sehr aufregend - aber nichts für Zuhause!</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/missouri_fox_trotter-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Missouri Foxtrotter</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/missouri_fox_trotter-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Missouri Foxtrotter</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Heute leben ungefähr 42.000 Foxtrotter in den USA und Kanada.</li>&#13;<li>Sie werden in zunehmendem Maße bei Langsteckenrennen in natürlichem Terrain eingesetzt.</li>&#13;<li>Foxtrotter sind besonders beliebt bei der amerikanischen Forstverwaltung.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 142-163 cm</li>&#13;<li>Bekannt für ihre Ausdauer und ihre sanftmütige Natur</li>&#13;<li>Unterschiedliche Farben, am häufigsten kastanienfarben</li>&#13;<li>Einmalige Gangart (bekannt als Foxtrott): Das Pferd scheint mit den Vorderbeinen im Schritt, mit den Hinterbeinen im Trab zu gehen.</li>&#13;<li>Diese Gangart lässt das Pferd scheinbar dahin gleiten, so dass es besonders angenehm zu reiten ist.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Ein amerikanisches Pferd, das aus den Ozark Hills in Missouri stammt</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Mjolnir-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Mjolnir</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Mjolnir-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Mjolnir</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Ein großes Herz ist gut im Lieben und wird geliebt werden."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Mjölnir (so schreibt sich Mjolnir auf deutsch) der magische Hammer von Thor, dem Gott von Donner und Blitz. Wenn Thor Mjölnir warf, kehrte der Hammer immer wieder zu ihm zurück.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Mohawk-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Mohawk</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Mohawk-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Mohawk</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Nordosten des Staates New York und südliches Quebec, in der Nähe des St. Lawrence Rivers</li>&#13;<li>Einer der fünf ursprünglichen Stämme, die sich zur Irokesenliga zusammengeschlossen haben.</li>&#13;<li>Eine bekannte Mohawk ist Kateri, die auch die "reine und zarte Lilie" genannt wird, und die von Papst Johannes Paul II. selig gesprochen wurde.</li>&#13;<li>Ein weiterer berühmter Mohawk ist Jay Silverheels, der Schauspieler, der Tonto, den Freund des Lone Ranger in der Fernsehserie (1949 bis 1957) und den Kinofilmen spielte.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Mohawk waren die "Wächter des östlichen Tors" der Irokesenliga. Die Liga bestand ursprünglich aus fünf Stämmen, die sich zusammengeschlossen hatten, um die Konflikte zwischen den Stämmen beizulegen. Bei den Mohawk sind die Frauen die Oberhäupter der Familien und Vererbung läuft entlang der weiblichen Linie. Die Mohawk sind berühmt für ihre traditionelle Kleidung und die Frisur, die sie trugen, wenn sie in den Krieg zogen: Beide Seiten des Kopfes wurden rasiert, so dass nur noch in der Mitte ein Streifen Haar von der Stirn bis zum Nacken übrig blieb. Als die amerikanischen Patrioten ihren großen Aufstand probten - die Boston Tea Party - verkleideten sie sich als Mohawks.&#13;&#13;Heute gehört dem Stamm der Mohawks das Reservat in St.Regis, das sich über die Grenze zwischen den USA und Kanada erstreckt. Viele Mohawks, die aus dem Reservat ausgezogen waren, wurden bekannt als Bauarbeiter und Ingenieure.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Morongo-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Morongo</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Morongo-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Morongo</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Riverside County in Kalifornien</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Morongo-Indianer sind ein Stamm, der sehr viel Wert auf Zusammenhalt legt und in der Inland Empire-Region von Kalifornien lebt. Die Morongo sind sehr aktiv in der kalifornischen Politik und spenden viel Geld an Organisationen wie das Amerikanische Rote Kreuz. Während der großen Waldbrände, die in den letzten Jahren große Teile von Kalifornien verwüsteten, versorgten die Morongo über 1200 Opfer in den Unterkünften des Roten Kreuzes mit Essen, Wasser und Dienstleistungen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Muskogee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Muskogee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Muskogee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Muskogee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im Südosten der USA, vor allem im heutigen Georgia</li>&#13;<li>Auch bekannt als Creek-Volk.</li>&#13;<li>Ihre Kultur ist verwandt mit der der Shawnee, Chocktaw, Chickasaws und Seminoles.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Ihre Vorfahren sind die "Moundbuilders" (Menschen, die Hügel bauen), deren Kultur am Mississippi angesiedelt war. Die Creek wurden im frühen 19. Jahrhundert aus Georgia in das Indianer-Territorium (heute bekannt als Oklahoma und Arkansas) vertrieben. Die Creeks entwickelten eine traditionelle Tanzzeremonie, den "Stomp Dance" (Stampftanz), den sie auch heute noch tanzen.&#13;&#13;Heute leben die meisten Creek in der Oklahoma Creek Nation, die sich über 10 Counties (Bezirke) im Osten von Oklahoma erstreckt. Einige Creek bleiben aber auch in ihrem ursprünglichen Zuhause, und es gibt ein kleines Creek-Reservat in Atmore, Alabama.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Mustang-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Mustang</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Mustang-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Mustang</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Mustangs geben gute Reitpferde ab, besonders für Ausdauerrennen.</li>&#13;<li>Sie sind besonders loyale Gefährten und binden sich oft für das ganze Leben an eine Familie oder einen Menschen.</li>&#13;<li>Pferde waren in Nordamerika bereits seit 10.000  Jahren ausgestorben, als die Europäer neue Pferde mit in den Westen brachten.</li>&#13;<li>Wilde Mustangs sind in den USA durch das Gesetz geschützt.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 140-160 cm</li>&#13;<li>Leichter Körper, aber trotzdem belastbar und kompakt</li>&#13;<li>Alle Fellfarben können vorkommen, besonders häufig sind schwarz, braun, Falben und Palominos.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Der Name "Mustang" kommt von dem spanischen Wort mesteño. Das bedeutet "wild und ungezähmt". Mustangs kamen im 15. Jahrhundert mit den spanischen Eroberern nach Nord- und Südamerika.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Navajo-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Navajo</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Navajo-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Navajo</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: In der Region Four Corners im amerikanischen Südwesten.</li>&#13;<li>Ein berühmter Creek war der Schauspieler Will Sampson, der in dem Film "Einer flog übers Kuckucksnest" den Chief Bromden spielte.</li>&#13;<li>Ihre Kultur ist verwandt mit der der Tlingit im Norden und der der Apachen im Südwesten.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Im 14. Jahrhundert zogen die Navajo gemeinsam mit ihren Brüdern, den Apachen, nach Süden. Ursprünglich kamen sie aus dem pazifischen Nordwesten, und ihre Sprache Athabasca wird immer noch vom Stamm der Tlingit in Alaska gesprochen. Die Navajo ließen sich auf dem Land nieder, das von den Anasazi (einem Stamm, der in Höhlen in Felswänden lebte) verlassen worden war. Sie bauten feste Unterkünfte, die Hogans genannt werden und eine religiöse Bedeutung haben. Die Navajo waren eng mit den Pueblo-Völkern befreundet. Traditionell betrieben sie Ackerbau und Viehzucht. Ihre Erbfolge folgte der mütterlichen Linie, und ein verheirateter Mann lebte bei der Familie seiner Frau.&#13;&#13;Das heutige Navajo-Reservat ist mit Abstand das größte der USA, es umfasst 62.400 Quadratkilometer in Arizona, New Mexico und Utah. Die Navajo sind mit fast 300.000 Stammesmitgliedern auch der größte Indianerstamm der USA. Die Stammesregierung der Navajo ist sehr erfolgreich und tatkräftig und hat mit viel Erfolg über Landverpachtungen, Schürfrechte und gelegentliche Konflikte mit der US-Regierung verhandelt.&#13;&#13;Die Navajo sind berühmt für ihre bunte und kunstvolle Bekleidung und den Schmuck aus Silber und Türkisen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Nimiipuu-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Nimiipuu</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Nimiipuu-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Nimiipuu</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im Columbia-Plateau im pazifischen Nordwesten der USA, vor allem in Idaho</li>&#13;<li>Auch bekannt als Nez Percé-Stamm. Das ist französisch und bedeutet: "Durchstochene Nase".</li>&#13;<li>Die Nez Percé hatten keine Nasenringe - das war der Chinook-Stamm. Dieses Missverständnis geht auf einen Fehler der Übersetzer bei der Expedition von Lewis und Clark im Jahre 1805 zurück.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Traditionell lebte dieser Stamm im Gebiet des Snake River und des Salmon River. Sie waren Jäger und Sammler, die den Jahreszeiten folgten. Als die USA sich immer weiter ausdehnten, sahen die Nez Percé ihre Lebensweise bedroht. Im Jahre 1877 zogen sie nach Norden, um in Kanada Schutz zu suchen, mussten aber vor Hunger und Krankheit aufgeben. Ihr Häuptling Chief Joseph ist vermutlich der bekannteste Nez Percé. Was er den amerikanischen Soldaten sagte, als er sich ergab, ist sehr berühmt geworden: "Ich bin es müde. Mein Herz ist gram und traurig. Vom heutigen Stand der Sonne will ich nie mehr kämpfen – für immer."&#13;&#13;Die Nez Percé sind berühmte Pferdezüchter und haben eine eigene Pferderasse gezüchtet, indem sie Appaloosas mit Akhal-Tekes kreuzten.&#13;&#13;Der Stamm besitzt heute ein Reservat im Norden von Idaho.&#13;&#13;Die Schauspielerin Elaine Miles, die durch ihre Rolle in der Fernsehserie "Ausgerechnet Alaska" berühmt wurde, gehört zum Stamm der Nez Percé.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Nisqually-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Nisqually</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Nisqually-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Nisqually</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Am südlichen Puget Sound, Pierce County, Washington</li>&#13;<li>Die Nisqually nennen sich selbst "Squalli-Absch", was soviel heißt wie "Volk aus dem Grasland".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Der Stamm der Nisqually bewohnt ein Reservat östlich von Olympia, Washington, in der Nähe der Mündung des Nisqually River. Der südliche Teil des Reservats wurde im ersten Weltkrieg von der Regierung beschlagnahmt und zum Fort Lewis Militärreservat gemacht. Traditionell lebten die Nisqually von der Lachsfischerei. Heute betreiben sie eine Reihe von Lachsfarmen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/norwegian_fjord-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Norwegisches Fjordpferd</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/norwegian_fjord-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Norwegisches Fjordpferd</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Diese Rasse ist auch als "Vestlandhesten", bekannt. Das heißt "Pferd aus dem Westland".</li>&#13;<li>Die Überreste von Fjordpferden wurden in Wikingergräbern gefunden. Die Pferde wurden dort mit ihren Herren begraben.</li>&#13;<li>Diese kleinen und sehr freundlichen Pferde sind besonders bei Reitschulen und in der Reittherapie beliebt.</li>&#13;<li>Norwegische Fjordpferde sind die ältesten bekannten Hauspferde und die ersten Pferde in Westeuropa, die für den Ackerbau eingesetzt wurden.</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 138-148 cm</li>&#13;<li>Häufigste Farben: grau, rot, weiß, sehr selten gelb</li>&#13;<li>dunkle Streifen an den Beinen und schwarze Fesseln, dunkler Aalstrich, der sich durch Mähne, Rückenfell und Schwanz zieht</li>&#13;<li>Mähne ist lang, dick und schwer</li>&#13;<li>Sanftes Temperament, wird als gutes Familienpferd betrachtet</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Das Fjordpferd - in Norwegen heißt es "Fjording"* - ist das älteste Hauspferd Europas, es existiert bereits seit dem Jahr 2000 v.Chr.</p>&#13;&#13;<p class="entry_content_text_2">&#13;* Fjord: Auch eine besondere Art von Meeresarm in Norwegen. Auffällig sind die tiefblaue Farbe und die umgebenden hohen Klippen und Berge.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Osage-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Osage</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Osage-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Osage</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Missouri, Kansas</li>&#13;<li>Laura Ingells Wilder schrieb in ihren Büchern, auf denen die Fernsehserie "Unsere kleine Farm" basiert, über die Osage.</li>&#13;<li>Der reichste Indianerstamm, seit auf dem Land ihres Reservats in Oklahoma Öl gefunden wurde.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Osage bauten feste Dörfer in den Wäldern von Missouri und Arkansas und machten zweimal im Jahr Ausflüge zur Bisonjagd in den Ebenen. Sie bauten Mais, Kürbisse und Gemüse an. Außerdem jagten sie Wild und Hasen. Die Osage hatten also etwas von der Kultur der Stämme von den Ebenen und etwas von einem Stamm aus den Wäldern. Ihre Feinde waren die Kiowa und die Comanche. Als George A. Custer 1867 Krieg gegen die Cheyenne und Arapaho führte, stellte er einige Osage als Späher ein.&#13;&#13;Die Osage wurden in den 1870ern im Indianer-Territorium in Oklahoma neu angesiedelt. Ihr Leben änderte sich im Jahre 1897 dramatisch, als auf dem Land, das ihnen zugeteilt worden war, Öl entdeckt wurde. Sie hatten schier unglaublich viel Glück gehabt: ein ungewöhnlicher Zusatz zu ihrem Vertrag mit den USA erlaubte es ihnen, alle Abbaurechte zu behalten. Das war leider nicht ganz so gut wie es klingt, weil skrupellose Weiße trotzdem versuchten, ihnen ihren Reichtum durch Betrug oder Diebstahl abzunehmen. Seit den 1920ern stecken die Osage in Stammesregierungs- und Verfassungsstreitigkeiten. Ihr Hauptquartier haben sie in Pawhuska in Oklahoma.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+		</section>
+		<!-- ********************************************************************************************** -->		
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">P-S</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Paiute-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Paiute</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Paiute-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Paiute</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Nördliche Paiute - in der Great Basin-Gegend von Northern Carolina, Oregon und Nevada. Südliche Paiute - in der Mojave-Wüste in Arizona, Kalifornien, Nevada und Utah.</li>&#13;<li>Ihre Kultur ist einem Leben in der Wüste angepasst.</li>&#13;<li>Ihre Nahrung waren unter anderem Kaninchen, Antilope, Fisch und Wildgeflügel, Reis und Pinienkerne.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Das Leben der Paiutes bestand in erster Linie aus der Suche nach Nahrung. Sie waren vorwiegend Jäger und Sammler. Die nördlichen Paiutes waren mit den Shoshonen verbündet, hatten aber Konflikte mit dem Washoe-Volk. Kaninchen waren eine wichtige Nahrungsquelle für die Paiute, und sie machten sich Winterkleidung aus ihren Fellen. Die Paiute lebten gewöhnlich in kleinen Gruppen zusammen, da es so wenig zu essen gab. Sie bauten Wickiups, kegelförmige Hütten aus Wüstenbeifuss oder Schilf.&#13;&#13;Im Jahre 1889 hatte ein Paiute aus Nevada namens Wovoka eine Vision, in der ihm die Geistertanz-Religion enthüllt wurde. Die Religion verbreitete sich schnell im ganzen Westen, und Indianer aller Stämme schlossen sich ihr an. Die amerikanische Regierung versuchte, die Religion zu unterdrücken, was zum Massaker am Wounded Knee im Jahre 1890 führte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Pauma-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Pauma</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Pauma-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Pauma</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Pauma Valley, San Diego County, Kalifornien</li>&#13;<li>Der Name bezieht sich auf eine Gruppe von Luiseno-Indianern in Südkalifornien.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Luiseno bewohnten die Gegend des heutigen San Diego seit 10.000 Jahren. Sie lebten im Einklang mit der Natur und ihren Tieren und Pflanzen. Quellen in den Bergen versorgten die Tiere und Pflanzen und sorgten so auch für die Luiseno während ihrer ganzen Stammesgeschichte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Pawnee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Pawnee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Pawnee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Pawnee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Nördliches Oklahoma</li>&#13;<li>Sie nennen sich selbst Chahiksichahiks, die "Menschen der Menschen".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Pawnee lebten in festen Hütten aus Stöcken, Schilf und Reisig, die man Lodge nennt. Sie glaubten nur an einen Gott, den Schöpfer aller Dinge. Die Pawnee-Krieger waren berühmt für ihre Ausdauer, ihren Mut, ihre Treue und ihren Respekt vor Höhergestellten. Als die Pawnee von der Religion des Geistertanzes hörten, schlossen sie sich ihr an, um dadurch die Geister verstorbener Medizinmänner anzurufen und von ihnen Rituale zu lernen, die lange verloren waren.&#13;&#13;Während der Indianerkriege dienten die Pawnee als Späher für die USA. Sie hatten schon oft Krieg gegen die Sioux geführt, und dieser Konflikt wurde so ausgebeutet.&#13;&#13;Die Feindseligkeit zwischen Sioux und Pawnee wird in dem Film "Der mit dem Wolf tanzt" gezeigt. Viele lebende Pawnee protestierten dagegen, dass ihre Vorfahren in diesem Film als feindselig und grausam dargestellt wurden.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Pima-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Pima</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Pima-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Pima</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Gila und Salt River-Tal in Arizona (in der Gegend der heutigen Stadt Phoenix)</li>&#13;<li>Auch bekannt als Akimel O’Odham ("Flussvolk").</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Pima lebten in Dörfern aus festen Häusern, in deren Mitte sich eine gemeinsame Küche befand. Sie waren sehr geschickte Farmer und entwickelten ein ausgeklügeltes Bewässerungssystem, das viele Jahrhunderte lang genutzt wurde. Sie waren auch für ihre Stoffe und Korbflechterei bekannt.&#13;&#13;Heute leben die Pima im Gila River Reservat in Arizona, wo sie Ackerbau betreiben, und in der Salt River Indian Community, näher an der Stadt Phoenix, wo sie mit viel Erfolg mehrere kleine Betriebe führen, darunter auch ein Einkaufszentrum.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Ponca-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Ponca</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Ponca-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Ponca</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Nördliches Nebraska</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Traditionell lebten die Ponca in festen Dörfern aus Hütten, die mit Erde bedeckt waren und verließen sie nur, wenn sie zur jährlichen Bisonjagd auszogen. Ihre Feinde waren die Sioux.&#13;&#13;Im Jahre 1879 wurde der Ponca-Häuptling Standing Bear verhaftet, weil er sich unerlaubt aus dem Reservat entfernt hatte. In seinem Prozess wurde festgestellt, dass die amerikanischen Ureinwohner "Personen sind, die dem Gesetz unterliegen", dass sie also das Recht hatten, vor dem Gesetz gleich behandelt zu werden. Es sollte aber noch viele Jahrzehnte dauern, bis dieses Recht überall anerkannt wurde.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Potawatomi-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Potawatomi</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Potawatomi-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Potawatomi</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Gegend der Großen Seen im Norden der USA</li>&#13;<li>Ihre Kultur ist verwandt mit der der Ojibwa, Chippewa, Ottowa und einem Teil der Anisinabe.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Potawatomi jagten, fischten und betrieben Ackerbau in der Gegend der Großen Seen. Sie bauten Hütten, so genannte Wigwams, die mit Rinde und Decken abgedichtet wurden. Sie bauten Bohnen, Mais, Melonen, Kürbisse und Tabak an. Nachdem sie mit europäischen Siedlern und Händlern in Kontakt gekommen waren, tauschten sie Felle gegen Töpfe und Pfannen, europäische Stoffe, Metallknöpfe und Gewehre und Schießpulver.&#13;&#13;Heute leben die Potawatomi in Reservaten im ganzen mittleren Westen der USA.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+      <entry>
+				<image src="images/Bellapedia/Ran-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Ran</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Ran-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Ran</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Genieße ein Leben voller schöner Dinge und Leichtigkeit."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Mythen war Ran die Göttin des Meeres. Skandinavische Seeleute nannten das Meer "Rans Straße" und brachten ihr Geschenke, damit sie sie auf ihren Reisen beschützte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Rauni-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Rauni</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Rauni-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Rauni</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Sei ehrlich und tue alles mit Hingabe."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den finnischen Mythen war Rauni die Göttin von Ernte und Fülle. Sie und ihr Mann, der Donnergott Ukko, brachten die Regenstürme, die die Ernte zum Wachsen brauchte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Rhiannon-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Rhiannon</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Rhiannon-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Rhiannon</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Höre und sehe die Magie, die dich umgibt."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den walisischen Sagen war Rhiannon die Göttin der Pferde. Ihr weißes Pferd konnte im Schritt schneller gehen als alle anderen Pferde galoppieren konnten.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Rimfaxe-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Rimfaxe</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Rimfaxe-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Rimfaxe</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Schenke anderen deine Liebe."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen ist Rimfaxe das Pferd von Nat, der Göttin der Nacht. Seine Aufgabe war es, jede Nacht die Dunkelheit und das Mondlicht über den Himmel zu ziehen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Santee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Santee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Santee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Santee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: In Minnesota, dem nördlichen Iowa und dem Osten von North und South Dakota</li>&#13;<li>Einer der drei Teile des großen Volks der Sioux.</li>&#13;<li>Man nennt sie auch "Dakota Sioux".</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Santee waren ursprünglich ein Stamm aus den Wäldern, der von der Jagd, Fischen und vom Ackerbau lebte. Von allen Sioux-Stämmen lebten sie am weitesten im Osten. Heute gibt es ein Dakota-Reservat im Norden von Nebraska. Der Name "Santee" kommt von dem Wort "Isanti". Das bedeutet "Messer". Der Name "Minnesota" leitet sich von einem Wort der Santee ab, das "Rauchiges Wasser" bedeutet. Die Staaten North und South Dakota wurden ebenfalls nach diesem Stamm benannt.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Seminole-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Seminole</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Seminole-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Seminole</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Florida und in den Everglades</li>&#13;<li>Ihre Kultur ist verwandt mit der der Creek und der Miccosukee, die sich in den 1950ern von den Seminole abspalteten.</li>&#13;<li>Die Seminole legten großen Wert auf ihre Unabhängigkeit und wollten keinen Kontakt mit den europäischen Siedlern und Händlern haben.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Der Stamm der Seminole entstand im späten 18. Jahrhundert nach der Vertreibung der Indianer aus Georgia und Alabama. Der Name "Seminole" kommt von einem Wort der Muscogee Creek, das "Ausreißer" bedeutet. Da der Stamm aus vertriebenen Menschen bestand, lehnte er jede Form von Abkommen oder Verträgen mit den europäischen Amerikanern ab. Ihr erbitterter Widerstand gegen Vertreibung brachte ihnen den Spitznamen "Mikasuki" ein, was man sowohl als "Krieger" als auch als "Rot-Stock" übersetzen kann. Die Seminole führten 7 Jahre lang einen Krieg gegen die USA, weil sie nicht aus Florida vertrieben werden wollten, und waren am Ende erfolgreich. Sie ergaben sich niemals, worauf sie bis heute sehr stolz sind.&#13;&#13;Bemerkenswerterweise nahmen die Seminole entflohene afrikanische Sklaven aus Georgia und South Carolina in ihren Stamm auf.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Seneca-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Seneca</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Seneca-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Seneca</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Bundesstaat New York</li>&#13;<li>Von allen Stämmen der Irokesenliga wohnten sie am weitesten im Westen.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Seneca bauten Mais, Bohnen und Kürbisse an, die den Großteil ihrer Ernährung ausmachten. Sie lebten in Dörfern aus festen Hütten. Diese Dörfer zogen ungefähr einmal in jeder Generation um, wenn das Essen knapp wurde oder der Boden ausgelaugt war. Neben dem Ackerbau ernährten sich die Seneca von ausgedehnten Jagd- und Fischfangzügen. Die Frauen waren für den Haushalt und alles, was damit zusammenhing, zuständig, da diese Jagden monatelang dauern konnten. Sie waren aber trotzdem nicht die Oberhäupter des Stammes, da alles, was mit Stammespolitik zusammenhing, Männersache war.&#13;&#13;Heute leben die Seneca in Reservaten in der Nähe von Buffalo im Staat New York, in Oklahoma und in Ontario.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Shawnee-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Shawnee</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Shawnee-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Shawnee</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im Flusstal des Ohio, westlich des Appalachen-Gebirges</li>&#13;<li>Der Name bedeutet "Süden" oder "Mensch aus dem Süden" in der Sprache der Algonquin.</li>&#13;<li>Der bekannteste Shawnee ist wahrscheinlich Tecumseh, der im Krieg von 1812 mit den Briten gegen die Amerikaner kämpfte.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Shawnee waren weitgereist und schlossen Freundschaften mit vielen anderen Stämmen. Ihre Kultur ähnelte sowohl der der Stämme von den Großen Seen als auch der der Cherokee, mit denen sie befreundet waren. Die Delaware (Lenape) betrachteten sie als ihre "Großväter". Im Sommer kamen die Shawnee in großen Dörfern zusammen, wo sie in Gemeinschaftshäusern lebten, die mit Rinde abgedichtet waren. Die Dörfer hatten normalerweise ein besonders großes Haus, in dem Versammlungen und religiöse Zeremonien abgehalten wurden. Im Herbst trennten sie sich wieder und zogen in kleinere Lager, wo jeweils eine Großfamilie lebte und jagte. Die Männer waren Krieger, Jäger und Fischer. Die Frauen kümmerten sich um die Maisfelder. Viele der wichtigsten Rituale der Shawnee hatten mit dem Wechsel der Jahreszeiten und dem Ackerbau zu tun, so tanzen sie zum Beispiel den Frühlings-Brottanz, wenn gepflanzt wurde, den Tanz des Grünen Korns, wenn die Pflanzen reiften, und den Herbst-Brottanz, um die Ernte zu feiern.&#13;&#13;Häuptling Tecumseh wird von ihnen als Anführer im Krieg und als Prophet verehrt. Er sagte:&#13;&#13;"Lebe dein Leben so, dass die Todesangst nie in dein Herz kommen kann. Störe niemanden in seiner Religion, respektiere die Ansichten von anderen und verlange von ihnen, dass sie deine Ansichten respektieren. Liebe dein Leben, mach dein Leben perfekt, mach alle Dinge in deinem Leben schön. Sorge dafür, dass du lange lebst und dein Leben lang deinem Volk dienst. Bereite dich auf den Tag vor, an dem du den tiefen Abgrund überqueren musst und sorge dafür, dass deine Totenklage ehrenvoll sein wird. Wenn du an einem einsamen Ort einen Freund oder sogar einen Fremden triffst, grüße ihn mit Worten oder Zeichen. Zeige allen Menschen Respekt, aber erniedrige dich nicht vor ihnen. Wenn du am Morgen aufwachst, bedanke dich für deine Nahrung und die Freude am Leben. Wenn du keinen Grund hast, dich zu bedanken, ist es deine eigene Schuld. Misshandle niemand, denn Missbrauch macht den weisen Mann zum Narren und nimmt dem Geist seine Visionen. Wenn die Zeit zu sterben für dich kommt, sei nicht wie die, deren Herzen voller Furcht sind, so dass sie klagen und betteln, dass ihnen die Zeit gewährt werde, ihr Leben noch einmal anders zu leben. Singe deine Totenklage und stirb wie ein Held.“</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/shire_horse-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Shire Horse</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/shire_horse-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Shire Horse</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">Interessante Fakten</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Das Shire Horse ist das größte heimische Pferd in England.</li>&#13;<li>Durch die Modernisierung der Landwirtschaft ist die Zucht von Shire Horses so sehr zurückgegangen, dass es heute auf der Liste der seltenen Rassen steht.</li>&#13;<li>Das größte Pferd, das es je gab, ist ein Shire Horse namens Sampson, geboren 1846, das ungefähr 2,20 m hoch war und fast 1500 kg wog.</li>&#13;<li>Bis zu seinem Tod im Jahr 2001 hielt ein Shire Horse den Rekord als größtes lebendes Pferd der Welt. Es war 1,98 m groß und nach einem berühmten Riesen benannt.* Kannst du seinen Namen erraten?</li>&#13;<li>Shire Horses und Clydesdales tragen heute in Großbritannien oft bei Paraden und Festumzügen die Trommler. Kannst du erraten, wie die Trommler die Zügel halten, wenn sie doch beide Hände zum Trommeln brauchen?**</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Besondere Merkmale</p>&#13;&#13;<p class="entry_content_text_2"><ul><li>Stockmaß 163-180 cm</li>&#13;<li>Braun, schwarz oder grau.</li>&#13;<li>Shire Horses haben weiße Socken und weiße Haare an der Rückseite der Beine.</li>&#13;<li>Breiter Kopf und starker, muskulöser Körper, gute Zugpferde</li>&#13;<li>Sanftmütig und fleißig</li>&#13; </ul>&#13;</p>&#13;&#13;<p class="entry_content_text_1">Herkunft</p>&#13;&#13;<p class="entry_content_text_2">Stammen wahrscheinlich von einer Pferderasse namens "Great Horse" ab, die im Jahre 1066 von Wilhelm dem Eroberer nach England gebracht wurde.</p>&#13;&#13;<p class="entry_content_text_2">&#13;* Goliath: Ein Shire Horse, das den Guinness-Weltrekord als größtes Pferd der Welt hielt, bis es 2001 starb.&#13;** Mit den Füßen!</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Shoshone-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Shoshone</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Shoshone-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Shoshone</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Die drei Teile des Stammes der Shoshonen lebten im gesamten Westen der USA, vom westlichen Montana bis zum Östlichen Idaho und Death Valley in Kalifornien.</li>&#13;<li>Sie sind kulturell mit den Comanche verwandt, die sich von ihnen abgeteilt hatten und nach Süden Richtung Texas gezogen waren.</li>&#13;<li>Das Wort "shoshono" bedeutet "gehen"</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Da sie so weit verbreitet waren, ernährten sich die Shoshonen von ganz unterschiedlichen Dingen. Die Shoshonen im Osten jagten Bisons, wie die Stämme der großen Ebenen. Die Shoshonen im Westen waren Jäger und Sammler, wie die Paiute. Im Osten ritten die Shoshonen auf Pferden, im Westen gingen sie zu Fuß, da sie nicht genug Nahrung hatten, um auch noch Pferde zu füttern. Die Shoshonen im Norden fischten Lachse, wie die Nez Percé.&#13;&#13;Sacajamea, der indianische Führer der Expedition von Lewis und Clark, war ein Shoshone.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Signy-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Signy</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Signy-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Signy</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Schönheit und Mystik gehen Hand in Hand."</p>&#13;&#13;<p class="entry_content_text_2">&#13;Signy ist ein beliebter Name in Skandinavien. Wir habe ihn uns ausgeliehen und ihn dem schwedischen Seemonster von Storsjön gegeben. Diese Sagenfigur ähnelt dem Monster von Loch Ness. In Schweden heißt dieses Monster Storsjöodjuret oder Storgläffsn, aber wir dachten, das ist vielleicht ein bisschen schwierig auszusprechen!</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Skinfaxe-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Skinfaxe</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Skinfaxe-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Skinfaxe</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Lass' die Sonne ins Dunkel und sie zeigt dir den Weg."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Skinfaxe das Pferd von Dag, dem Gott des Tages. Es war seine Aufgabe, jeden Tag das Sonnenlicht über den Himmel zu ziehen.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Sleipnir-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Sleipnir</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Sleipnir-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Sleipnir</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Du bist einzigartig. Lass' andere sehen, was dich besonders macht."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Sleipnir ein magisches Pferd mit acht Beinen, das durch die Luft laufen konnte. Er gehörte Odin, dem Gott der Weisheit und dem König der nordischen Götter.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+		</section>
+		<!-- ********************************************************************************************** -->
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">T-W</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Tewa-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Tewa</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Tewa-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Tewa</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: New Mexico</li>&#13;<li>Einer der Pueblo-Stämme</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Wie alle Pueblo-Stämme bauten auch die Tewa feste Häuser aus Lehmziegeln. "Tewa" ist auch der Name eines Dialektes der Tanoa-Sprache, und die Menschen, die diesen Dialekt sprechen, nennt man ebenfalls Tewa. Es gibt sechs Pueblo-Dörfer, in denen Tewa gesprochen wird. Sie befinden sich alle nördlich von Santa Fe in New Mexico.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+      <entry>
+				<image src="images/Bellapedia/Thor-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Thor</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Thor-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Thor</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Vertraue den Menschen, die sich um dich sorgen."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Thor der Gott des Donners und der Besitzer des magischen Hammers Mjölnir. Der Donnerstag ist nach seinem deutschen Namen "Donar" benannt.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Urd-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Urd</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Urd-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Urd</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Glaube an das Leben und alles, was es dir bietet."</p>&#13;&#13;<p class="entry_content_text_2">&#13;In den nordischen Sagen war Urd eine der drei Nornen. Das waren die Göttinnen, die über das Schicksal der Menschen und Götter bestimmten. Urd und ihre Schwestern gossen mit dem Wasser aus ihrer Quelle den riesigen Baum Yggdrasil, der alle Welten verband.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Tlingit-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Tlingit</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Tlingit-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Tlingit</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: In den gemäßigten Regenwäldern der südöstlichen Küste von Alaska</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Kultur der Tlingit ist vielfältig und vielschichtig. Traditionell lebten sie in einem ausgesprochen reichen Land, so dass sie viel Zeit hatten, sich der Kunst zu widmen. Sie stellten wunderschöne gemalte, geschnitzte, gewebte und getöpferte Kunstwerke, zum Beispiel kunstvolle Totempfähle und Masken, her. Die Tlingit haben ein Sprichwort: "Wenn die Ebbe einkehrt, ist der Tisch gedeckt." Das bedeutet, dass an den Stränden des pazifischen Nordwesten eine Fülle von Krebsen zu finden war. Sie jagten außerdem Lachse und Seehunde.&#13;&#13;Die Kultur der Tlingit ist nach Clans und Häusern organisiert, die jeweils einen eigenen Häuptling hatten. Es gibt keine Stammesregierung. Vererbung folgte der weiblichen Linie, und verheiratete Männer lebten bei der Familie ihrer Frauen. Kinder wurden vom Bruder ihrer Mutter erzogen, nicht von ihrem Vater.&#13;&#13;Regelmäßig trafen sich die Tlingit zu einem "Potlach", einer Versammlung mit einem Festmahl, Tänzen, Musik, Geschichten, Spielen und Ritualen.&#13;&#13;Die Tlingit lebten in stabilen Gemeinschaftshäusern, die sie aus dem reichlich vorhandenen Zedernholz bauten.&#13;&#13;Heute haben die Tlingit keine Reservate, weil der Bundesstaat Alaska ein ganz besonderes Verhältnis zu seinen Ureinwohnern hat. Stattdessen bilden sie heute eine Stammesgesellschaft.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Tsimshian-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Tsimshian</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Tsimshian-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Tsimshian</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: An der Küste von British Columbia, südlich von Alaska, nahe Terrance und Prince Rupert</li>&#13;<li>Sind sehr eng mit den Tlingit und den Haida befreundet</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Tsimshian fischten Lachs und Heilbutt. Sie jagten Seehunde, Seeotter und Seelöwen. Wie die Tlingit bauten auch sie große kunstvolle Gemeinschaftshäuser aus Holz. Obwohl ihre Kultur der der Tlingit sehr ähnlich ist, sprechen sie eine andere Sprache..</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Viking-sm.jpg"/>
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Viking</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Viking-lg.jpg"/>
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Viking</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_1">"Teile das Gute in deinem Leben mit deinen Freunden."</p>&#13;&#13;<p class="entry_content_text_2">&#13;"Viking" ist das englische Wort für Wikinger. Die Wikinger waren Krieger, Abenteurer und Händler aus Skandinavien, die in der Zeit zwischen dem Jahr 800 und 1066 mit ihren Drachenbooten die Meere von Nordeuropa beherrschten. Eine Gruppe Wikinger, die von Leif Eriksson geführt wurde, segelte sogar bis nach Nordamerika!</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Wasco-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Wasco</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Wasco-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Wasco</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im Talbecken des Columbia River im Pazifischen Nordwesten</li>&#13;<li>Sprachen die Sprache der Chinook</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Das Volk der Wasco lebte am südlichen Ufer der Columbia River in der Nähe der heutigen Stadt The Dalles im Bundesstaat Oregon. Die Wishram lebten am Nordufer, und beide Stämme werden heute oft als einer betrachtet, der Wasco-Wishram genannt wird. Sie sprachen die gleiche Sprache.&#13;&#13;Im Frühling ernteten die Frauen der Wasco Wurzeln für das Wurzel-Fest, eine Zeremonie, die zu Ehren des Schöpfers gefeiert wurde. Dadurch bedankten sich die Wasco beim Schöpfer für die Wiederkehr des Lebens nach dem Winter.&#13;&#13;Die Wasco-Wishram lebten zwischen dem Kulturraum der Hochebene und dem der nordwestlichen Küste. Sie waren wichtige Vermittler in einem riesigen Handelsnetz. Aus dem Osten bekamen sie Felle und die Bräuche der Stämme von den Großen Ebenen, aus dem Westen kamen Meeresfrüchte und Muscheln. Sie handelten auch mit den Stämmen aus dem Norden. Das häufigste Tauschmittel war Lachs, von dem sie sich auch hauptsächlich ernährten. Lachse waren sehr zahlreich im Columbia River zu finden.&#13;&#13;Die Wasco-Wishram wohnten in Dörfern, die jeweils ein eigenes Oberhaupt hatten. Die Winterdörfer waren mehr oder weniger fest und wurden in der Nähe des Flusses aus Zedernholz gebaut. Im Sommer zogen sie von Lager zu Lager und fischten, jagten, sammelten Beeren und gruben nach Wurzeln.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Wichita-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Wichita</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Wichita-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Wichita</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Im nördlichen Texas</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Wegen ihres Brauchs, sich die Haut um die Augen zu tätowieren nannte man sie das Waschbärvolk.&#13;&#13;Die Wichita waren geschickt im Bau von Wickiups, Hütten, in denen sie lange Zeit wohnen konnten. Sie verließen diese Hütten im Winter und zogen nach Norden, wo sie Bisons jagten. Außerdem waren sie sehr gut im Anbau von Mais.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+		</section>
+		<!-- ********************************************************************************************** -->
+		<section>
+			<menu_label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_menu_label">XYZ</p>]]></menu_label>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Yakima-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Yakima</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Yakima-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Yakima</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Bundesstaat Washington, in der Nähe des Yakima River</li>&#13;<li>Die Expedition von Lewis und Clark traf auf sie.</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Traditionell bestand das Volk der Yakama aus 14 verschiedenen Stämmen und Gruppen, die an den Ufern des Yakima River, einem Zufluss zum Columbia River, lebten. Sie fischten Lachs, Forellen und Stör. Außerdem sammelten sie Beeren und Wurzeln. Sie gehörten zu einem weit verzweigten Handelsnetz und tauschten mit anderen Stämmen Pferde, Hunde, Körbe, Stoffe und andere Werkzeuge und Güter.&#13;&#13;Heute besitzt das Volk der Yakama ein Reservat im Bundesstaat Washington, entlang dem Yakima River. Sie führen mehrere erfolgreiche Wirtschaftsunternehmen. Eine bekannte Indianerin vom Stamm der Yakama ist Elise Umemoto, die 2007/2008 zur Miss Washington gewählt wurde und bei der Wahl zur Miss America 2008 den 2. Platz belegte.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+			<entry>
+				<image src="images/Bellapedia/Zuni-sm.jpg" />
+				<label _x="0" _y="0" wordWrap="false" selectable="0"><![CDATA[<p class="index_section_entry_label">Zuni</p>]]></label>
+				<content>
+					<image _x="156" _y="110" src="images/Bellapedia/Zuni-lg.jpg" />
+					<header _x="156" _y="70" wordWrap="false" selectable="1"><![CDATA[<p class="entry_content_label">Zuni</p>]]></header>
+					<body _x="480" _y="48" _width="330" selectable="1"><![CDATA[<p class="entry_content_text_2"><ul><li>Verbreitung: Zuni Pueblo, New Mexico, USA</li></ul>&#13;&#13;</p>&#13;&#13;&#13;<p class="entry_content_text_2">Die Frauen der Zuni töpferten früher nach den Traditionen ihrer Vorfahren. Der Ton wurde erst ausgegraben, wenn sie in einem Ritual der Erdmutter gedankt hatten. Dann wurde er gemahlen, gesiebt und mit Wasser vermischt. Wenn der Ton zu einem Gefäß geformt worden war, wurde er mit einem Schaber geglättet. Dann wurde eine weitere Schicht aus feinerem Ton auf das Gefäß gestrichen, damit es besonders glatt wurde. Das fertige Gefäß wurde mit einem Stein poliert und mit selbstgemachten Farben, die aus der Yucca-Pflanze hergestellt wurden, bemalt. Zum Schluss wurde es in einem Brennofen gebrannt. Während es gebrannt wurde, sprachen die Zuni nicht, damit die "Stimme" des "Geistes" im Ton erhalten blieb. Die Zuni verdienen heute ihr Geld hauptsächlich mit dem Verkauf von traditionellen Tonwaren und anderem Kunsthandwerk, und ein einzelner Kunsthandwerker kann oft seine ganze Familie von dem Erlös ernähren. Sie stellen Töpferwaren, Kleider, Körbe und Kachina-Puppen her.&#13;&#13;Das kulturelle Leben der Zuni wird von ihrer Religion bestimmt, die unter den Pueblo-Stämmen einmalig ist. Sie verehren drei Götter: die Erdmutter, den Sonnenvater und die Mondlichtmutter. Sie gehen barfuss auf Pilgerfahrten und haben Zeremonien, in denen Geburt, Erwachsenwerden, Heirat und Tod gefeiert werden.&#13;&#13;Die Kultur der Zuni war schon immer besonders ruhig und gelassen. Sie nehmen in der Kultur des Westens einen besonderen Platz ein, weil sie so spirituell und friedfertig sind.</p>&#13;&#13;]]></body>
+				</content>
+			</entry>
+			<!-- ............................................................................................ -->
+		</section>
+		<!-- ********************************************************************************************** -->		
+	</index>
+	<!-- ================================================================================================================================================================== -->
+</bs_bellapedia>

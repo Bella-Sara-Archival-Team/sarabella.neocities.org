@@ -1,0 +1,120 @@
+<Cottage>
+	<Ads>
+		<Ad swf="./datas/bs_cottageentry_ad_fireworks.swf" />
+		<Ad swf="./datas/bs_cottageentry_ad_1.swf"></Ad>
+    <Ad swf="./datas/bs_cottageentry_ad_2.swf"></Ad>
+    <Ad swf="./datas/bs_cottageentry_ad_3.swf"></Ad>		
+	</Ads>
+	<Portals>
+		<Portal swf="./datas/portalLink_firelight.jpg" urlId="fireworks" />
+		<Portal swf="./datas/portalLink_treasuresHunt.jpg" urlId="treasureshunt" />
+    <Portal swf="./datas/portalLink_beautyBox.jpg" urlId="beautybox" />
+    <Portal swf="./datas/portalLink_bubbleGame.jpg" urlId="bubblegame" />
+	</Portals>
+	<BuiltInTexts>
+		<Texts  >
+			<Text id="txtClickToLock">
+				<P><FONT SIZE="14"><B>Klick hier </B></FONT></P><P><FONT SIZE="14"><B>und schließ ab!</B></FONT></P>
+			</Text>
+			<Text id="txtClickToUnlock">
+				<P><FONT SIZE="14"><B>Klick hier </B></FONT></P><P><FONT SIZE="14"><B>und schließ auf!</B></FONT></P>
+			</Text>
+			<Text id="txtEditMyThings">
+				<P><FONT SIZE="14">Bearbeiten</FONT></P>
+			</Text>
+				<Text id="txtScaleUp">
+				<P><FONT SIZE="12">Größer</FONT></P>
+			</Text>
+			<Text id="txtScaleDown">
+				<P><FONT SIZE="12">Kleiner</FONT></P>
+			</Text>
+			<Text id="txtPlayStop">
+				<P><FONT SIZE="12">Spielen&#47;Stop</FONT></P>
+			</Text>
+			<Text id="txtFlip">
+				<P><FONT SIZE="12">Drehen</FONT></P>
+			</Text>
+			<Text id="txtRemove">
+				<P><FONT SIZE="12">Entfernen</FONT></P>
+			</Text>
+			<Text id="txtNoVisitors">
+				<P><FONT SIZE="18"><B>Bitte keine Besucher!</B></FONT></P>
+			</Text>
+			<Text id="txtSaveMyThings">
+				<P><FONT SIZE="20">Speichern</FONT></P>
+			</Text>
+			<Text id="txtVisitorsWelcome">
+				<P><FONT SIZE="18"><B>Besucher willkommen!</B></FONT></P>
+			</Text>
+			<Text id="txtWelcomeBack">
+				<P><FONT SIZE="28"><B>Willkommen zurück,</B></FONT></P>
+			</Text>
+			<Text id="txtWhatsNew">
+				<P><FONT SIZE="14">Neuigkeiten</FONT></P>
+			</Text>
+			<Text id="txtToMyGallery">
+				<P><FONT SIZE="12">Meine </FONT></P><P><FONT SIZE="12">Galerie</FONT></P>
+			</Text>
+			<Text id="txtToHorses">
+				<P><FONT SIZE="12">Bella Sara</FONT></P><P><FONT SIZE="12">Pferde</FONT></P>
+			</Text>
+			<Text id="txtToMyHorse">
+				<P><FONT SIZE="12">Mein</FONT></P><P><FONT SIZE="12">Pferd</FONT></P>
+			</Text>
+			<Text id="txtToWorld">
+				<P><FONT SIZE="12">Zur</FONT></P><P><FONT SIZE="12">Welt</FONT></P>
+			</Text>
+			<Text id="txtMyThingsOnCategoriesMenu">
+				<P><FONT SIZE="24">Meine</FONT></P><P><FONT SIZE="24">Sachen</FONT></P>
+			</Text>
+			<Text id="txtMyThingsOnItemsMenu">
+				<P><FONT SIZE="12">Meine Sachen</FONT></P>
+			</Text>
+			<Text id="txtObjectWasReturned">
+				<P><FONT SIZE="15">Das Objekt </FONT></P><P><FONT SIZE="15">ist jetzt wieder in </FONT></P>
+			</Text>
+			<Text id="txtMyThingsInReturnDialog">
+				<P><FONT SIZE="22">Meine Sachen. </FONT></P>
+			</Text>
+			<Text id="txtOkInReturnDialog">
+				<P><FONT SIZE="15">OK</FONT></P>
+			</Text>
+			<Text id="txtMusic">
+				<P><FONT SIZE="14">Musik AN oder AUS.</FONT></P>
+			</Text>
+			<Text id="txtToGalleryHelp">
+				<P><FONT SIZE="14">Hier kannst du deine Sachen anschauen.</FONT></P>
+			</Text>
+			<Text id="txtCottageHorses">
+				<P><FONT SIZE="14">Hier geht es zu deinen Pferden.</FONT></P>
+			</Text>
+			<Text id="txtCompass">
+				<P><FONT SIZE="12">Fahr mit der Maus über die Spitzen des Kompasses und Du siehst was es NEUES gibt. Klick auf die Bildmitte, um dorthin zu gehen.</FONT></P>
+			</Text>
+			<Text id="txtVisitRooms">
+				<P><FONT SIZE="14">Geh in die ZIMMER deines Hauses.</FONT></P>
+			</Text>
+			<Text id="txtCottageWorld">
+				<P><FONT SIZE="14">Erkunde die WELT VON BELLA SARA.</FONT></P>
+			</Text>
+			<Text id="txtExitRoom">
+				<P><FONT SIZE="14">Zimmer verlassen.</FONT></P>
+			</Text>
+			<Text id="txtChangeFloors">
+				<P><FONT SIZE="14">Klick auf die WÄNDE und den BODEN, um sie zu verändern.</FONT></P>
+			</Text>
+			<Text id="txtCloseHelp">
+				<P><FONT SIZE="13"><B>Hilfe schließen</B></FONT></P>
+			</Text>
+			<Text id="txtEdit">
+				<P><FONT SIZE="14">Mit diesen Werkzeugen kannst du die Dinge in deinem Zimmer VERGRÖßERN/ VERKLEINERN, DREHEN, STARTEN, ANHALTEN oder ENTFERNEN. Wenn du fertig bist, klick einfach auf SPEICHERN.</FONT></P>
+			</Text>
+			<Text id="txtRoomMyThings">
+				<P><FONT SIZE="14">Wähle eine KATEGORIE und zieh deine Sachen in dein Zimmer.</FONT></P>
+			</Text>
+			<Text id="txtBellapediaOverlay">
+				<P><FONT SIZE="18"><br>Hier kommt bald die Bellapedia!</FONT></P>
+			</Text>
+		</Texts>
+	</BuiltInTexts>
+</Cottage>
