@@ -59,7 +59,7 @@ function initializePage()
     }
 
     initializeSerieData();
-    // initializeCardsData(); // TODO : Uncomment once the endpoint is enabled
+    initializeCardsData(); 
 }
 
 // Query Serie
@@ -158,24 +158,28 @@ function initializeCardsData()
     fetch(url)
     .then(res => res.json())
     .then(out => {
-        console.log(out[0])
+        console.log(out)
 
         // Setup the cards from the serie
         let container = document.getElementById('collection');
-        for (let i = 0; i < out[0].total_number; i++)
+        for (let i = 0; i < out.length; i++)
         {
             let cardDiv = document.createElement('div');
             container.appendChild(cardDiv);
             let cardImg = document.createElement('img');
             cardDiv.appendChild(cardImg);
 
-            cardImg.src = `https://bellasara.wiki.gg/images/${out[0].image}`
-            cardDiv.innerHTML = `<br> ☑ Have  ☆ ISO` // TODO : Set as tickboxes + save data
+            // TODO: setup as tickboxes
+            let p = document.createElement('p');
+            cardDiv.appendChild(p);
+
+            cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
+            p.innerHTML = `<br> ☑ Have  ☆ ISO`
             // ☐, class="have"
         }
 
         let fullSetAmount = document.getElementById('serie-fullset-amount');
-        fullSetAmount.innerHTML = out[0].total_number;
+        fullSetAmount.innerHTML = out.length;
     })
     .catch(err => console.log(err));
 }
