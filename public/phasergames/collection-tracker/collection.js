@@ -168,19 +168,8 @@ function initializeCardsData()
         let container = document.getElementById('collection');
         for (let i = 0; i < out.length; i++)
         {
-            let cardDiv = document.createElement('div');
-            container.appendChild(cardDiv);
-            let cardImg = document.createElement('img');
-            cardDiv.appendChild(cardImg);
-
-            // TODO: setup as tickboxes
-            let p = document.createElement('p');
-            cardDiv.appendChild(p);
-
-            cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
-            p.innerHTML = `<br> ☑ Have  ☆ ISO`
-            // ☐, class="have"
-
+            let isFoil = false;
+            let isPromo = false;
             switch (out[i].rarity) {
                 default:
                 case 1:
@@ -191,13 +180,81 @@ function initializeCardsData()
                 case 4:
                 case 6:
                     foil++;
+                    isFoil = true;
                     break;
                 case 5:
                 case 7:
                 case 8:
                     promo++;
+                    isPromo = true;
                     break;
             }
+
+            let cardDiv = document.createElement('div');
+            container.appendChild(cardDiv);
+            let cardImg = document.createElement('img');
+            cardDiv.appendChild(cardImg);
+            let br = document.createElement('br');
+            cardDiv.appendChild(br);
+
+            let haveTickBox = document.createElement('input');
+            haveTickBox.type = "checkbox";
+            haveTickBox.name = `haveCheckbox_${i}`
+            haveTickBox.id = haveTickBox.name;
+            haveTickBox.onchange = (e) => {
+                let fullSetAmountOwned = document.getElementById('serie-fullset-amount-owned');
+                let baseSetAmountOwned = document.getElementById('serie-baseset-amount-owned');
+                let foilSetAmountOwned = document.getElementById('serie-foils-amount-owned');
+                let promoSetAmountOwned = document.getElementById('serie-promos-amount-owned');
+
+                if (haveTickBox.checked){
+                    cardImg.className = "have";
+                    fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) + 1;
+
+                    if (isPromo) {
+                        promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) + 1;
+                    }
+                    else if (isFoil){
+                        foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) + 1;
+                    }
+                    else{
+                        baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) + 1;
+                    }
+                }
+                else {
+                    cardImg.className = "";
+                    fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) - 1;
+
+                    if (isPromo) {
+                        promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) - 1;
+                    }
+                    else if (isFoil){
+                        foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) - 1;
+                    }
+                    else{
+                        baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) - 1;
+                    }
+                }
+
+                let fullSetMeter = document.getElementById('serie-fullset-amount-owned-meter');
+                let baseSetMeter = document.getElementById('serie-baseset-amount-owned-meter');
+                let foilSetMeter = document.getElementById('serie-foils-amount-owned-meter');
+                let promoSetMeter = document.getElementById('serie-promos-amount-owned-meter');
+
+                fullSetMeter.style.width = ((parseInt(fullSetAmountOwned.innerHTML) * 100) / out.length) + "%";
+                baseSetMeter.style.width = ((parseInt(baseSetAmountOwned.innerHTML) * 100) / out.length) + "%";
+                foilSetMeter.style.width = ((parseInt(foilSetAmountOwned.innerHTML) * 100) / out.length) + "%";
+                promoSetMeter.style.width = ((parseInt(promoSetAmountOwned.innerHTML) * 100) / out.length) + "%";
+            }
+
+            let haveTickBoxLabel = document.createElement('label');
+            haveTickBoxLabel.for = haveTickBox.name;
+            haveTickBoxLabel.innerHTML = " Have  ☆ ISO";
+
+            cardDiv.appendChild(haveTickBox);
+            cardDiv.appendChild(haveTickBoxLabel);
+
+            cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
         }
 
         let fullSetAmount = document.getElementById('serie-fullset-amount');
