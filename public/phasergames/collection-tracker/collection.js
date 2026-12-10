@@ -62,13 +62,11 @@ function initializePage()
         }
     }
 
-    let url = `http://78.154.103.53:12306/cards/${serieID}`;
-    if (rarity !== null) {
-        url += `/${rarity}`;
-    }
-    else if (artist !== null) {
-        url += `/${artist}`;
-    }
+    let rarityURL = (rarity !== null) ? `/${rarity}` : '';
+    let artistURL = (artist !== null) ? `/${artist}` : '';
+    let languageURL = (language !== null) ? `/${language}` : '';
+    let herdURL = (herd !== null) ? `/${herd}` : '';
+    let url = `http://78.154.103.53:12306/cards/${serieID}${artistURL}${rarityURL}${herdURL}${languageURL}`;
 
     initializeSerieData();
     initializeCardsData(url); 
