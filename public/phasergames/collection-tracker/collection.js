@@ -202,44 +202,7 @@ function initializeCardsData()
             haveTickBox.name = `haveCheckbox_${i}`
             haveTickBox.id = haveTickBox.name;
             haveTickBox.onchange = (e) => {
-                let fullSetAmountOwned = document.getElementById('serie-fullset-amount-owned');
-                let baseSetAmountOwned = document.getElementById('serie-baseset-amount-owned');
-                let foilSetAmountOwned = document.getElementById('serie-foils-amount-owned');
-                let promoSetAmountOwned = document.getElementById('serie-promos-amount-owned');
-
-                if (haveTickBox.checked){
-                    cardImg.className = "have";
-                    fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) + 1;
-
-                    if (isPromo) {
-                        promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) + 1;
-                    }
-                    else if (isFoil){
-                        foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) + 1;
-                    }
-                    else{
-                        baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) + 1;
-                    }
-                }
-                else {
-                    cardImg.className = "";
-                    fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) - 1;
-
-                    if (isPromo) {
-                        promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) - 1;
-                    }
-                    else if (isFoil){
-                        foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) - 1;
-                    }
-                    else{
-                        baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) - 1;
-                    }
-                }
-
-                setMeterSize('serie-fullset-amount-owned-meter', fullSetAmountOwned, out.length);
-                setMeterSize('serie-baseset-amount-owned-meter', baseSetAmountOwned, out.length);
-                setMeterSize('serie-foils-amount-owned-meter', foilSetAmountOwned, out.length);
-                setMeterSize('serie-promos-amount-owned-meter', promoSetAmountOwned, out.length);
+                onHaveCheckboxChanged(haveTickBox, cardImg, isPromo, isFoil);
             }
 
             let haveTickBoxLabel = document.createElement('label');
@@ -255,11 +218,11 @@ function initializeCardsData()
         let fullSetAmount = document.getElementById('serie-fullset-amount');
         fullSetAmount.innerHTML = out.length;
 
-        setOwnedAmount('serie-baseset-amount', out.length, base);
-        setOwnedAmount('serie-foils-amount', out.length, foil);
-        setOwnedAmount('serie-promos-amount', out.length, promo);
+        setTotalAmount('serie-baseset-amount', out.length, base);
+        setTotalAmount('serie-foils-amount', out.length, foil);
+        setTotalAmount('serie-promos-amount', out.length, promo);
 
-        function setOwnedAmount(id, totalAmount, ownedAmount)
+        function setTotalAmount(id, totalAmount, ownedAmount)
         {
             let setAmount = document.getElementById(id);
             if (totalAmount == ownedAmount || ownedAmount == 0) {
@@ -267,7 +230,7 @@ function initializeCardsData()
                 setAmount.parentElement.parentElement.style.display = 'none';
             }
             else{
-                setAmount.innerHTML = promo;
+                setAmount.innerHTML = ownedAmount;
             }
         }
 
@@ -281,6 +244,48 @@ function initializeCardsData()
                 meter.parentElement.className = "meter";
             }
             meter.style.width = amount + "%";
+        }
+
+        function onHaveCheckboxChanged(checkbox, cardImg, isPromo, isFoil)
+        {
+            let fullSetAmountOwned = document.getElementById('serie-fullset-amount-owned');
+            let baseSetAmountOwned = document.getElementById('serie-baseset-amount-owned');
+            let foilSetAmountOwned = document.getElementById('serie-foils-amount-owned');
+            let promoSetAmountOwned = document.getElementById('serie-promos-amount-owned');
+
+            if (checkbox.checked){
+                cardImg.className = "have";
+                fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) + 1;
+
+                if (isPromo) {
+                    promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) + 1;
+                }
+                else if (isFoil){
+                    foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) + 1;
+                }
+                else{
+                    baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) + 1;
+                }
+            }
+            else {
+                cardImg.className = "";
+                fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) - 1;
+
+                if (isPromo) {
+                    promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) - 1;
+                }
+                else if (isFoil){
+                    foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) - 1;
+                }
+                else{
+                    baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) - 1;
+                }
+            }
+
+            setMeterSize('serie-fullset-amount-owned-meter', fullSetAmountOwned, out.length);
+            setMeterSize('serie-baseset-amount-owned-meter', baseSetAmountOwned, out.length);
+            setMeterSize('serie-foils-amount-owned-meter', foilSetAmountOwned, out.length);
+            setMeterSize('serie-promos-amount-owned-meter', promoSetAmountOwned, out.length);
         }
     })
     .catch(err => console.log(err));
