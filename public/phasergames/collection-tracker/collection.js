@@ -213,6 +213,8 @@ function initializeCardsData(out)
     setTotalAmount('serie-baseset-amount', "base", base, foil, promo);
     setTotalAmount('serie-foils-amount', "foil", base, foil, promo);
     setTotalAmount('serie-promos-amount', "promo", base, foil, promo);
+
+    onHaveCheckboxChanged(null, null, false, false, true);
     
     function setTotalAmount(id, statType, baseAmount, foilAmount, promoAmount)
     {
@@ -245,39 +247,47 @@ function initializeCardsData(out)
         meter.style.width = amount + "%";
     }
 
-    function onHaveCheckboxChanged(checkbox, cardImg, isPromo, isFoil)
+    function onHaveCheckboxChanged(checkbox, cardImg, isPromo, isFoil, reset = false)
     {
         let fullSetAmountOwned = document.getElementById('serie-fullset-amount-owned');
         let baseSetAmountOwned = document.getElementById('serie-baseset-amount-owned');
         let foilSetAmountOwned = document.getElementById('serie-foils-amount-owned');
         let promoSetAmountOwned = document.getElementById('serie-promos-amount-owned');
 
-        if (checkbox.checked){
-            cardImg.className = "have";
-            fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) + 1;
-
-            if (isPromo) {
-                promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) + 1;
-            }
-            else if (isFoil){
-                foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) + 1;
-            }
-            else{
-                baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) + 1;
-            }
+        if (reset) {
+            fullSetAmountOwned.innerHTML = 0;
+            baseSetAmountOwned.innerHTML = 0;
+            foilSetAmountOwned.innerHTML = 0;
+            promoSetAmountOwned.innerHTML = 0;
         }
-        else {
-            cardImg.className = "";
-            fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) - 1;
+        else{
+            if (checkbox.checked){
+                cardImg.className = "have";
+                fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) + 1;
 
-            if (isPromo) {
-                promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) - 1;
+                if (isPromo) {
+                    promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) + 1;
+                }
+                else if (isFoil){
+                    foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) + 1;
+                }
+                else{
+                    baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) + 1;
+                }
             }
-            else if (isFoil){
-                foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) - 1;
-            }
-            else{
-                baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) - 1;
+            else {
+                cardImg.className = "";
+                fullSetAmountOwned.innerHTML = parseInt(fullSetAmountOwned.innerHTML) - 1;
+
+                if (isPromo) {
+                    promoSetAmountOwned.innerHTML = parseInt(promoSetAmountOwned.innerHTML) - 1;
+                }
+                else if (isFoil){
+                    foilSetAmountOwned.innerHTML = parseInt(foilSetAmountOwned.innerHTML) - 1;
+                }
+                else{
+                    baseSetAmountOwned.innerHTML = parseInt(baseSetAmountOwned.innerHTML) - 1;
+                }
             }
         }
 
