@@ -204,8 +204,8 @@ function initializeCardsData()
         fullSetAmount.innerHTML = out.length;
 
         let baseSetAmount = document.getElementById('serie-baseset-amount');
-        if (out.length == base){
-            // There's only base cards, no need to display all the stats for nothing, fullSet is enough
+        if (out.length == base || base == 0){
+            // There's only base cards OR no base cards at all (eg: promos)
             baseSetAmount.parentElement.parentElement.style.display = 'none';
         }
         else{
@@ -222,8 +222,8 @@ function initializeCardsData()
         }
 
         let promoSetAmount = document.getElementById('serie-promos-amount');
-        if (promo == 0) {
-            // There's no promo cards, no need to show the stat bar for them
+        if (out.length == promo || promo == 0) {
+            // There's only promo cards OR no promo cards
             promoSetAmount.parentElement.parentElement.style.display = 'none';
         }
         else{
