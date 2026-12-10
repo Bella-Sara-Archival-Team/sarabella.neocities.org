@@ -375,7 +375,7 @@ function updateArtistFilter()
 function updateReverseFilter()
 {
     let checkbox = document.getElementById('reverse-selector');
-    reversed = (checkbox.checked) ? 1 : 0;
+    reversedOrdering = (checkbox.checked) ? 1 : 0;
     updatePage();
 }
 
