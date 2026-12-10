@@ -47,6 +47,7 @@ let serieIndex = 0;
 let serieJSON;
 let cardsJSON;
 let artJSON;
+let artistsJSON;
 
 function initializePage()
 {
@@ -72,10 +73,26 @@ function initializePage()
         console.log(out)
         cardsJSON = out;
 
-        let cards = filterData(serieID, rarity, artist, language, herd)
+        fetch("http://78.154.103.53:12306/artists")
+        .then(res => res.json())
+        .then(out => {
+            console.log(out)
+            artistsJSON = out;
 
-        initializeSerieData();
-        initializeCardsData(cards); 
+            fetch("http://78.154.103.53:12306/arts")
+            .then(res => res.json())
+            .then(out => {
+                console.log(out)
+                artJSON = out;
+                
+                let cards = filterData(serieID, rarity, artist, language, herd)
+
+                initializeSerieData();
+                initializeCardsData(cards); 
+            })
+            .catch(err => console.log(err));
+        })
+        .catch(err => console.log(err));
     })
     .catch(err => console.log(err));
 }
@@ -315,16 +332,42 @@ function filterData(serie, rarity, artist, language, herd) {
     cardsJSON.forEach((card) => {
         let cardSerie = card.series.toLowerCase().replaceAll(" ", "");
         if ((serie == null || cardSerie == serie) &&
-           ((rarity == null || card.rarity == rarity)))
-           //((artist !== null && artist.series !== artist) ||
+           ((rarity == null || card.rarity == rarity)) &&
+           ((artist == null || getCardArtistID(card) == artist)))
            //((language !== null && language.series !== language) ||
            //((herd !== null && herd.series !== herd))
         {
             filteredCards.push(card);
         }
-    })
+    });
 
     return filteredCards;
+
+    function getCardArtistID(card)
+    {
+        for (let i = 0; i < artJSON.length; i++) {
+            if (artJSON[i].id !== card.art) continue;
+
+            for (let j = 0; j < artistsJSON.length; j++) {
+                if (artistsJSON[j].id !== artJSON[i].artist) continue;
+                return artistsJSON[j].id;
+            }
+        }
+
+        return null;
+    }
+}
+
+function getCardArtistName(card)
+{
+    for (let i = 0; i < artJSON.length; i++) {
+        if (artJSON[i].id !== card.art) continue;
+
+        for (let j = 0; j < artistsJSON.length; j++) {
+            if (artistsJSON[j].id !== artJSON[i].artist) continue;
+            return artistsJSON[j].artist_name;
+        }
+    }
 }
 
 initializePage();
