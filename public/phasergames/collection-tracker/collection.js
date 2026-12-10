@@ -1,74 +1,20 @@
-const series = [
-    "sil",
-    "gol",
-    "cop",
-    "wiw",
-    "1st",
-    "2nd",
-    "nol",
-    "anl",
-    "myth",
-    "nal",
-    "maf",
-    "bab",
-    "tre",
-    "roy",
-    "beb",
-    "sun",
-    "mnf",
-    "stl",
-    "spr",
-    "sum",
-    "win",
-    "bbs",
-    "chibi",
-    "hnn",
-    "foals",
-    "plp",
-    "pup",
-    "top",
-    "hmp",
-    "flp",
-    "babc",
-    "drc",
-    "hal",
-    "pro"
-]
-
-const searchQueryString = window.location.search;
-const urlParameters = new URLSearchParams(searchQueryString);
-const language = urlParameters.get('language');
-const rarity = urlParameters.get('rarity');
-const artist = urlParameters.get('artist');
-const herd = urlParameters.get('herd');
-const reversedOrdering = urlParameters.get('reversed');
-const orderingType = urlParameters.get('ordering');
-let serieID = urlParameters.get('series');
-let serieIndex = 0;
+let serieID = 0; // Default to Bella Silver
+let language = 0; 
+let rarity = null; // Default to All
+let artist = null; // Default to All
+let herd = null; // Default to All
+let reversedOrdering = 0; // Default to normal order
+let orderingType = 0; // Default to numbered order
 
 let cards = [];
 
-let serieJSON; // TODO: get the /series json and then filter from there the current serie data
+let serieJSON;
 let cardsJSON;
 let artJSON;
 let artistsJSON;
 
 function initializePage()
 {
-    // Default to first serie if no param is found
-    if (serieID ===  null) {
-        serieID = series[0];
-    }
-
-    for(let i = 0; i < series.length; i++)
-    {
-        if (series[i] === serieID)
-        {
-            serieIndex = i;
-            break;
-        }
-    }
-
     fetch("http://78.154.103.53:12306/cards/")
     .then(res => res.json())
     .then(out => {
@@ -87,7 +33,15 @@ function initializePage()
                 console.log(out)
                 artJSON = out;
                 
-                updatePage();
+                fetch("http://78.154.103.53:12306/series")
+                .then(res => res.json())
+                .then(out => {
+                    console.log(out)
+                    serieJSON = out;
+                    
+                    updatePage();
+                })
+                .catch(err => console.log(err));
             })
             .catch(err => console.log(err));
         })
@@ -98,8 +52,8 @@ function initializePage()
 
 function updatePage()
 {
-    let cards = filterData(serieID, rarity, artist, language, herd)
-    cards = orderData(orderingType, reversedOrdering, cards);
+    let cards = filterData()
+    cards = orderData(cards);
 
     initializeSerieData();
     initializeCardsData(cards); 
@@ -108,62 +62,50 @@ function updatePage()
 // Query Serie
 function initializeSerieData()
 {
-    let url = `http://78.154.103.53:12306/series/${serieID}`;
+    // Setup the Serie UI based on db data
+    let serieHeaderLink = document.getElementById("serie-wiki-link");
+    serieHeaderLink.href = `https://bellasara.wiki.gg/wiki/${serieJSON[serieID].wiki_link}`;
+    serieHeaderLink.innerHTML = serieJSON[serieID].series_name;
 
-    fetch(url)
-    .then(res => res.json())
-    .then(out => {
-        console.log(out[0])
-        serieJSON = out;
+    let serieReleaseDate = document.getElementById("serie-release-date");
+    if (serieJSON[serieID].release_date == null)
+        serieReleaseDate.parentElement.style.display = 'none';
+    else
+        serieReleaseDate.innerHTML = formatReleaseDate(serieJSON[serieID].release_date, serieJSON[serieID].month_known);
 
-        // Setup the Serie UI based on db data
-        let serieHeaderLink = document.getElementById("serie-wiki-link");
-        serieHeaderLink.href = `https://bellasara.wiki.gg/wiki/${out[0].wiki_link}`;
-        serieHeaderLink.innerHTML = out[0].series_name;
+    let serieReleaseCountries = document.getElementById("serie-release-countries");
+    if (serieJSON[serieID].release_countries == "")
+        serieReleaseCountries.parentElement.style.display = 'none';
+    else
+        serieReleaseCountries.innerHTML = serieJSON[serieID].release_countries;
 
-        let serieReleaseDate = document.getElementById("serie-release-date");
-        if (out[0].release_date == null)
-            serieReleaseDate.parentElement.style.display = 'none';
-        else
-            serieReleaseDate.innerHTML = formatReleaseDate(out[0].release_date, out[0].month_known);
+    let serieDescription = document.getElementById("serie-description");
+    serieDescription.innerHTML = serieJSON[serieID].desc_text;
 
-        let serieReleaseCountries = document.getElementById("serie-release-countries");
-        if (out[0].release_countries == "")
-            serieReleaseCountries.parentElement.style.display = 'none';
-        else
-            serieReleaseCountries.innerHTML = out[0].release_countries;
+    let serieLogo = document.getElementById("serie-logo");
+    serieLogo.src = `./images/series/${serieJSON[serieID].id}.png`;
 
-        let serieDescription = document.getElementById("serie-description");
-        serieDescription.innerHTML = out[0].desc_text;
+    let nextBtn = document.getElementById("next-serie-btn");
+    let nextSerie = serieID + 1;
+    if (nextSerie >= serieJSON.length)
+        nextSerie = 0;
+    nextBtn.innerHTML = `<b>Next (<i>${serieJSON[nextSerie].series_name}</i>)</b>`;
+    nextBtn.onclick = (e) => 
+        { 
+            serieID = nextSerie;
+            updatePage();
+        }
 
-        let serieLogo = document.getElementById("serie-logo");
-        serieLogo.src = `./images/series/${serieID}.png`;
-
-        let nextBtn = document.getElementById("next-serie-btn");
-        let nextSerie = serieIndex + 1;
-        if (nextSerie >= series.length)
-            nextSerie = 0;
-        nextBtn.innerHTML = `Next (${series[nextSerie].toUpperCase()})`;
-        nextBtn.onclick = (e) => 
-            { 
-                serieIndex = nextSerie;
-                serieID = series[nextSerie];
-                updatePage();
-            }
-
-        let prevBtn = document.getElementById("prev-serie-btn");
-        let prevSerie = serieIndex - 1;
-        if (prevSerie < 0)
-            prevSerie = series.length - 1;
-        prevBtn.innerHTML = `Previous (${series[prevSerie].toUpperCase()})`;
-        prevBtn.onclick = (e) => 
-            { 
-                serieIndex = prevSerie;
-                serieID = series[prevSerie];
-                updatePage();
-            }
-    })
-    .catch(err => console.log(err));
+    let prevBtn = document.getElementById("prev-serie-btn");
+    let prevSerie = serieID - 1;
+    if (prevSerie < 0)
+        prevSerie = serieJSON.length - 1;
+    prevBtn.innerHTML = `<b>Previous (<i>${serieJSON[prevSerie].series_name}</i>)</b>`;
+    prevBtn.onclick = (e) => 
+        { 
+            serieID = prevSerie;
+            updatePage();
+        }
 
     function formatReleaseDate(inputDate, knowsMonth)
     {
@@ -343,12 +285,12 @@ function initializeCardsData(out)
     }
 }
 
-function filterData(serie, rarity, artist, language, herd) {
+function filterData() {
     let filteredCards = [];
     
     cardsJSON.forEach((card) => {
-        let cardSerie = card.series.toLowerCase().replaceAll(" ", "");
-        if ((serie == null || cardSerie == serie) &&
+        let cardSerie = card.series.replaceAll(" ", "");
+        if ((serieID == null || cardSerie == serieJSON[serieID].id) &&
            ((rarity == null || card.rarity == rarity)) &&
            ((artist == null || getCardArtistID(card) == artist)))
            //((language !== null && language.series !== language) ||
@@ -375,21 +317,21 @@ function filterData(serie, rarity, artist, language, herd) {
     }
 }
 
-function orderData(orderingType, reversed, cards) {
+function orderData(cards) {
     switch (orderingType){
-        default: return orderPerNumber(cards, reversed);
-        case 1: return orderPerAlphabet(cards, reversed);
+        default: return orderPerNumber(cards);
+        case 1: return orderPerAlphabet(cards);
     }
 
-    function orderPerAlphabet(cards, reversed)
+    function orderPerAlphabet(cards)
     {
         // TODO
         return cards;
     }
 
-    function orderPerNumber(cards, reversed)
+    function orderPerNumber(cards)
     {
-        if (reversed == 1) {
+        if (reversedOrdering == 1) {
             cards = cards.sort((a, b) => b.card_number - a.card_number);
         }
         else{
@@ -410,6 +352,31 @@ function getCardArtistName(card)
             return artistsJSON[j].artist_name;
         }
     }
+}
+
+function updateRarityFilter()
+{
+    let dropdown = document.getElementById('rarity-selector');
+    rarity = dropdown.value;
+    if (rarity == "")
+        rarity = null;
+    updatePage();
+}
+
+function updateArtistFilter()
+{
+    let dropdown = document.getElementById('artist-selector');
+    artist = dropdown.value;
+    if (artist == "")
+        artist = null;
+    updatePage();
+}
+
+function updateReverseFilter()
+{
+    let checkbox = document.getElementById('reverse-selector');
+    reversed = (checkbox.checked) ? 1 : 0;
+    updatePage();
 }
 
 initializePage();
