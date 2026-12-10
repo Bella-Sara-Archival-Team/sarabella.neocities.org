@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-15G6TZ75VC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-15G6TZ75VC');
+</script>
+      <link rel="icon" href="/images/favicons/favicon.ico">
+      <title data-il8n="game_bellapedia">Bellapedia</title>
+        <script src="/ruffle/ruffle.js"></script>
+        <link rel="stylesheet" href="/styles.css">
+    </head>
+
+    <script src="/save.js"></script>
+<script src="/language.js"></script>
+
+    <body class="game" onload="loadLanguagePref(); setupUserDropdown()">
+        <script src="/header.js"></script>
+
+        <div class="swf" dir="ltr" rbidi="on">
+        </div>
+
+        <div id="footer" class="footer">
+          <script src="/footer.js"></script>
+          <script>
+            generateFooter({wikiLink: 'https://bellasara.wiki.gg/wiki/Category:Bellapedia'});
+          </script>
+        </div>
+
+                <script src="/flash/common/js/flashutils.js"></script>
+
+        <!-- Load correct localized version of the game -->
+        <script>
+          setupRuffle();
+          loadSWF(`bs_bellapedia.swf`, '521', '887', 'de', '', false)
+        </script>
+
+        <script src="/flags.js"></script>
+<script src="/userManagerUpdatev2.js"></script>
+  </body>
+</html>
+
+
