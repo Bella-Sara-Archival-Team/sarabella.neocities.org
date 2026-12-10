@@ -1,0 +1,12 @@
+09 December 2026:
+    - Update: 
+        var sCSSPath = _root.locale + "/_css/";
+        var sXMLPath = _root.locale + "/_data/";
+        var sCSSFile = "bs_bellapedia.css";
+        var sXMLFile = "bs_bellapedia.xml";
+
+    - With:
+        var sCSSPath = "./style/";
+        var sXMLPath = "./lang/";
+        var sCSSFile = "bs_bellapedia.css";
+        var sXMLFile = "bs_bellapedia_" + _root.locale + ".xml";
