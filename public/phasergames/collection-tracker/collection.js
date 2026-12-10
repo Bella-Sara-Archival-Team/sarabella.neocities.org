@@ -8,11 +8,14 @@ let orderingType = 0; // Default to numbered order
 
 let cards = [];
 
+let rarityOptions = [];
+
 let serieJSON;
 let cardsJSON;
 let artJSON;
 let artistsJSON;
 
+// ----------- INIT --------
 function initializePage()
 {
     fetch("http://78.154.103.53:12306/cards/")
@@ -39,6 +42,7 @@ function initializePage()
                     console.log(out)
                     serieJSON = out;
                     
+                    generateRarityFilter()
                     updatePage();
                 })
                 .catch(err => console.log(err));
@@ -50,16 +54,6 @@ function initializePage()
     .catch(err => console.log(err));
 }
 
-function updatePage()
-{
-    let cards = filterData()
-    cards = orderData(cards);
-
-    initializeSerieData();
-    initializeCardsData(cards); 
-}
-
-// Query Serie
 function initializeSerieData()
 {
     // Setup the Serie UI based on db data
@@ -93,6 +87,7 @@ function initializeSerieData()
     nextBtn.onclick = (e) => 
         { 
             serieID = nextSerie;
+            generateRarityFilter()
             updatePage();
         }
 
@@ -104,6 +99,7 @@ function initializeSerieData()
     prevBtn.onclick = (e) => 
         { 
             serieID = prevSerie;
+            generateRarityFilter()
             updatePage();
         }
 
@@ -143,7 +139,6 @@ function initializeSerieData()
     }
 }
 
-// Query Cards
 function initializeCardsData(out)
 {
     for (let i = cards.length - 1; i >= 0; i--) {
@@ -180,6 +175,7 @@ function initializeCardsData(out)
                 break;
         }
 
+        // Main card
         let cardDiv = document.createElement('div');
         container.appendChild(cardDiv);
         let cardImg = document.createElement('img');
@@ -187,6 +183,7 @@ function initializeCardsData(out)
         let br = document.createElement('br');
         cardDiv.appendChild(br);
 
+        // Have checkbox
         let haveTickBox = document.createElement('input');
         haveTickBox.type = "checkbox";
         haveTickBox.name = `haveCheckbox_${i}`
@@ -202,26 +199,33 @@ function initializeCardsData(out)
         cardDiv.appendChild(haveTickBox);
         cardDiv.appendChild(haveTickBoxLabel);
 
+        // Card image
         cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
         cards.push(cardDiv);
     }
 
-    let fullSetAmount = document.getElementById('serie-fullset-amount');
-    fullSetAmount.innerHTML = out.length;
-
-    setTotalAmount('serie-baseset-amount', out.length, base);
-    setTotalAmount('serie-foils-amount', out.length, foil);
-    setTotalAmount('serie-promos-amount', out.length, promo);
-
-    function setTotalAmount(id, totalAmount, ownedAmount)
+    // Handle the stats
+    setTotalAmount('serie-fullset-amount', "full", base, foil, promo);
+    setTotalAmount('serie-baseset-amount', "base", base, foil, promo);
+    setTotalAmount('serie-foils-amount', "foil", base, foil, promo);
+    setTotalAmount('serie-promos-amount', "promo", base, foil, promo);
+    
+    function setTotalAmount(id, statType, baseAmount, foilAmount, promoAmount)
     {
         let setAmount = document.getElementById(id);
-        if (totalAmount == ownedAmount || ownedAmount == 0) {
-            // There's only this type of cards OR none of this type of cards
+        if ((statType == "full" && ((foilAmount == 0 && promoAmount == 0) || (baseAmount + foilAmount + promoAmount == foilAmount || baseAmount + foilAmount + promoAmount == promoAmount))) ||
+            (statType == "base" && baseAmount == 0) ||
+            (statType == "promo" && promoAmount == 0) ||
+            (statType == "foil" && foilAmount == 0)) {
+            // There's none of this type of cards
             setAmount.parentElement.parentElement.style.display = 'none';
         }
         else{
-            setAmount.innerHTML = ownedAmount;
+            setAmount.parentElement.parentElement.style.display = 'flex'
+            setAmount.innerHTML = statType == "full" ? baseAmount + foilAmount + promoAmount : 
+                                  statType == "base" ? baseAmount :
+                                  statType == "promo" ? promoAmount :
+                                  statType == "foil" ? foilAmount : 0;
         }
     }
 
@@ -285,8 +289,19 @@ function initializeCardsData(out)
     }
 }
 
+function updatePage()
+{
+    let cards = filterData()
+    cards = orderData(cards);
+
+    initializeSerieData();
+    initializeCardsData(cards); 
+}
+
+// ----------- FILTERS --------
 function filterData() {
     let filteredCards = [];
+    let foundRarities = [];
     
     cardsJSON.forEach((card) => {
         let cardSerie = card.series.replaceAll(" ", "");
@@ -317,6 +332,73 @@ function filterData() {
     }
 }
 
+function generateRarityFilter()
+{
+    for (let i = rarityOptions.length - 1; i >= 0; i--) {
+        rarityOptions[i].remove();
+    }
+
+    let foundRarities = [];
+    cardsJSON.forEach((card) => {
+        if (card.series.replaceAll(" ", "") == serieJSON[serieID].id) {
+            if (!foundRarities.includes(card.rarity)){
+                foundRarities.push(card.rarity);
+            }
+        }
+    })
+
+    let dropdown = document.getElementById('rarity-selector');
+    foundRarities.forEach((rarity) => {
+        let option = document.createElement('option');
+        option.value = rarity;
+        option.innerHTML = getRarityFromIndex(rarity);
+        dropdown.appendChild(option);
+        rarityOptions.push(option);
+    })
+
+    dropdown.value = "";
+    updateRarityFilter();
+
+    function getRarityFromIndex(index)
+    {
+        switch (index) {
+            default:
+            case 1: return "Common";
+            case 2: return "Rare";
+            case 3: return "Regular";
+            case 4: return "Foil";
+            case 5: return "Promo";
+            case 6: return "Foil Promo";
+            case 7: return "Jumbo Card";
+            case 8: return "Lenticular";
+            case 9: return "Sticker";
+            case 10: return "Tattoo";
+            case 11: return "Game Card";
+            case 12: return "Horseshoe Card";
+        };
+    }
+}
+
+function updateRarityFilter()
+{
+    let dropdown = document.getElementById('rarity-selector');
+    rarity = dropdown.value;
+    if (rarity == "") {
+        rarity = null;
+    }
+    updatePage();
+}
+
+function updateArtistFilter()
+{
+    let dropdown = document.getElementById('artist-selector');
+    artist = dropdown.value;
+    if (artist == "")
+        artist = null;
+    updatePage();
+}
+
+// ----------- ORDER --------
 function orderData(cards) {
     switch (orderingType){
         default: return orderPerNumber(cards);
@@ -342,6 +424,14 @@ function orderData(cards) {
 
 }
 
+function updateReverseOrder()
+{
+    let checkbox = document.getElementById('reverse-selector');
+    reversedOrdering = (checkbox.checked) ? 1 : 0;
+    updatePage();
+}
+
+// ----------- UTILS --------
 function getCardArtistName(card)
 {
     for (let i = 0; i < artJSON.length; i++) {
@@ -354,29 +444,8 @@ function getCardArtistName(card)
     }
 }
 
-function updateRarityFilter()
-{
-    let dropdown = document.getElementById('rarity-selector');
-    rarity = dropdown.value;
-    if (rarity == "")
-        rarity = null;
-    updatePage();
-}
 
-function updateArtistFilter()
-{
-    let dropdown = document.getElementById('artist-selector');
-    artist = dropdown.value;
-    if (artist == "")
-        artist = null;
-    updatePage();
-}
 
-function updateReverseFilter()
-{
-    let checkbox = document.getElementById('reverse-selector');
-    reversedOrdering = (checkbox.checked) ? 1 : 0;
-    updatePage();
-}
+
 
 initializePage();

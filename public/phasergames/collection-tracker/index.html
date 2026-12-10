@@ -83,7 +83,7 @@
                 <p style="float: right; text-align: right; width: calc(50% - 210px); padding-right: 10px;  cursor: pointer ;" id="prev-serie-btn"></p>
                 <div style="width: 400px; padding: 20px 0;">
                     <label for="reverse">Reverse</label>
-                    <input type="checkbox" name="reverse" id="reverse-selector" onchange="updateReverseFilter()">
+                    <input type="checkbox" name="reverse" id="reverse-selector" onchange="updateReverseOrder()">
                     <label for="artists">Artist</label>
                     <select name="artist" id="artist-selector" onchange="updateArtistFilter()">
                         <option value="">All</option>
@@ -92,9 +92,6 @@
                     <label for="artists">Rarity</label>
                     <select name="rarity" id="rarity-selector" onchange="updateRarityFilter()">
                         <option value="">All</option>
-                        <option value=1>Common</option>
-                        <option value=4>Foil</option>
-                        <option value=6>Promo</option>
                     </select>
                     <!--
                     <button>Have/ISO</button>
