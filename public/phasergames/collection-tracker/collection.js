@@ -160,6 +160,10 @@ function initializeCardsData()
     .then(out => {
         console.log(out)
 
+        let foil = 0;
+        let promo = 0;
+        let base = 0;
+
         // Setup the cards from the serie
         let container = document.getElementById('collection');
         for (let i = 0; i < out.length; i++)
@@ -176,10 +180,37 @@ function initializeCardsData()
             cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
             p.innerHTML = `<br> ☑ Have  ☆ ISO`
             // ☐, class="have"
+
+            switch (out[i].rarity) {
+                default:
+                case 1:
+                case 2:
+                case 3:
+                    base++;
+                    break;
+                case 4:
+                case 6:
+                    foil++;
+                    break;
+                case 5:
+                case 7:
+                case 8:
+                    promo++;
+                    break;
+            }
         }
 
         let fullSetAmount = document.getElementById('serie-fullset-amount');
         fullSetAmount.innerHTML = out.length;
+
+        let baseSetAmount = document.getElementById('serie-baseset-amount');
+        baseSetAmount.innerHTML = base;
+
+        let foilSetAmount = document.getElementById('serie-foils-amount');
+        foilSetAmount.innerHTML = foil;
+
+        let promoSetAmount = document.getElementById('serie-promos-amount');
+        promoSetAmount.innerHTML = promo;
     })
     .catch(err => console.log(err));
 }
