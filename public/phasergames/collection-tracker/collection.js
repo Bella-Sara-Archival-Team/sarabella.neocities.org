@@ -204,13 +204,31 @@ function initializeCardsData()
         fullSetAmount.innerHTML = out.length;
 
         let baseSetAmount = document.getElementById('serie-baseset-amount');
-        baseSetAmount.innerHTML = base;
+        if (out.length == base){
+            // There's only base cards, no need to display all the stats for nothing, fullSet is enough
+            baseSetAmount.parentElement.parentElement.style.display = 'none';
+        }
+        else{
+            baseSetAmount.innerHTML = base;
+        }
 
         let foilSetAmount = document.getElementById('serie-foils-amount');
-        foilSetAmount.innerHTML = foil;
+        if (foil == 0) {
+            // There's no foil cards, no need to show the stat bar for them
+            foilSetAmount.parentElement.parentElement.style.display = 'none';
+        }
+        else{
+            foilSetAmount.innerHTML = foil;
+        }
 
         let promoSetAmount = document.getElementById('serie-promos-amount');
-        promoSetAmount.innerHTML = promo;
+        if (promo == 0) {
+            // There's no promo cards, no need to show the stat bar for them
+            promoSetAmount.parentElement.parentElement.style.display = 'none';
+        }
+        else{
+            promoSetAmount.innerHTML = promo;
+        }
     })
     .catch(err => console.log(err));
 }
