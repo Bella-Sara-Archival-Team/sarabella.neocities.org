@@ -96,19 +96,22 @@ function initializeSerieData()
         serieLogo.src = `./images/series/${serieID}.png`;
 
         let nextBtn = document.getElementById("next-serie-btn");
+        let nextSerie = serieIndex + 1;
+        if (nextSerie >= series.length)
+            nextSerie = 0;
+        nextBtn.innerHTML = `Next (${series[nextSerie].toUpperCase()})`;
         nextBtn.onclick = (e) => 
             { 
-                let nextSerie = serieIndex + 1;
-                if (nextSerie >= series.length)
-                    nextSerie = 0;
                 window.location.href = window.location.href.replace(series[serieIndex], series[nextSerie]);
             }
+
         let prevBtn = document.getElementById("prev-serie-btn");
+        let prevSerie = serieIndex - 1;
+        if (prevSerie < 0)
+            prevSerie = series.length - 1;
+        prevBtn.innerHTML = `Previous (${series[prevSerie].toUpperCase()})`;
         prevBtn.onclick = (e) => 
             { 
-                let prevSerie = serieIndex - 1;
-                if (prevSerie < 0)
-                    prevSerie = series.length - 1;
                 window.location.href = window.location.href.replace(series[serieIndex], series[prevSerie]);
             }
     })
