@@ -42,6 +42,8 @@ const language = urlParameters.get('language');
 const rarity = urlParameters.get('rarity');
 const artist = urlParameters.get('artist');
 const herd = urlParameters.get('herd');
+const reversedOrdering = urlParameters.get('reversed');
+const orderingType = urlParameters.get('ordering');
 let serieIndex = 0;
 
 let serieJSON;
@@ -86,6 +88,7 @@ function initializePage()
                 artJSON = out;
                 
                 let cards = filterData(serieID, rarity, artist, language, herd)
+                cards = orderData(orderingType, reversedOrdering, cards);
 
                 initializeSerieData();
                 initializeCardsData(cards); 
@@ -356,6 +359,31 @@ function filterData(serie, rarity, artist, language, herd) {
 
         return null;
     }
+}
+
+function orderData(orderingType, reversed, cards) {
+    switch (orderingType){
+        default: return orderPerNumber(cards, reversed);
+        case 1: return orderPerAlphabet(cards, reversed);
+    }
+
+    function orderPerAlphabet(cards, reversed)
+    {
+        // TODO
+        return cards;
+    }
+
+    function orderPerNumber(cards, reversed)
+    {
+        if (reversed == 1) {
+            cards = cards.sort((a, b) => b.card_number - a.card_number);
+        }
+        else{
+            cards = cards.sort((a, b) => a.card_number - b.card_number);
+        }
+        return cards;
+    }
+
 }
 
 function getCardArtistName(card)
