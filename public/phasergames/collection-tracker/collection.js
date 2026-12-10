@@ -285,10 +285,15 @@ function initializeCardsData()
                 }
             }
 
-            setMeterSize('serie-fullset-amount-owned-meter', fullSetAmountOwned, out.length);
-            setMeterSize('serie-baseset-amount-owned-meter', baseSetAmountOwned, out.length);
-            setMeterSize('serie-foils-amount-owned-meter', foilSetAmountOwned, out.length);
-            setMeterSize('serie-promos-amount-owned-meter', promoSetAmountOwned, out.length);
+            let fullSetAmount = document.getElementById('serie-fullset-amount');
+            let baseSetAmount = document.getElementById('serie-baseset-amount');
+            let foilsSetAmount = document.getElementById('serie-foils-amount');
+            let promosSetAmount = document.getElementById('serie-promos-amount');
+
+            setMeterSize('serie-fullset-amount-owned-meter', fullSetAmountOwned, parseInt(fullSetAmount.innerHTML));
+            setMeterSize('serie-baseset-amount-owned-meter', baseSetAmountOwned, parseInt(baseSetAmount.innerHTML));
+            setMeterSize('serie-foils-amount-owned-meter', foilSetAmountOwned, parseInt(foilsSetAmount.innerHTML));
+            setMeterSize('serie-promos-amount-owned-meter', promoSetAmountOwned, parseInt(promosSetAmount.innerHTML));
         }
     })
     .catch(err => console.log(err));
