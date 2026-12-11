@@ -101,7 +101,7 @@ function initializeSerieData()
     let prevSerie = serieID - 1;
     if (prevSerie < 0)
         prevSerie = serieJSON.length - 1;
-    prevBtn.innerHTML = `<b>Previous (<i>${serieJSON[prevSerie].series_name}</i>)</b>`;
+    prevBtn.innerHTML = `<b>(<i>${serieJSON[prevSerie].series_name}</i>) Previous</b>`;
     prevBtn.onclick = (e) => 
         { 
             serieID = prevSerie;
