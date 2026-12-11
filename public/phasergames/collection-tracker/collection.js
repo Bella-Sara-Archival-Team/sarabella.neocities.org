@@ -93,7 +93,7 @@ function initializeSerieData()
         { 
             serieID = nextSerie;
             generateRarityFilter(true)
-            generateArtistFilter();
+            generateArtistFilter(true);
             updatePage();
         }
 
@@ -106,7 +106,7 @@ function initializeSerieData()
         { 
             serieID = prevSerie;
             generateRarityFilter(true)
-            generateArtistFilter();
+            generateArtistFilter(true);
             updatePage();
         }
 
@@ -395,7 +395,8 @@ function generateRarityFilter(resetRarity = false, fromArtist = false)
         dropdown.value = "";
     }
 
-    updateRarityFilter();
+    if (!fromArtist)
+        updateRarityFilter();
 
     function getRarityFromIndex(index)
     {
@@ -417,8 +418,13 @@ function generateRarityFilter(resetRarity = false, fromArtist = false)
     }
 }
 
-function generateArtistFilter()
+function generateArtistFilter(resetArtist = false, fromRarity = false)
 {
+    let rarityDropdown = document.getElementById('rarity-selector');
+    let dropdown = document.getElementById('artist-selector');
+
+    oldArtist = (resetArtist) ? "" : dropdown.value;
+
     for (let i = artistOptions.length - 1; i >= 0; i--) {
         artistOptions[i].remove();
     }
@@ -426,10 +432,10 @@ function generateArtistFilter()
     let foundArt = [];
     let foundArtists = [];
     cardsJSON.forEach((card) => {
-        if (card.series.replaceAll(" ", "") == serieJSON[serieID].id) {
-            if (!foundArt.includes(card.art)){
-                foundArt.push(card.art);
-            }
+        if (card.series.replaceAll(" ", "") == serieJSON[serieID].id &&
+           ((fromRarity && (rarityDropdown.value == "" || rarityDropdown.value == card.rarity)) || !fromRarity) &&
+            !foundArt.includes(card.art)) {
+            foundArt.push(card.art);
         }
     })
 
@@ -445,17 +451,24 @@ function generateArtistFilter()
         })
     })
 
-    let dropdown = document.getElementById('artist-selector');
     foundArtists.forEach((artist) => {
         let option = document.createElement('option');
         option.value = artist.id;
         option.innerHTML = artist.artist_name;
         dropdown.appendChild(option);
         artistOptions.push(option);
+
+        if (artist.id == oldArtist) {
+            dropdown.value = artist.id;
+        }
     })
 
-    dropdown.value = "";
-    updateArtistFilter();
+    if (dropdown.value != oldArtist){
+        dropdown.value = "";
+    }
+
+    if (!fromRarity)
+        updateArtistFilter();
 }
 
 function updateRarityFilter()
@@ -465,6 +478,7 @@ function updateRarityFilter()
     if (rarity == "") {
         rarity = null;
     }
+    generateArtistFilter(false, true);
     updatePage();
 }
 
