@@ -370,7 +370,7 @@ function generateRarityFilter(resetRarity = false, fromArtist = false)
                 artJSON.forEach((art) => {
                     if (card.art == art.id) {
                         artistsJSON.forEach((artist) => {
-                            if ((art.artist == artist.id || artist.name.includes(art.artist)) && artist.id == artistDropdown.value){
+                            if ((art.artist == artist.id || artist.artist_name.includes(art.artist)) && artist.id == artistDropdown.value){
                                 foundRarities.push(card.rarity);
                             }
                         })
@@ -443,7 +443,7 @@ function generateArtistFilter(resetArtist = false, fromRarity = false)
         artJSON.forEach((art) => {
             if (horseArt == art.id) {
                 artistsJSON.forEach((artist) => {
-                    if ((art.artist == artist.id || artist.name.includes(art.artist)) && !foundArtists.includes(artist)){
+                    if ((art.artist == artist.id || artist.artist_name.includes(art.artist)) && !foundArtists.includes(artist)){
                         foundArtists.push(artist);
                     }
                 })
