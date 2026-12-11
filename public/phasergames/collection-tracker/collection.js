@@ -529,7 +529,3 @@ function updateReverseOrder()
 // ----------- UTILS --------
 
 
-
-
-
-initializePage();
