@@ -1,3 +1,6 @@
+const apiLink = "http://78.154.103.53:12306/";
+
+
 let serieID = 0; // Default to Bella Silver
 let language = 0; 
 let rarity = null; // Default to All
@@ -19,25 +22,25 @@ let artistsJSON;
 // ----------- INIT --------
 function initializePage()
 {
-    fetch("http://78.154.103.53:12306/cards/")
+    fetch(`${apiLink}cards/`)
     .then(res => res.json())
     .then(out => {
         console.log(out)
         cardsJSON = out;
 
-        fetch("http://78.154.103.53:12306/artists")
+        fetch(`${apiLink}artists/`)
         .then(res => res.json())
         .then(out => {
             console.log(out)
             artistsJSON = out;
 
-            fetch("http://78.154.103.53:12306/arts")
+            fetch(`${apiLink}arts/`)
             .then(res => res.json())
             .then(out => {
                 console.log(out)
                 artJSON = out;
                 
-                fetch("http://78.154.103.53:12306/series")
+                fetch(`${apiLink}series/`)
                 .then(res => res.json())
                 .then(out => {
                     console.log(out)
