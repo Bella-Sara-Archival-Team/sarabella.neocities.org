@@ -29,13 +29,12 @@
     <script src="/language.js"></script>
     <script src="./collection.js"></script>
 
-    <body style="text-align: center;"  onload="loadLanguagePref(); setupUserDropdown(); initializePage();"></body>
+    <body style="text-align: center;"  onload="loadLanguagePref(); setupUserDropdown(); initializeCollection('serie');"></body>
         <script src="/header.js"></script>
 
 
         <!-- Single Series View? -->
         <div id="mainDiv" class="content textbox-parent" style="padding-top: 10px; padding-bottom: 10px; justify-content: center; display: block;">
-
             <div id="series-info" style="display:flex; flex-flow:row wrap;">
                 <img class="series-logo" id="serie-logo">
                 <div id="series-info-text" >
@@ -74,9 +73,16 @@
                     </div>
                 </div>
 
+            <p style="float: right; text-align: right; width: calc(50% - 210px); padding-right: 10px;  cursor: pointer ;" id="view-artist-btn"><b><i>View per Artists</i></b></p>
             </div>
-
             <p style="text-align: left;" id="serie-description"></p>
+            
+            <div id="artist-info" style="display:flex; flex-flow:row wrap;">
+                <div id="artist-info-text" >
+                    <h2><a href="https://bellasara.wiki.gg" id="artist-wiki-link"></a></h2>
+                </div>
+                <p style="float: right; text-align: right; width: calc(50% - 210px); padding-right: 10px;  cursor: pointer ;" id="view-serie-btn"><b><i>View per Serie</i></b></p>
+            </div>
 
             <hr>
 
@@ -87,6 +93,10 @@
                     <input type="checkbox" name="reverse" id="reverse-selector" onchange="updateReverseOrder()">
                     <label for="artists">Artist</label>
                     <select name="artist" id="artist-selector" onchange="updateArtistFilter()">
+                        <option value="">All</option>
+                    </select>
+                    <label for="series">Serie</label>
+                    <select name="series" id="series-selector" onchange="updateSerieFilter()">
                         <option value="">All</option>
                     </select>
                     <label for="artists">Rarity</label>

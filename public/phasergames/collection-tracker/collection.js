@@ -1,4 +1,4 @@
-const apiLink = "http://78.154.103.53:12306/";
+const apiLink = "http://78.154.103.53:12306/"; //"http://localhost:8080/";
 
 
 let serieID = 0; // Default to Bella Silver
@@ -13,14 +13,17 @@ let cards = [];
 
 let rarityOptions = [];
 let artistOptions = [];
+let serieOptions = [];
 
 let serieJSON;
 let cardsJSON;
 let artJSON;
 let artistsJSON;
 
+let currentPageType = 'serie';
+
 // ----------- INIT --------
-function initializePage()
+function initializeCollection(pageType)
 {
     fetch(`${apiLink}cards/`)
     .then(res => res.json())
@@ -45,10 +48,36 @@ function initializePage()
                 .then(out => {
                     console.log(out)
                     serieJSON = out;
-                    
-                    generateRarityFilter();
-                    generateArtistFilter();
-                    updatePage();
+
+                    currentPageType == pageType;
+
+                    let viewSerieBtn = document.getElementById('view-serie-btn');
+                    let viewArtistBtn = document.getElementById('view-artist-btn');
+
+                    viewSerieBtn.onclick = (e) => {
+                        currentPageType = "serie";
+                        generateRarityFilter();
+                        generateArtistFilter();
+                        updateSerieFilter();  
+                    }
+
+                    viewArtistBtn.onclick = (e) => {
+                        currentPageType = "artist";
+                        generateRarityFilter();
+                        generateSerieFilter();
+                        updateArtistPage();  
+                    }
+
+                    if (pageType == "serie") {
+                        generateRarityFilter();
+                        generateArtistFilter();
+                        updateSerieFilter();  
+                    }
+                    else if (pageType == "artist") {
+                        generateRarityFilter();
+                        generateSerieFilter();
+                        updateArtistPage();  
+                    }
                 })
                 .catch(err => console.log(err));
             })
@@ -59,8 +88,57 @@ function initializePage()
     .catch(err => console.log(err));
 }
 
+function updateSeriePage()
+{
+    let artistDesc = document.getElementById("artist-info");
+    let serieDesc = document.getElementById("series-info");
+    let serieSelector = document.getElementById("series-selector");
+    let nextBtn = document.getElementById("next-serie-btn");
+    let prevBtn = document.getElementById("prev-serie-btn");
+
+    artistDesc.style.display = 'none';
+    serieDesc.style.display = 'flex';
+
+    serieSelector.style.display = 'none';
+
+    nextBtn.style.display = 'flex';
+    prevBtn.style.display = 'flex';
+
+    let cards = filterData()
+    cards = orderData(cards);
+
+    initializeSerieData();
+    initializeCardsData(cards); 
+}
+
+function updateArtistPage()
+{
+    let artistDesc = document.getElementById("artist-info");
+    let serieDesc = document.getElementById("series-info");
+    let serieSelector = document.getElementById("series-selector");
+    let nextBtn = document.getElementById("next-serie-btn");
+    let prevBtn = document.getElementById("prev-serie-btn");
+
+    artistDesc.style.display = 'flex';
+    serieDesc.style.display = 'none';
+
+    serieSelector.style.display = 'block';
+
+    nextBtn.style.display = 'none';
+    prevBtn.style.display = 'none';
+
+    let cards = filterData()
+    cards = orderData(cards);
+
+    initializeCardsData(cards); 
+}
+
 function initializeSerieData()
 {
+    if (serieID == -1) {
+        serieID = 0;
+    }
+
     // Setup the Serie UI based on db data
     let serieHeaderLink = document.getElementById("serie-wiki-link");
     serieHeaderLink.href = `https://bellasara.wiki.gg/wiki/${serieJSON[serieID].wiki_link}`;
@@ -94,7 +172,7 @@ function initializeSerieData()
             serieID = nextSerie;
             generateRarityFilter(true)
             generateArtistFilter(true);
-            updatePage();
+            updateSeriePage();
         }
 
     let prevBtn = document.getElementById("prev-serie-btn");
@@ -107,7 +185,7 @@ function initializeSerieData()
             serieID = prevSerie;
             generateRarityFilter(true)
             generateArtistFilter(true);
-            updatePage();
+            updateSeriePage();
         }
 
     function formatReleaseDate(inputDate, knowsMonth)
@@ -306,23 +384,13 @@ function initializeCardsData(out)
     }
 }
 
-function updatePage()
-{
-    let cards = filterData()
-    cards = orderData(cards);
-
-    initializeSerieData();
-    initializeCardsData(cards); 
-}
-
 // ----------- FILTERS --------
 function filterData() {
     let filteredCards = [];
-    let foundRarities = [];
     
     cardsJSON.forEach((card) => {
         let cardSerie = card.series.replaceAll(" ", "");
-        if ((serieID == null || cardSerie == serieJSON[serieID].id) &&
+        if ((serieID == -1 || cardSerie == serieJSON[serieID].id) &&
            ((rarity == null || card.rarity == rarity)) &&
            ((artist == null || getCardArtistID(card) == artist)))
            //((language !== null && language.series !== language) ||
@@ -362,7 +430,7 @@ function generateRarityFilter(resetRarity = false, fromArtist = false)
 
     let foundRarities = [];
     cardsJSON.forEach((card) => {
-        if (card.series.replaceAll(" ", "") == serieJSON[serieID].id && !foundRarities.includes(card.rarity)) {
+        if ((serieID == -1 || card.series.replaceAll(" ", "") == serieJSON[serieID].id) && !foundRarities.includes(card.rarity)) {
             if (!fromArtist || artistDropdown.value == "") {
                 foundRarities.push(card.rarity);
             }
@@ -432,7 +500,7 @@ function generateArtistFilter(resetArtist = false, fromRarity = false)
     let foundArt = [];
     let foundArtists = [];
     cardsJSON.forEach((card) => {
-        if (card.series.replaceAll(" ", "") == serieJSON[serieID].id &&
+        if ((serieID == -1 || card.series.replaceAll(" ", "") == serieJSON[serieID].id) &&
            ((fromRarity && (rarityDropdown.value == "" || rarityDropdown.value == card.rarity)) || !fromRarity) &&
             !foundArt.includes(card.art)) {
             foundArt.push(card.art);
@@ -471,6 +539,11 @@ function generateArtistFilter(resetArtist = false, fromRarity = false)
         updateArtistFilter();
 }
 
+function generateSerieFilter(resetSerie = false, fromRarity = false)
+{
+    // TODO
+}
+
 function updateRarityFilter()
 {
     let dropdown = document.getElementById('rarity-selector');
@@ -479,7 +552,7 @@ function updateRarityFilter()
         rarity = null;
     }
     generateArtistFilter(false, true);
-    updatePage();
+    (currentPageType == "serie") ? updateSeriePage() : updateArtistPage();
 }
 
 function updateArtistFilter()
@@ -490,7 +563,18 @@ function updateArtistFilter()
         artist = null;
 
     generateRarityFilter(false, true);
-    updatePage();
+    (currentPageType == "serie") ? updateSeriePage() : updateArtistPage();
+}
+
+function updateSerieFilter()
+{
+    let dropdown = document.getElementById('series-selector');
+    serieID = dropdown.value;
+    if (serieID == "")
+        serieID = -1;
+
+    //generateRarityFilter(false, true);
+    //(currentPageType == "serie") ? updateSeriePage() : updateArtistPage();
 }
 
 // ----------- ORDER --------
