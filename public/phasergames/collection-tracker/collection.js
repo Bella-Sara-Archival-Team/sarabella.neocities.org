@@ -76,6 +76,7 @@ function initializeCollection(pageType)
                     else if (pageType == "artist") {
                         serieID = -1;
                         generateRarityFilter();
+                        generateArtistFilter();
                         generateSerieFilter();
                         updateArtistPage();  
                     }
