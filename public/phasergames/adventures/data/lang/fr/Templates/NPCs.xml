@@ -2186,6 +2186,85 @@
       <item>I257Template</item>
     </component>
   </template>
+  <!-- ================ CUSTOM HORSE TEMPLATES ================ -->
+  <template name="H000Template" template="HorseTemplate">
+    <component name="MovieClip">
+      <fileName>flash/adventures/art/npcs/custom.swf</fileName>
+      <className>H000</className>
+    </component>
+    <!-- TODO: add actual thumbnail -->
+    <component name="Thumbnail">
+      <fileName>flash/adventures/art/npcs/horsesthumbnail.swf</fileName>
+      <className>H000</className>
+    </component>
+    <component name="Isometric">
+      <scaleX>1</scaleX>
+    </component>
+    <component name="Character">
+      <identifier>H000</identifier>
+    </component>
+    <component name="TalkCommand">
+      <text>Check your cache!</text>
+      <text>Hello. My name is Najaad.</text>
+      <text>I'm from herd Starlight.</text>
+    </component>
+    <component name="Name">
+      <name>Najaad </name>
+    </component>
+    <component name="ToolTip">
+      <ToolTipText>Najaad</ToolTipText>
+    </component>
+    <component name="GridPosition">
+      <gridFootX>1</gridFootX>
+      <gridFootY>2</gridFootY>
+    </component>
+    <!-- <component name="Logic">
+      <quest id="QUE-0000003307">
+        <description>Wings' favorite food</description>
+        <line description="Complete - with card">
+          <trigger>
+            <object type="questData.GiveItemTrigger">
+              <inventoryTemplate>P022ProduceTemplate</inventoryTemplate>
+              <targetTemplate>H047Template</targetTemplate>
+            </object>
+          </trigger>
+          <conditions>
+            <object type="questData.HasMultipleItemsCondition">
+              <template>I149auTemplate</template>
+              <count>1</count>
+            </object>
+          </conditions>
+          <actions>
+            <object type="questData.AddHorseshoesAction">
+              <count>5</count>
+            </object>
+          </actions>
+        </line>
+        <line description="Complete">
+          <trigger>
+            <object type="questData.GiveItemTrigger">
+              <inventoryTemplate>P022ProduceTemplate</inventoryTemplate>
+              <targetTemplate>H047Template</targetTemplate>
+            </object>
+          </trigger>
+          <conditions />
+          <actions>
+            <object type="questData.DialogueAction">
+              <text>Yummy! My favorite food. Thank you so much. Have this Wings card for your collection.</text>
+              <identifier>H047</identifier>
+            </object>
+            <object type="questData.AddHorseshoesAction">
+              <count>5</count>
+            </object>
+            <object type="questData.AddMultipleInventoryAction">
+              <itemId>I149auTemplate</itemId>
+              <count>1</count>
+            </object>
+          </actions>
+        </line>
+      </quest>
+    </component> -->
+  </template>
   <!-- ================ HORSE TEMPLATES ================ -->
   <template name="H001Template" template="HorseTemplate">
     <component name="MovieClip">

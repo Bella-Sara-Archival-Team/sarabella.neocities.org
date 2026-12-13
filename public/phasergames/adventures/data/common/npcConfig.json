@@ -1,6 +1,7 @@
 {
     "Z001": {
         "H047Template": [15, 6, "se"],
+        "H000Template": [29, 30, "se"],
         "C001Template": [13, 27, "sw"]
     },
     "Z002": {

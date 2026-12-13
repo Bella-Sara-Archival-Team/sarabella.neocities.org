@@ -1,0 +1,31 @@
+{
+"skeleton": {
+	"hash": "Bb+UHnMXVxg",
+	"spine": "4.3.26",
+	"x": -150.96783,
+	"y": -78.22642,
+	"width": 285,
+	"height": 299,
+	"images": null,
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "Najaad", "bone": "root", "attachment": "Najaad" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Najaad": {
+				"Najaad": { "x": -8.467842, "y": 71.27357, "width": 285, "height": 299 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {}
+}
+}
