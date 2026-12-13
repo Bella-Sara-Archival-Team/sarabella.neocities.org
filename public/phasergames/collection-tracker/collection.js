@@ -74,6 +74,7 @@ function initializeCollection(pageType)
                         updateSerieFilter();  
                     }
                     else if (pageType == "artist") {
+                        serieID = -1;
                         generateRarityFilter();
                         generateSerieFilter();
                         updateArtistPage();  
@@ -118,6 +119,8 @@ function updateArtistPage()
     let serieSelector = document.getElementById("series-selector");
     let nextBtn = document.getElementById("next-serie-btn");
     let prevBtn = document.getElementById("prev-serie-btn");
+
+    serieID = -1;
 
     artistDesc.style.display = 'flex';
     serieDesc.style.display = 'none';
