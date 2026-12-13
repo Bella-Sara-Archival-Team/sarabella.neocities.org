@@ -286,6 +286,10 @@ function initializeCardsData(out)
 
         // Card image
         cardImg.src = `https://bellasara.wiki.gg/images/${out[i].card_image}`
+        cardImg.style.cursor = 'pointer';
+        cardImg.onclick = (e) => {
+            window.open(`https://bellasara.wiki.gg/images/${out[i].card_image}`, '_blank').focus();
+        }
         cards.push(cardDiv);
     }
 
