@@ -1,0 +1,31 @@
+{
+"skeleton": {
+	"hash": "1ywSR7Br6c4",
+	"spine": "4.3.26",
+	"x": -40,
+	"y": -20,
+	"width": 80,
+	"height": 63.5627,
+	"images": null,
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "T0040e", "bone": "root", "attachment": "T0040e" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"T0040e": {
+				"T0040e": { "x": 1.3159027, "y": 15.79673, "width": 52, "height": 40 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {}
+}
+}
