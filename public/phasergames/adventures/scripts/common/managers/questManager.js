@@ -951,6 +951,7 @@ class QuestManager {
         "TryAddZoneItemToAction": this.#tryAddZoneItemToAction,
         "AddHorseshoesAction": this.#addHorseshoesAction,
         "AddMultipleInventoryAction": this.#addMultipleInventoryAction,
+        "AddMultipleInventoryFromListAction": this.#addMultipleInventoryFromListAction,
         "RemoveMultipleInventoryAction": this.#removeMultipleInventoryAction,
         "AddTokenItemAction": this.#addTokenItemAction,
         "IncrementTokenAction": this.#incrementTokenAction, // TODO: to test
@@ -1191,6 +1192,14 @@ class QuestManager {
     async #addMultipleInventoryAction (phaserScene, questID, lineIndex, action) {
         phaserScene.sharedData.inventory.manager.addItem(action.itemId[0], parseInt(action.count[0]))
         phaserScene.sharedData.inventoryAnimation.ui.manager.show(action.itemId[0], parseInt(action.count[0]), true)
+    }
+    async #addMultipleInventoryFromListAction (phaserScene, questID, lineIndex, action) {
+        const itemArray = action.itemList[0].split("-")
+        const randomItem = Math.floor(Math.random() * (itemArray.length)) // get index for random item from array
+        console.log(itemArray, randomItem)
+
+        phaserScene.sharedData.inventory.manager.addItem(itemArray[randomItem], parseInt(action.count[0]))
+        phaserScene.sharedData.inventoryAnimation.ui.manager.show(itemArray[randomItem], parseInt(action.count[0]), true)
     }
 
     async #removeMultipleInventoryAction (phaserScene, questID, lineIndex, action) {

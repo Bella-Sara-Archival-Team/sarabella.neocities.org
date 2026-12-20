@@ -17,6 +17,10 @@
           <object type="questData.DialogueAction">
             <text>Psssttt. Kid... want some seeds? </text>
           </object>
+          <object type="questData.AddMultipleInventoryFromListAction">
+            <itemList>P001SeedTemplate-P002SeedTemplate</itemList>
+            <count>1</count>
+          </object>
         </actions>
       </line>
     </quest>
