@@ -1,0 +1,24 @@
+<adventures id="ADS-1000000000" description="Custom Quests">
+  <adventure id="ADV-1000000000">
+    <description>Custom</description>
+    <quest id="QUE-1000000000" visible="False">
+      <description>Get seeds</description>
+      <line description="Complete">
+        <trigger>
+          <object type="questData.TalkQuestTrigger">
+            <identifier>H000</identifier>
+            <isPrimary>true</isPrimary>
+          </object>
+        </trigger>
+        <conditions />
+        <actions>
+          <object type="questData.LogAdventureBeginAction" />
+          <object type="questData.LogQuestEndAction" />
+          <object type="questData.DialogueAction">
+            <text>Psssttt. Kid... want some seeds? </text>
+          </object>
+        </actions>
+      </line>
+    </quest>
+  </adventure>
+</adventures>

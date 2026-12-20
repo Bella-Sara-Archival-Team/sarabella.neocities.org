@@ -281,7 +281,8 @@ class QuestManager {
         "spc1activation",
         "gp1.01",
         "gp1.07",
-        "furniturestore"
+        "furniturestore",
+        "custom"
         //"freeplay" // not sure this one is used since there is a "freeplay_v2.xml" file
     ]
 
@@ -456,6 +457,7 @@ class QuestManager {
                 + "_Q0000001163-0000001798-0000006239"// Intro Cottage
                 // + "_Q0000001051-0000001468-0000004839"  // Free spring carnival (app start trigger)
                 // + "_Q0000001173-0000001823-0000006281"  // Furniture store (zone trigger)
+                + "_Q1000000000-1000000000-1000000000" // Custom seed dealing NPC quest
         }
         else {
             activeSavedString = data.activeQuest;
