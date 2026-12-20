@@ -140,6 +140,12 @@
         "sceneExitTiles": {
             "Ti000w": "R001",
             "Ti002w": "R050",
+            "Ti062w": "X",
+            "Ti063w": "X"
+
+        },
+
+        "sceneExitTilesBackup":{
             "Ti062w": "Z007",
             "Ti063w": "Z012"
         },

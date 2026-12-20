@@ -79,10 +79,15 @@ class ZoneBase extends Phaser.Scene
         {
             let pos = zone.isoToGridMap(zone.entities.player.sprite.x, zone.entities.player.sprite.y);
             var cellValue = zone.tiles[pos.y][pos.x];
-            if (cellValue.parsedData.entities !== undefined)
+            if (cellValue.parsedData.entities !== undefined && zone.checkTeleport)
             {
                 let tile = cellValue.parsedData.id;
-                if (this.zoneConfig.sceneExitTiles && this.zoneConfig.sceneExitTiles[tile]) {
+                if(this.zoneConfig.sceneExitTiles[tile] === "X")
+                {
+                    zone.checkTeleport = false
+                    alert("You can't go here :(")
+                }
+                else if (this.zoneConfig.sceneExitTiles && this.zoneConfig.sceneExitTiles[tile]) {
                     this.goToNextZone(this.zoneConfig.sceneExitTiles[tile])
                 }
             } else {
@@ -96,6 +101,10 @@ class ZoneBase extends Phaser.Scene
                     }
                 }
             }
+        }
+        else
+        {
+            zone.checkTeleport = true
         }
     }
 
