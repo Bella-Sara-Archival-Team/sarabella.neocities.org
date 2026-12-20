@@ -17,8 +17,8 @@ class TemplateEntity extends Entity {
         this.variant = this.getTemplateValue(["MovieClip", "className", "text"], this.templateID);
 
         if (additionalConfig) {
-            if (additionalConfig.isWatered) {
-                this.isWatered = additionalConfig.isWatered
+            if (additionalConfig.waterLevel) {
+                this.waterLevel = additionalConfig.waterLevel
             }
             if (additionalConfig.hasGivenMagic) {
                 this.hasGivenMagic = additionalConfig.hasGivenMagic
@@ -238,7 +238,7 @@ class TemplateEntity extends Entity {
         // Check for day/night, wilted and watered conditions
         if (!this.sprite
             || this.isWilted
-            || !this.isWatered 
+            || this.waterLevel <= 0 
             || growthType !== timeType
         ) {
             return
@@ -274,6 +274,10 @@ class TemplateEntity extends Entity {
                     this.updateSprite()
                 } else {
                     this.updateSprite()
+
+                    // Reduce water amount by one each stage
+                    this.waterLevel -= 1
+                    this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.waterLevel = this.waterLevel
 
                     // Give magic to the tree on first full growth
                     if (parseInt(plantData.spriteData.stages[0].text) === this.currentStage && !this.hasGivenMagic)
@@ -822,8 +826,10 @@ class TemplateEntity extends Entity {
                 daysCount: 0
             }
         }
-        context.isWatered = true
-        context.zoneScene.sharedData.entities.spawnedEntities[context.zoneScene.sharedData.global.currentZone][context.entityKey].respawnConfig.isWatered = true
+
+        const stagesPerWatering = context.getTemplateValue(["BasicGrowing", "stagesPerWatering", "text"])
+        context.waterLevel = parseInt(stagesPerWatering)
+        context.zoneScene.sharedData.entities.spawnedEntities[context.zoneScene.sharedData.global.currentZone][context.entityKey].respawnConfig.waterLevel = context.waterLevel
 
         const triggerInfo = {
             type: "ActionTrigger",
