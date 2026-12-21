@@ -102,7 +102,7 @@ class ZoneBase extends Phaser.Scene
                 }
             }
         }
-        else
+        else if (!zone.checkTeleport)
         {
             zone.checkTeleport = true
         }

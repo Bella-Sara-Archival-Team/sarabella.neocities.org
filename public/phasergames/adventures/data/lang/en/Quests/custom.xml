@@ -1,8 +1,8 @@
 <adventures id="ADS-1000000000" description="Custom Quests">
   <adventure id="ADV-1000000000">
-    <description>Custom</description>
+    <description>Free seeds</description>
     <quest id="QUE-1000000000" visible="False">
-      <description>Get seeds</description>
+      <description>Get free seeds from Najaad</description>
       <line description="Complete">
         <trigger>
           <object type="questData.TalkQuestTrigger">
@@ -18,7 +18,7 @@
             <text>Psssttt. Kid... want some seeds? </text>
           </object>
           <object type="questData.AddMultipleInventoryFromListAction">
-            <itemList>P001SeedTemplate-P002SeedTemplate</itemList>
+            <itemList>P001SeedTemplate-P002SeedTemplate-P003SeedTemplate-P004SeedTemplate</itemList>
             <count>1</count>
           </object>
         </actions>
