@@ -20,11 +20,14 @@ class TemplateEntity extends Entity {
             if (additionalConfig.waterLevel) {
                 this.waterLevel = additionalConfig.waterLevel
             }
-            if (additionalConfig.hasGivenMagic) {
-                this.hasGivenMagic = additionalConfig.hasGivenMagic
+            if (additionalConfig.currentStage) {
+                this.currentStage = additionalConfig.currentStage
             }
             if (additionalConfig.isWilted) {
                 this.isWilted = additionalConfig.isWilted
+            }
+            if (additionalConfig.hasGivenMagic) {
+                this.hasGivenMagic = additionalConfig.hasGivenMagic
             }
             if (additionalConfig.variant) {
                 this.variant = additionalConfig.variant
@@ -135,10 +138,14 @@ class TemplateEntity extends Entity {
                 growthData: plantData,
                 spriteData: this.getTemplateValue(["PlantMovieClip"])
             }
-            if (!this.isWilted) {
+
+            if (this.isWilted === undefined) {
                 this.isWilted = false
             }
-            this.currentStage = 1
+            if (this.currentStage === undefined) {
+                const startStage = parseInt(this.plantData.spriteData.currentStage[0].text) !== undefined ? parseInt(this.plantData.spriteData.currentStage[0].text) : 1
+                this.currentStage = startStage
+            }
             this.timeToGrow = parseInt(this.plantData.growthData.fullGrowthTime[0].text)
         } else {
             this.isPlant = false
@@ -213,76 +220,69 @@ class TemplateEntity extends Entity {
 
 
     // ------- UPDATE FUNCTIONS -------
-    getTimeDuration(countDay, countNight) {
-        const timeData = this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey]
-
+    getTimeDuration(timeData, countDay, countNight) {
         if (timeData !== undefined) {
-            if (!countNight && timeData.startTime > this.zoneScene.timeManager.dayLength) {
-                timeData.startTime = 0
-                timeData.daysCount--
+            let timePassed = 0
+
+            if (timeData.daysCount >= 1) {
+                // Get time passed from current day
+                timePassed += this.zoneScene.timeManager.getTimePassedBetween(countDay, countNight, 0, this.zoneScene.timeManager.getCurrentTime())
+                
+                // Get time passed from first day
+                timePassed += this.zoneScene.timeManager.getTimePassedBetween(countDay, countNight, timeData.startTime, this.zoneScene.timeManager.fullDayLength)
+
+                // Get time passed from remaining days counted
+                if (timeData.daysCount >= 2) {
+                    timePassed += (timeData.daysCount - 1) * this.zoneScene.timeManager.getTimePassedBetween(countDay, countNight, 0, this.zoneScene.timeManager.fullDayLength)
+                }
+            } else {
+                timePassed += this.zoneScene.timeManager.getTimePassedBetween(countDay, countNight, timeData.startTime, this.zoneScene.timeManager.getCurrentTime())
             }
-            // const dayZeroTime = this.zoneScene.timeManager.getCurrentTime() - timeData.startTime
-            const dayDurationCount = countDay ? this.zoneScene.timeManager.dayLength : 0
-            const nightDurationCount = countNight ? this.zoneScene.timeManager.nightLength : 0
-            const fullDay = dayDurationCount + nightDurationCount
-            const additionalTime = Math.max(this.zoneScene.timeManager.getCurrentTime() - timeData.startTime, 0)
-            const duration = (fullDay * timeData.daysCount) + additionalTime
-            return duration
+
+            return timePassed
         }
     }
     #tryGrow() {
         const plantData = this.plantData
-        const growthType = plantData.growthData.growthType[0].text
-        const timeType = this.zoneScene.timeManager.getCurrentTimeType()
+        const growthType = plantData.growthData.growthType[0].text // If the plant should grow during night or day
+        const timeType = this.zoneScene.timeManager.getCurrentTimeType() // If it is currently night or day
 
         // Check for day/night, wilted and watered conditions
         if (!this.sprite
             || this.isWilted
-            || this.waterLevel <= 0 
             || growthType !== timeType
         ) {
             return
         }
 
         // Check growth time
-        const timeData = this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey]
+        const timeData = this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey] // Time data for plant 
         if (timeData !== undefined) {
-            const countDay = growthType === "Day"
-            const countNight = growthType === "Night"
-            const duration = this.getTimeDuration(countDay, countNight)
+            if (this.waterLevel > 0) { // Logic for if plant has water to grow
+                // Get duration of time since last successful growth attempt
+                const countDay = growthType === "Day"
+                const countNight = growthType === "Night"
+                const duration = this.getTimeDuration(timeData, countDay, countNight)
 
-            const stageTime = this.timeToGrow / parseInt(plantData.spriteData.stages[0].text)
-            let currentStage = this.currentStage !== undefined ? this.currentStage : 1
+                const stageTime = this.timeToGrow / parseInt(plantData.spriteData.stages[0].text) // Get duration of each stage
 
-            // TODO Check if we have any refs for how long plants took to wilt
-            const dayDurationCount = countDay ? this.zoneScene.timeManager.dayLength : 0
-            const nightDurationCount = countNight ? this.zoneScene.timeManager.nightLength : 0
-            const fullDay = dayDurationCount + nightDurationCount
-            const isWilted = duration > this.timeToGrow + fullDay
-
-            const timeForCurrentStage = stageTime * currentStage;
-            if (duration > timeForCurrentStage && currentStage < parseInt(plantData.spriteData.stages[0].text)) {
-                currentStage++
-            }
-            if (isWilted) { currentStage++ }
-
-            if (currentStage > this.currentStage) {
-                this.currentStage = currentStage
-                if (isWilted) {
-                    this.isWilted = isWilted
-                    this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.isWilted = isWilted
-                    this.updateSprite()
-                } else {
-                    this.updateSprite()
+                // console.log("Time so far: " + duration, "Time per stage: " + stageTime, "Should grow: " + (duration >= stageTime))
+                if (duration >= stageTime) {
+                    // Reset time data for next stage / water level
+                    this.resetTimeData()
 
                     // Reduce water amount by one each stage
-                    this.waterLevel -= 1
-                    this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.waterLevel = this.waterLevel
+                    this.#setWaterLevel(this.waterLevel - 1)
 
-                    // Give magic to the tree on first full growth
-                    if (parseInt(plantData.spriteData.stages[0].text) === this.currentStage && !this.hasGivenMagic)
-                    {
-                        // See if plant growth triggers any quests
+                    // If not max stage, increase stage by 1
+                    const reachingMaxStageNow = this.currentStage + 1 === parseInt(plantData.spriteData.stages[0].text) // If about to grow to max level
+                    if (this.currentStage < parseInt(plantData.spriteData.stages[0].text)) {
+                        this.#setStage(this.currentStage + 1)
+                    }
+                    this.updateSprite()
+
+                    // Try plant growth quest trigger to see if plant growth triggers any quests
+                    if (reachingMaxStageNow) { //  && !this.hasGivenMagic ?
                         let triggerData = {
                             type: "PlantGrownInRadiusTrigger",
                             templateID: this.templateID,
@@ -291,15 +291,68 @@ class TemplateEntity extends Entity {
                             y: this.startPos[1],
                         }
                         this.zoneScene.sharedData.quest.manager.tryTriggerQuest(this.zoneScene, triggerData)
-                        
+                    }
+
+                    // When full grown for first time, give magic to tree
+                    if (!this.hasGivenMagic && reachingMaxStageNow) {
                         // Update growth data and respawn config
-                        this.hasGivenMagic = true;
-                        this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.hasGivenMagic = this.hasGivenMagic
-                        this.zoneScene.sharedData.magicTree.logic.manager.addExperience(parseInt(plantData.growthData.magic[0].text));
-                        this.zoneScene.sharedData.hud.ui.manager.playLevelSparkle()
+                        this.#setHasGivenMagic(true)
                     }
                 }
+
+            } else { // Logic for wilting
+                const duration = this.getTimeDuration(timeData, true, true)
+
+                const fullDay = this.zoneScene.timeManager.dayLength + this.zoneScene.timeManager.nightLength
+                const wiltTime = parseInt(this.plantData.growthData.wiltTime[0].text) !== undefined ? parseInt(this.plantData.growthData.wiltTime[0].text) : -1
+
+                // console.log("Time so far: " + duration, "Wilt time: " + (fullDay * wiltTime), "Should wilt: " + ((fullDay * wiltTime) + duration))
+
+                // Wilt if plant has gone too long without water
+                if (wiltTime !== 0 && ((fullDay * wiltTime) + duration) >= 0) {
+                    this.#setWilted(true)
+                }
             }
+        }
+    }
+
+    #setWaterLevel(waterLevel) {
+        if (waterLevel === "full") {
+            waterLevel = this.getTemplateValue(["BasicGrowing", "stagesPerWatering", "text"])
+        }
+        this.waterLevel = parseInt(waterLevel)
+        this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.waterLevel = this.waterLevel
+
+    }
+    #setStage(stage) {
+        this.currentStage = parseInt(stage)
+        this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.currentStage = this.currentStage
+    }
+    #setWilted(isWilted, updateSprite = true) {
+        if (isWilted) {
+            delete this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey]; // Remove time tracking
+            this.isWilted = true
+        } else {
+            // Set to unwilt stage if plant has already grown to a higher stage
+            const unwiltStage = this.getTemplateValue(["BasicGrowing", "unWiltStage", "text"])
+            if (parseInt(unwiltStage) <= this.currentStage) {
+                this.#setStage(parseInt(unwiltStage))
+            }
+
+            this.resetTimeData()
+            this.isWilted = false
+        }
+        this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.isWilted = this.isWilted
+        if (updateSprite) {
+            this.updateSprite()
+        }
+    }
+    #setHasGivenMagic(hasGivenMagic, addXP = true) {
+        this.hasGivenMagic = hasGivenMagic;
+        this.zoneScene.sharedData.entities.spawnedEntities[this.zoneScene.sharedData.global.currentZone][this.entityKey].respawnConfig.hasGivenMagic = this.hasGivenMagic
+        if (addXP) {
+            this.zoneScene.sharedData.magicTree.logic.manager.addExperience(parseInt(this.plantData.growthData.magic[0].text));
+            this.zoneScene.sharedData.hud.ui.manager.playLevelSparkle()
         }
     }
 
@@ -318,10 +371,13 @@ class TemplateEntity extends Entity {
         if (timeData !== undefined) {
             const countDay = spawnTimeType === "Day"
             const countNight = spawnTimeType === "Night"
-            const duration = this.getTimeDuration(countDay, countNight)
-            if (duration < parseFloat(spawnerData.entitySpawnTime[0].text)) {return}
+            const duration = this.getTimeDuration(timeData, countDay, countNight)
+            if (duration < parseFloat(spawnerData.entitySpawnTime[0].text)) {
+                // Don't spawn if duration condition has not been met
+                return
+            }
         } else {
-            this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey] = {}
+            // Reset to create the time data if it is not yet defined
             this.resetTimeData()
             return
         }
@@ -340,7 +396,10 @@ class TemplateEntity extends Entity {
                 if (blocksSpawn === "True") { return }
                 // TODO figure out why this is still allowing spawns through
                 for (let index = 0; index < spawnType.length; index++) {
-                    if (spawnType[index].text === entity) {return}
+                    if (spawnType[index].text === entity) {
+                        // Block spawning if spawnable entity is already spawned
+                        return
+                    }
                 }
             }
         }
@@ -361,10 +420,11 @@ class TemplateEntity extends Entity {
     }
 
     resetTimeData(startDuration = 0) {
-        const timeData = this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey]
-        
-        timeData.startTime = this.zoneScene.timeManager.getCurrentTime() - startDuration
-        timeData.daysCount = 0
+        delete this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey]; // Remove time tracking
+        this.zoneScene.sharedData.entities.timeTrackedEntities[this.zoneID][this.entityKey] = {
+            startTime: this.zoneScene.timeManager.getCurrentTime() - startDuration,
+            daysCount: 0
+        }
     }
 
 
@@ -750,14 +810,11 @@ class TemplateEntity extends Entity {
         context.zoneScene.sharedData.inventoryAnimation.ui.manager.show(takeItem, 1, true)
         context.zoneScene.sharedData.inventory.manager.addItem(takeItem)
 
-
-        // TODO currently doesn't regrow - add regrowth ability
-        this.currentStage = parseInt(context.plantData.growthData.unWiltStage[0].text)
-        this.timeToGrow = parseInt(context.plantData.growthData.reGrowthTime[0].text)
-        context.zoneScene.sharedData.entities.timeTrackedEntities[context.zoneID][context.entityKey] = {
-            startTime: context.zoneScene.timeManager.getCurrentTime(),
-            daysCount: 0
-        }
+        // Set back to earlier stage for regrowth after harvest
+        context.#setStage(parseInt(context.plantData.growthData.unWiltStage[0].text))
+        context.timeToGrow = parseInt(context.plantData.growthData.reGrowthTime[0].text)
+        context.updateSprite()
+        context.resetTimeData()
     }
     #trashCommand(context, interactData) {
         /*
@@ -830,6 +887,8 @@ class TemplateEntity extends Entity {
         const stagesPerWatering = context.getTemplateValue(["BasicGrowing", "stagesPerWatering", "text"])
         context.waterLevel = parseInt(stagesPerWatering)
         context.zoneScene.sharedData.entities.spawnedEntities[context.zoneScene.sharedData.global.currentZone][context.entityKey].respawnConfig.waterLevel = context.waterLevel
+
+        if (context.isWilted) { context.#setWilted(false) }
 
         const triggerInfo = {
             type: "ActionTrigger",
@@ -927,7 +986,7 @@ class TemplateEntity extends Entity {
             for (let y = 0; y < this.gridFootY; y++) {
                 const entities = this.zoneScene.getEntitiesAt(this.startPos[0]+x, this.startPos[1]-y)
                 for (let index = 0; index < entities.length; index++) {
-                    nearbyEntities.add(this.zoneScene.entities[entities[index]].templateID)
+                    nearbyEntities.add(entities[index])
                 }
             }
         }

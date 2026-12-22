@@ -18,6 +18,7 @@ class TimeManager
         this.isDay = true
         this.nightLength = 30000 // should be 30000
         this.dayLength = 180000 // should be 180000
+        this.fullDayLength = this.nightLength + this.dayLength
     }
 
     /**
@@ -231,5 +232,29 @@ class TimeManager
         } else {
             return "Night"
         }
+    }
+
+    getTimePassedBetween(countDay = true, countNight = true, startTime = 0, endTime = this.getCurrentTime()) {
+        if (endTime < startTime) { return 0 }
+
+        let totalTimePassed = 0
+        if (startTime <= this.dayLength) {
+            // startTime is during the day
+            if (countDay) {
+                // Day time passed so far
+                totalTimePassed += endTime <= this.dayLength ? endTime - startTime : this.dayLength - startTime
+            } 
+            if (countNight && endTime > this.dayLength) {
+                // Night time passed so far
+                totalTimePassed += endTime - this.dayLength
+            }
+        } else {
+            // startTime is during the night
+            if (countNight) {
+                totalTimePassed += endTime - startTime
+            }
+        }
+        // console.log("Time from " + startTime + " to " + endTime + " is " + totalTimePassed)
+        return totalTimePassed
     }
 }
