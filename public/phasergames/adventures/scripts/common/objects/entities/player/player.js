@@ -98,8 +98,9 @@ class Player extends Entity {
      */ 
     setFacingTarget(targetDirectionX, targetDirectionY)
     {
+        if (Math.abs(targetDirectionX - this.sprite.x) < 15) {return}
         // TODO: add facing backwards or forwards once sprite is updated to include it
-        if (targetDirectionX > this.sprite.x) {
+        else if (targetDirectionX > this.sprite.x) {
             this.facingDirection = this.FACING_DIRECTIONS.Southwest
         } else {
             this.facingDirection = this.FACING_DIRECTIONS.Southeast
@@ -213,9 +214,9 @@ class Player extends Entity {
      * Check if the player has gone passed the target as a fallback check for slower devices
      * @returns 
      */
-    #passedTarget() {
-        this.flagPassedX = this.flagPassedX || this.moveTowardsPlusX ? this.sprite.x > this.target.x : this.sprite.x < this.target.x
-        this.flagPassedY = this.flagPassedY || this.moveTowardsPlusY ? this.sprite.y > this.target.y : this.sprite.y < this.target.y
+    #passedTarget(distance = 10) {
+        this.flagPassedX = this.flagPassedX || this.moveTowardsPlusX ? this.sprite.x - distance > this.target.x : this.sprite.x + distance < this.target.x
+        this.flagPassedY = this.flagPassedY || this.moveTowardsPlusY ? this.sprite.y - distance > this.target.y : this.sprite.y + distance < this.target.y
         return this.flagPassedX && this.flagPassedY
     }
 
@@ -269,8 +270,11 @@ class Player extends Entity {
             let playerGridPosition = this.isoToGridMap(this.sprite.x, this.sprite.y)
             if (playerGridPosition.x === this.nextX && playerGridPosition.y === this.nextY) return null
             path = await this.aStar.Calculate(playerGridPosition.x, playerGridPosition.y, this.nextX, this.nextY);
-            this.moveTowardsPlusX = playerGridPosition.x < this.nextX
-            this.moveTowardsPlusY = playerGridPosition.y < this.nextY
+
+            // This bit needs to be done based on pixel position
+            const isoNext = this.gridToIsoMap(this.nextX, this.nextY)
+            this.moveTowardsPlusX = this.sprite.x < isoNext.x
+            this.moveTowardsPlusY = this.sprite.y < isoNext.y
             
             let lastMatch = null
             if (path === null || path.length === null) {return}
