@@ -1,11 +1,11 @@
 {
 "skeleton": {
-	"hash": "j/34O4tOUQE",
-	"spine": "4.2.43",
-	"x": -165.72,
+	"hash": "9ETbHkpkk3U",
+	"spine": "4.3.26",
+	"x": -165.71594,
 	"y": -20,
 	"width": 370,
-	"height": 479.71,
+	"height": 479.7114,
 	"images": "./Main/",
 	"audio": "./audio"
 },
@@ -14,18 +14,18 @@
 	{ "name": "bone", "parent": "root", "scaleX": 0.5, "scaleY": 0.5 }
 ],
 "slots": [
-	{ "name": "Main_night", "bone": "bone", "attachment": "Main" },
-	{ "name": "Main", "bone": "bone" }
+	{ "name": "Main", "bone": "bone", "attachment": "Main" },
+	{ "name": "Main_night", "bone": "bone", "attachment": "Main" }
 ],
 "skins": [
 	{
 		"name": "P029/1",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P029_Day/P029.1_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			},
 			"Main_night": {
-				"Main": { "name": "P029_Day/P029.1_Day", "x": -3.01, "y": 334.39, "width": 352, "height": 685 }
+				"Main": { "name": "P029_Day/P029.1_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			}
 		}
 	},
@@ -33,10 +33,10 @@
 		"name": "P029/2",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P029_Day/P029.2_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			},
 			"Main_night": {
-				"Main": { "name": "P029_Day/P029.2_Day", "x": -3.01, "y": 334.39, "width": 352, "height": 685 }
+				"Main": { "name": "P029_Day/P029.2_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			}
 		}
 	},
@@ -44,10 +44,10 @@
 		"name": "P029/3",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P029_Day/P029.3_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			},
 			"Main_night": {
-				"Main": { "name": "P029_Day/P029.3_Day", "x": -3.01, "y": 334.39, "width": 352, "height": 685 }
+				"Main": { "name": "P029_Day/P029.3_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			}
 		}
 	},
@@ -55,10 +55,10 @@
 		"name": "P029/4",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P029_Day/P029.4_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			},
 			"Main_night": {
-				"Main": { "name": "P029_Day/P029.4_Day", "x": -3.01, "y": 334.39, "width": 352, "height": 685 }
+				"Main": { "name": "P029_Day/P029.4_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			}
 		}
 	},
@@ -66,10 +66,10 @@
 		"name": "P029/5",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P029_Day/P029.5_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			},
 			"Main_night": {
-				"Main": { "name": "P029_Day/P029.5_Day", "x": -3.01, "y": 334.39, "width": 352, "height": 685 }
+				"Main": { "name": "P029_Day/P029.5_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			}
 		}
 	},
@@ -77,10 +77,10 @@
 		"name": "P029/Wilted",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P029_Day/P029.Wilted_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			},
 			"Main_night": {
-				"Main": { "name": "P029_Day/P029.Wilted_Day", "x": -3.01, "y": 334.39, "width": 352, "height": 685 }
+				"Main": { "name": "P029_Day/P029.Wilted_Day", "x": -3.009987, "y": 334.3913, "width": 352, "height": 685 }
 			}
 		}
 	}

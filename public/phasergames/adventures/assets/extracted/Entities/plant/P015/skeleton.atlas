@@ -1,13 +1,11 @@
 skeleton.png
 size:462,199
 filter:Linear,Linear
-Empty
-bounds:2,196,1,1
 P015_Day/P015.1_Day
-bounds:144,121,93,76
+bounds:141,121,93,76
 offsets:20,2,125,263
 P015_Day/P015.2_Day
-bounds:5,127,70,137
+bounds:2,127,70,137
 offsets:32,1,125,263
 rotate:90
 P015_Day/P015.3_Day
@@ -19,6 +17,6 @@ bounds:205,2,117,255
 offsets:1,0,125,263
 rotate:90
 P015_Day/P015.Wilted_Day
-bounds:239,121,76,213
+bounds:236,121,76,213
 offsets:28,2,125,263
 rotate:90

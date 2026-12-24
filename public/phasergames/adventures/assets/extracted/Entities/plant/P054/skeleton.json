@@ -1,11 +1,11 @@
 {
 "skeleton": {
-	"hash": "lEmmHoIHqdM",
-	"spine": "4.2.43",
+	"hash": "t+y/KS9K+94",
+	"spine": "4.3.26",
 	"x": -120,
 	"y": -20,
 	"width": 240,
-	"height": 173.25,
+	"height": 173.2469,
 	"images": "./Main/",
 	"audio": "./audio"
 },
@@ -14,18 +14,29 @@
 	{ "name": "bone", "parent": "root", "scaleX": 0.5, "scaleY": 0.5 }
 ],
 "slots": [
-	{ "name": "Main_night", "bone": "bone", "attachment": "Main" },
-	{ "name": "Main", "bone": "bone", "attachment": "Main" }
+	{ "name": "Main", "bone": "bone", "attachment": "Main" },
+	{ "name": "Main_night", "bone": "bone", "attachment": "Main" }
 ],
 "skins": [
 	{
 		"name": "P054/1",
 		"attachments": {
 			"Main": {
-				"Main": { "name": "Empty", "x": -3.01, "y": 49.06, "width": 80, "height": 40 }
+				"Main": { "name": "P054_Day/P054.1_Day", "x": -0.26514435, "y": 7.203926, "width": 72, "height": 72 }
 			},
 			"Main_night": {
-				"Main": { "name": "P054_Day/P054.1_Day", "x": -0.27, "y": 7.2, "width": 72, "height": 72 }
+				"Main": { "name": "P054_Day/P054.1_Day", "x": -0.26514435, "y": 7.203926, "width": 72, "height": 72 }
+			}
+		}
+	},
+	{
+		"name": "P054/Wilted",
+		"attachments": {
+			"Main": {
+				"Main": { "name": "P054_Day/P054.1_Day", "x": -0.26514435, "y": 7.203926, "width": 72, "height": 72 }
+			},
+			"Main_night": {
+				"Main": { "name": "P054_Day/P054.1_Day", "x": -0.26514435, "y": 7.203926, "width": 72, "height": 72 }
 			}
 		}
 	}

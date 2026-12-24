@@ -134,7 +134,7 @@ class Entity {
     updateSprite() {
         if (this.sprite && this.sprite.skeleton) {
             if (this.zoneScene.timeManager.isDay) { 
-                this.zoneScene.timeManager.changeTint(this.sprite.skeleton, 1, 1, 1, 0, 1)
+                this.zoneScene.timeManager.changeTint(this.sprite.skeleton, 1, 1, 1, 0, 0)
             } else {
                 this.zoneScene.timeManager.changeTint(this.sprite.skeleton, 0.4, 0.6, 0.8, 0, .75)
             }

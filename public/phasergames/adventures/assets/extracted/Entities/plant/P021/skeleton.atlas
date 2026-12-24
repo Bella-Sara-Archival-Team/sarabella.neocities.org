@@ -1,12 +1,9 @@
 skeleton.png
-size:1741,347
+size:1737,347
 filter:Linear,Linear
-Empty
-bounds:1094,18,1,1
 P021_Day/P021.1_Day
-bounds:1558,168,177,181
+bounds:1558,164,177,181
 offsets:98,37,376,382
-rotate:90
 P021_Day/P021.2_Day
 bounds:1320,72,273,236
 offsets:47,29,376,382
