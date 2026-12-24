@@ -57,10 +57,11 @@
           
           switch(roomID)
           {
+            // roomIds 1, 9 and 12 inside the swfs (Frame 1, line 86 roomId) all go to the inventory now. Commented roomIds are the swf versions
               default:
                 roomID = 0;
               break;
-              case "6": // matches swf (Frame 1, line 86 roomId)
+              case "6": // matches swf
                 swf = 'cottagebedroom.swf';
               break;
               case "3": // matches swf
@@ -72,13 +73,13 @@
               case "15": // 5 in swf
                 swf = 'valerykcastle.swf';
               break;
-              case "12": // matches swf
+              case "12": // 2 in swf
                 swf = 'shahazarcastle.swf';
               break;
               case "8": // matches swf
                 swf = "theatre.swf";
               break;
-              case "9":  // matches swf
+              case "9":  // 4 in swf
                 swf = 'astronomy.swf';
               break;
               case "10":  // matches swf
