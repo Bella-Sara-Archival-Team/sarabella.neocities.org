@@ -729,6 +729,9 @@ function unminifyInventoryData(itemsData) {
     for (let index = 0; index < itemsDataArray.length; index++) {
         const itemData = itemsDataArray[index];
         itemDataArray = itemData.split("*")
+        if (parseInt(itemDataArray[1]) === 9 || parseInt(itemDataArray[1]) === 12) {
+            itemDataArray[1] = "1"
+            console.log(itemDataArray)}
         item = `<item iid=\"${101+index}\" itid=\"${itemDataArray[0]}\" rid=\"${itemDataArray[1]}\" x=\"${itemDataArray[2]}\" y=\"${itemDataArray[3]}\" z=\"${itemDataArray[4]}\" s=\"${itemDataArray[5]}\" a=\"${itemDataArray[6]}\" />`
         things = things+item
     }
